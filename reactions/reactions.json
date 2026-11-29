@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T05:28+09:00",
+ "generated_at": "2026-11-29T11:41+09:00",
  "window_days": 7,
  "source": "구글 뉴스",
  "tracked": [
@@ -2636,11 +2636,11 @@
  ],
  "players": {
   "1": {
-   "n": 133,
-   "h24": 7,
+   "n": 136,
+   "h24": 6,
    "sentiment": {
-    "pos": 14,
-    "neu": 51,
+    "pos": 15,
+    "neu": 53,
     "neg": 68
    },
    "daily": [
@@ -2662,7 +2662,7 @@
     },
     {
      "date": "2026-11-27",
-     "n": 16
+     "n": 17
     },
     {
      "date": "2026-11-28",
@@ -2670,7 +2670,7 @@
     },
     {
      "date": "2026-11-29",
-     "n": 1
+     "n": 3
     }
    ],
    "topics": [
@@ -2687,56 +2687,56 @@
    ],
    "headlines": [
     {
+     "title": "'손흥민 은혜' 입은 토트넘 충격! 매년 1000억 벌어줬는데 파급력 여전…계속되는 수익 \"팬들은 쏘니 절대 잊지 못할 것\"",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPaER5NmpDLVFWOTItXzdQZ3licmV1NmRiQ3hVWVd1b1VtclRWbnNnQUFYUUdJaUxqTGZCQVZPdGRZTjBlb1IwRVpEeDZOLXliaVJ3SmRjNkxXY01aWjU5MGlTSV9KZVRsSzgxTzU3TF9TekhOWlRyMnRPMG1wQQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "pos"
+    },
+    {
+     "title": "손흥민 침묵 깨야 산다…벼랑 끝 LA FC, 안방서 반격 도전",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03dGZVUjNXQmc2cVppNnAtX2phc1B6bjNrc0l5amtVUEN2TnVSVmwzTmdNOFBNQnBQWl9XVHNlcWF5NDk2ZEhJa2N6eHhsWEhUYURWMl8wUy1pUHVuSmVJTA?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    },
+    {
      "title": "'SON 파트너' 부앙가, PO 2차전 앞두고 \"손흥민과의 호흡, 이제 쉽지 않다\" 충격 고백 - 머니투데이",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80ZzFwb0hFV2NuTWxUdWhBZUpxekdCLTQ4TjRpNGxqNFlXZUxkM21GS1l2VjBpTFhZT2hrQmttQng4ZEJ5QzhsU0FtWE9veEM1WFlLNTBKWF9xdkc3VzhlMWpBV19CaFhJdmE3ZjZTc9IBb0FVX3lxTE80ZzFwb0hFV2NuTWxUdWhBZUpxekdCLTQ4TjRpNGxqNFlXZUxkM21GS1l2VjBpTFhZT2hrQmttQng4ZEJ5QzhsU0FtWE9veEM1WFlLNTBKWF9xdkc3VzhlMWpBV19CaFhJdmE3ZjZTcw?oc=5",
      "date": "2026-11-29",
      "sentiment": "neg"
-    },
-    {
-     "title": "'SON 단짝' 부앙가 '오피셜' 폭탄 발언, 손흥민 저격인가...\"재능만으로는 부족, 수비 열심히 해야\" 지적, 감독은 '탈락 위기' 앞두고 \"훈련 좋았다\" 자신감",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zNUhnZERQd2VWaERpd0lIRGs1RWpCbF9kNWJrU3psQktJMWR6WUxIXzJrZDZqbnZaYmdzLUVPNkhKQzNlVmlNYUU2b1hseVdielFEN3FGcjlaSlgzaE5NeXZTdm5XX1VmdS1UOGpub3RjRnJxOUw0YllmeVhLZw?oc=5",
-     "date": "2026-11-28",
-     "sentiment": "neg"
-    },
-    {
-     "title": "[프리뷰] 손흥민, 지면 시즌 끝…LA FC가 바꿔야 할 두 가지 | 스탠딩아웃 STANDING OUT",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBWYnhBOWZuNUFvZWZ6N0FCU0o0ZUVvRk1UR3dqRjJpSHR5Yks5RXRBdkQxaHJESWdmY3lsYkF0UVg4aEF3RWc?oc=5",
-     "date": "2026-11-28",
-     "sentiment": "neu"
     }
    ],
    "comm": {
-    "n": 71,
+    "n": 87,
     "sentiment": {
-     "pos": 29,
+     "pos": 44,
      "neu": 13,
-     "neg": 29
+     "neg": 30
     },
     "top": [
      {
-      "text": "정에 메이지 말고 본인이 생각하는 곳에서 마음껏 활동할 수있는 마음간 그곳에서 다치지 말고 은퇴하는 그날까지 멋진 선수로 남아주길~",
-      "url": "https://www.youtube.com/watch?v=efdp1FH2LsE&lc=Ugz4S7mzLJFMmKl7R5x4AaABAg",
+      "text": "메시팀도 내슈빌도 모두 탈락\n우승후보들 줄줄이 탈락",
+      "url": "https://www.youtube.com/watch?v=FXIGoLH10Rk&lc=Ugw3h647pg6qLLxosrd4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "함께하는 삶이 왜 이리도 아름다운 걸까요?🎉🎉🎉",
-      "url": "https://www.youtube.com/watch?v=3-MLdv2g0NY&lc=Ugyu3ww6Y10bjLCtwmF4AaABAg",
+      "text": "쏘니는 언재 폭발할지 모르는 선수라 2명이 막크하거나 이중벽을 처야 하는데 \n상대가 너무 방심 했네요 \n쏘니 축하합니다",
+      "url": "https://www.youtube.com/watch?v=FXIGoLH10Rk&lc=Ugys3ai9cMOjaMoPYtl4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "두분 응원합니다 😊",
-      "url": "https://www.youtube.com/watch?v=3-MLdv2g0NY&lc=UgzxJsnh7sWXtCM8Un54AaABAg",
-      "sentiment": "pos"
+      "text": "손흥민 la떠날걸 우려, 고의적 지원배제 아닌가.. 아님, 이럴수가",
+      "url": "https://www.youtube.com/watch?v=FXIGoLH10Rk&lc=UgxRAc9ijH7zUrRUs054AaABAg",
+      "sentiment": "neg"
      }
     ]
    }
   },
   "2": {
-   "n": 100,
-   "h24": 8,
+   "n": 113,
+   "h24": 19,
    "sentiment": {
-    "pos": 28,
-    "neu": 36,
+    "pos": 37,
+    "neu": 40,
     "neg": 36
    },
    "daily": [
@@ -2766,79 +2766,79 @@
     },
     {
      "date": "2026-11-29",
-     "n": 4
+     "n": 17
     }
    ],
    "topics": [
     "경기력",
-    "이적",
-    "기록"
+    "기록",
+    "이적"
    ],
    "keywords": [
+    "최고 평점",
     "역전패",
     "자책골",
-    "선발 출전",
     "풀타임",
-    "팀 패배"
+    "패스 성공률"
    ],
    "headlines": [
     {
-     "title": "바이에른 뮌헨-함부르크 0-0 무승부…김민재 풀타임 활약 : 해외축구",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yVnNGSS1kV2Q4OWpKMXZ2NXJpX3lNdEs2R2I2SWxaY09jV0tSZ3FDcmhmb0MyUV9UczZtc3RDbmU1NEpRWXFnM2tHVQ?oc=5",
+     "title": "두 경기 연속 ‘선발’ 김민재, 팀 내 최고 평점 맹활약…다시 찾아온 기회서 주전 경쟁 ‘청신호’ 켰다",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCZEpzQlpxdFdOOHdDdG1ZV3A0dTBMV2lVZ3ctNmdtZ3h0aDVWWmRDS0ZubmRXaEt2NUJHRHZqVWp4T2F6X1I4OWwwZG1FbkJfaW5rcWZkMzl2MFlQaWfSAWNBVV95cUxNWmRBUl9naGtXaWtySlhGZXBJN3FDUE1feGZSNGdmYjRiUlBJVjJlSGFkd21EVmY3MjVkWTA2cWNWTDZoelpCU0p4MjlnVVp6VHh5dDJMRTgzR2lvc0I2RjNzQmM?oc=5",
      "date": "2026-11-29",
      "sentiment": "pos"
     },
     {
-     "title": "‘뮌헨 돌파 1위, 킬패스 1위’ 모두 김민재! 함부르크전 하드캐리, 받아먹는 동료 한 명만 있었어도 어시스트였다",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qVHdHSjN1MVBWZUpOOFlfNVFtRjJBMklOcGlmMjlOOURWSmQtZlBpN215VG90RHBJWnY3LWRrdXFrWUR4NnBtZlhHQ1pYZTlkMC1TUlFoSUxkTXlzMi0tZ2t5WnA5Njlya3NsckRMUmlKQQ?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "pos"
-    },
-    {
-     "title": "'키미히, 상대 머리채 콱' 충격 퇴장 바이에른, 함부르크 원정서 0-0 무승부...김민재 풀탕임에도 선두 탈환 실패 - 머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xTjBqNlJyY3JvanRxc1J5M0l3b1dncUthN2Q3RWxlN1VVbU1UMG9ySlBHUzJEbVVvWjNvNXpJcXdFSTFXaTA3SEFiZHpCNGlNUURPSWg0c1lobWJBcW52QS1SVGZOOUtIVlA2a3R0VdIBb0FVX3lxTE0xTjBqNlJyY3JvanRxc1J5M0l3b1dncUthN2Q3RWxlN1VVbU1UMG9ySlBHUzJEbVVvWjNvNXpJcXdFSTFXaTA3SEFiZHpCNGlNUURPSWg0c1lobWJBcW52QS1SVGZOOUtIVlA2a3R0VQ?oc=5",
+     "title": "’김민재 풀타임’ 뮌헨, 수적 열세 속 함부르크와 무승부…코리안더비서 마인츠 승리",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUaGFNbmlqcVRUUWtzaVYwOEE1SnBfZlprYTVHS01iTGZlTjNxUjJXaklxUXN4NGJmRV9NbjFsLUs4NE9uUndRT25icnROODlqdUc3UHlFWWViNmFjcVJabWtqZnJsTm8?oc=5",
      "date": "2026-11-29",
      "sentiment": "neu"
+    },
+    {
+     "title": "센터백이 기대도움+드리블 돌파 1위! '부상 병동' 바이에른 홀로 캐리한 김민재의 환상 원맨쇼...獨언론도 '가장 눈에 띄었다' 최고 평점 세례",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXkxbjRrblBIcFBxY2ItaE1fMWpYYUxiOWhlanp4ZEhXX0VhWTlkMFNPRUFuOGttLWtMOVV6S0JoUDFUcnNramk0T3lVN0xpYlRNdHB4Ty1XZ2xGMUcwc2ZWOWZSUmwyRE85YmRQWmp4bDdaclFUbjdxWm1rMWhMX0I5UUluNHluYkQ0?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "pos"
     }
    ],
    "comm": {
-    "n": 15,
+    "n": 33,
     "sentiment": {
-     "pos": 8,
-     "neu": 3,
+     "pos": 24,
+     "neu": 5,
      "neg": 4
     },
     "top": [
      {
-      "text": "국대 오지말고 거기서 열심히 해라",
-      "url": "https://www.youtube.com/watch?v=tVTmoOn3lb4&lc=UgxsTr2nDtg5KZ-9mMp4AaABAg",
+      "text": "일대일 수비는 진짜 원탑이다 ㅋㅋㅋㅋ",
+      "url": "https://www.youtube.com/watch?v=Ia8bAYATgUk&lc=Ugy3NuCqRvEC34RHOvd4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "짭바페",
-      "url": "https://www.youtube.com/watch?v=tVTmoOn3lb4&lc=UgzwErIpdi3UjaeEPbR4AaABAg",
+      "text": "골잡이들 줄줄이 부상인 상황인데키미히 전반 퇴장까지 ㅋㅋㅋㅋㅋㅋㅋ\n\n진짜 비긴 게 다행이다 민재는 그냥 날아다녔네",
+      "url": "https://www.youtube.com/watch?v=NcG5kM4msk0&lc=UgwGuVVTJImrcwXr_rl4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "형바페 동생 동바페임?",
-      "url": "https://www.youtube.com/watch?v=tVTmoOn3lb4&lc=UgyT-q3VXeNxpcP4iRd4AaABAg",
+      "text": "오늘 경기 MOM 김민재",
+      "url": "https://www.youtube.com/watch?v=NcG5kM4msk0&lc=UgzHCBr2klSnklbwSKF4AaABAg",
       "sentiment": "pos"
      }
     ]
    }
   },
   "3": {
-   "n": 133,
-   "h24": 13,
+   "n": 154,
+   "h24": 31,
    "sentiment": {
-    "pos": 74,
-    "neu": 32,
+    "pos": 94,
+    "neu": 33,
     "neg": 27
    },
    "daily": [
     {
      "date": "2026-11-23",
-     "n": 48
+     "n": 49
     },
     {
      "date": "2026-11-24",
@@ -2862,74 +2862,74 @@
     },
     {
      "date": "2026-11-29",
-     "n": 11
+     "n": 31
     }
    ],
    "topics": [
     "경기력",
     "기록",
-    "기타"
+    "인터뷰"
    ],
    "keywords": [
     "킬패스",
-    "승리",
     "선발 출전",
-    "교체 출전",
-    "평점"
+    "승리",
+    "시즌 3호골",
+    "교체 출전"
    ],
    "headlines": [
     {
-     "title": "이강인, 73일만에 시즌 3호골...AT마드리드는 엘체 3-2 제압",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KTzFvZG1wV2E4emVEaU5yUjhnX09pVVNlVGhhejlIdWVuMEhlZE1feUl0RFVSTy00RHdNajIteXp0Z2RlMld0XzRibGVWRHZPUGxhVllR?oc=5",
+     "title": "이강인, 73일 만에 골...‘뒷공간 침투·압박’으로 시즌 3호 골",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRXRIWEVVWHJQbmJPRkZsYWtfTGJ2RVpKdmFhS1lJSHNLRllZa0EtQlV6STlOazBTekotY3VhNDl0eHJaUHcyNTRpbE5KVXRja1Q1ckgwRW1tS29xNUxRaVhZYnZ5MmlFLTBxcko2LWpiaG45ajF0V3lwSHhoTUJuUzByX0NiaEd6LUZn?oc=5",
      "date": "2026-11-29",
      "sentiment": "pos"
     },
     {
-     "title": "'73일 만에 왼발 쾅!' 이강인, 시즌 3호골…ATM 3-2 승리 '대활약'",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0Ql9UNmtzQ0piaUQ4SnBhbDEyY08wYlY2R3JVUG03b3pORk1GVkJwS1VKS3puVjl1R1U0b0F6UHFPb3FqaGVXNjRjUzRUV0JQZldBMmg0eEvSAVNBVV95cUxNMnZ5Z0pyaFlJUGJLZHQ4YUtrZjJGOVB5NW1YN2NtRGd6cFVQb1lDdkZWZjY2OWdjY0NyaVU4dC1SMkdPaTM3Mm9VbVNPV2d1dFNzVQ?oc=5",
+     "title": "이강인, 왼발로 시즌 3호골…아틀레티코, 엘체에 3-2 승",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ETFRyaGNmcFBhZjJyc2U3cGtZcUlaWXpMdG9sTVhTb281TmRwOG4tZjY5Y3I3UmVJOWVnMlFGSzNFM3RWN01ob2NfN1NWUlVfMlQwbjlzaXBxVkFxbWdCdVBwREY?oc=5",
      "date": "2026-11-29",
      "sentiment": "pos"
     },
     {
-     "title": "'이강인의 왼발이 라리가 우승 경쟁 뒤흔든다' 기대 득점 0.03 뚫고 환상골 폭발, 아틀레티코 3-2 승리→레알 제치고 2위 - 머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83TGlGenNWR1hNV21KbHhGSUZfOUY0WWhpbzJFTUNZVlFCdUhxUHJpbXhOUFlmLWJZVnFwT3k4OExrbklkMVN0NVZqT3ZXQ3NaeVB4MGVOaXMwOGh2X3JGcVBqbFhLcEVQQXfSAW9BVV95cUxQSUNIakQ3ZVNJcUdlbVBFM041d1Bad2haVWUxZzhYTWdNS2QtQk4zQUNMRzRKekZ5OXNHVlN6UDlYbnE2cjhFUEs1WGNVS2E0c2REVEhqSVVEOXpleWpxMjRfTE9oTWZsRk9EVEpXalk?oc=5",
+     "title": "73일 만에 침묵 깼다…이강인, 시즌 3호 골로 팀 2연승 견인",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iRng1SkMxOHRzSmZOYlZZcGNMZmVYdVVNdHE5TkpvQS1qWXZxRjd6dFRuNWsxZmdlRUN5UWdrMnlzY3dFRTRwYmpQLWhzWDZxMzdkUDI1YzlYNGJIT2d2Qkg5MzRTb240M2c?oc=5",
      "date": "2026-11-29",
      "sentiment": "pos"
     }
    ],
    "comm": {
-    "n": 61,
+    "n": 85,
     "sentiment": {
-     "pos": 20,
-     "neu": 16,
-     "neg": 25
+     "pos": 38,
+     "neu": 18,
+     "neg": 29
     },
     "top": [
      {
-      "text": "황당한건 이강인은 챔스 3년째 0골에 국대 2년째 0골이라는 거임.\n리그 골도 강등당하는 팀상대로 거의 스찌 수준임. 도대체 이강인팬들은 손흥민 스찌라고 왜 욕을 한건지 감도 안 옴.\n이강인은 아시안게임에서조차 0골 0어시 였음. 진짜 순수하게 축구를 못해왔긴 해.\n이강인이 활약한 경기는 청소년 아마추어 리그\n가 다임. 비유를 하자면 고등학교 내신 한번 잘",
-      "url": "https://www.youtube.com/watch?v=X8d21dqaB20&lc=UgxG6PU3oPD7W-mfecF4AaABAg",
+      "text": "만들어진골이 아나라  수비 실책으로낚아채서 골넣어거야 제대로말해라\n아직 멀었다",
+      "url": "https://www.youtube.com/watch?v=XpxpyiMQEO0&lc=UgzknEAeTxGxIfwLg6t4AaABAg",
       "sentiment": "neg"
      },
      {
-      "text": "심상치 않지 둘다 선발 힘들듯 계속",
-      "url": "https://www.youtube.com/watch?v=X8d21dqaB20&lc=Ugx8hmp9OTCEubd1d_Z4AaABAg",
-      "sentiment": "neu"
+      "text": "이번골은 클라스가 느껴지는 골이긴했음",
+      "url": "https://www.youtube.com/watch?v=SaLHLfl2AnM&lc=UgzUk7rot2LCIzZuEHJ4AaABAg",
+      "sentiment": "pos"
      },
      {
-      "text": "이강인 현지평가 저거뭐야 허위매물",
-      "url": "https://www.youtube.com/watch?v=X8d21dqaB20&lc=UgwhRK_jZlTkBKF81094AaABAg",
-      "sentiment": "neg"
+      "text": "오늘 몸이 엄청 가벼워 보였는데 드디어 이번골은 본인이 직접 압박해서 공 가져오고 마무리까지 잘한거라 ㄹㅇ 혼자 다만들었다고 해도 과언이 아님 잘했다 흑발하고 각성한건가 ㅋㅋㅋㅋㅋㅋ 잘했음 진짜",
+      "url": "https://www.youtube.com/watch?v=cE9SxhuH1yk&lc=Ugx83tf_qjtmjV8IheN4AaABAg",
+      "sentiment": "pos"
      }
     ]
    }
   },
   "4": {
-   "n": 36,
-   "h24": 7,
+   "n": 54,
+   "h24": 25,
    "sentiment": {
     "pos": 5,
-    "neu": 7,
-    "neg": 24
+    "neu": 11,
+    "neg": 38
    },
    "daily": [
     {
@@ -2958,7 +2958,7 @@
     },
     {
      "date": "2026-11-29",
-     "n": 4
+     "n": 22
     }
    ],
    "topics": [
@@ -2967,28 +2967,28 @@
     "기록"
    ],
    "keywords": [
+    "교체 출전",
+    "대패",
     "혹평",
-    "공격진 혹평",
-    "프리미어리그 복귀",
-    "무득점",
-    "대참사"
+    "대참사",
+    "참패"
    ],
    "headlines": [
     {
-     "title": "[분데스·리뷰] ‘충격 또 충격!’ 황희찬 대참사···1-8 믿을 수 없는 완패→6년 만에 당한 굴욕, 파더보른...",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14VW9qb3FKTWVjVTU0WDBCbklEVGd5VTFqVTFhcXdSVjMzU21tNXIwN0pmaWR1OU5JNkU4MzEyRG9rTVNGZjBBaDB0bTVRTmdzdDY1SlRHYXNwZ3dteGfSAWNBVV95cUxNQ3l0em9KZERMdDJwbndRUms2b2lPd3IzUnQzSU9qdWJzTjRXSGZGUEh4S0VFenFTU1ZiaFVaTkV3RmpzU2p0eUhsZ0lxeFhLaE05enFTUWJLUGF3MFN0X2g5UWM?oc=5",
+     "title": "'황희찬 10경기 연속 침묵' 샬케, 파더보른에 1-8 충격패",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01YklFbEdNdWJHV2M4SWpOQlRmV3JiV290WVVsd3RmMEcxb3JabDkzZVJNMlNYTDhlSlBVdWl3YkNfblpya3Z1WktuZXJIa0lCdUd4UTNIVWpUWFFNekFXeNIBeEFVX3lxTFA2Y3dPQ3hqcmdnU3BRZEtIN3VHNDRacUIyajRRbDFmRkN1c19TMklsQ2NyMDMwRWowUVZOdTBaaXpUSWhPYnBzOEs2OTU1WTRPT2I2OXlBSEh2dFRXUThVam5JT2Rmb1A3SmE5eFdnRWNTSm9Qbm5saQ?oc=5",
      "date": "2026-11-29",
      "sentiment": "neg"
     },
     {
-     "title": "‘韓 국대 공격수’ 황희찬 어쩌나…샬케, 파더보른 원정서 1-8 대참사…분데스리가 16위→강등 가능성",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mYVpSRUJub1VSdHA5bC1iWVlNVnlwRWFrWm83MlJLZzB1NVdaUzJBcmU0emdaTzE3ejM4T0dfMnNqMFJLWkVkcm5kcnhUbFBzZDB3bEZleVNDaHU0UExObFZOaElpZGlMNDZXTUZpMWhlRWpm?oc=5",
+     "title": "황희찬 샬케, 파더보른에 1-8 대패…김민재 풀타임 : 해외축구",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kVnEtRS13YjhnUzl2c1hiLUNkRUFjQ2hlSk5vVlh1aEdObHdSNmRHU2JISzhLa0I0ampYSTV5WDJpX1ZGS0V3WWtfOA?oc=5",
      "date": "2026-11-29",
-     "sentiment": "neg"
+     "sentiment": "neu"
     },
     {
-     "title": "'참사 참사 대참사!' 황희찬 교체 투입 샬케, 파더보른 원정서 무려 1-8 초대형 패배...리그 강등권 16위",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXU1ekxSVWhaeUllYUI0Y3NRd200R21YTzZHTUxuTU1McVhVT2ktV3BHWHZpLUExeVlmTkFJYU1OSnQ3ZC1kNk5lSnpWcW1tMXRxRi1HQUh6bHFialJiR3BnTE9GSml2ZXFHU3lKTkdJTmwwMUpfVzZNWEVjVmlCdFV4c2t6N1UtM01F?oc=5",
+     "title": "'야구 아닙니다' 황희찬 역대급 대참사, 교체 출전에도 소속팀 샬케는 파더보른에 1-8 대패...감독은 분노",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YdHlacFhwUTJVNm93Y25oTXpVMVgxV0VFMG9VdElYLVpOSlpwcFRFQUxaYTZTWEFsMHU0Sm51eXBnYlZXTjBEYWpDR0FKeUY5OWtwSElmS1hNaWFaUFBITlREMWg1WHh6TUJhWjhnQmc?oc=5",
      "date": "2026-11-29",
      "sentiment": "neg"
     }
@@ -3020,10 +3020,10 @@
    }
   },
   "5": {
-   "n": 10,
-   "h24": 5,
+   "n": 14,
+   "h24": 9,
    "sentiment": {
-    "pos": 4,
+    "pos": 8,
     "neu": 5,
     "neg": 1
    },
@@ -3054,7 +3054,7 @@
     },
     {
      "date": "2026-11-29",
-     "n": 3
+     "n": 7
     }
    ],
    "topics": [
@@ -3064,43 +3064,53 @@
    ],
    "keywords": [
     "역전승",
+    "교체 출전",
     "극장골",
     "주전 경쟁",
-    "교체 출전",
-    "벤치 대기"
+    "코리안 더비"
    ],
    "headlines": [
     {
-     "title": "마인츠, 우니온 베를린에 2-1 역전승…정우영 선발·이재성 교체 출전 : 해외축구",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kdlA4aFVqTkROcDlycTVJakg5QXN1SFp5OGp1QlhTTlJvcDB1TDgyZW9fZ2lreHdqaHFYVVNManQwNXhfT1YxOWVuTQ?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "neu"
-    },
-    {
-     "title": "'정우영 빠지자마자 와르르' 83분까지 이기고 있었는데... 이재성 투입한 마인츠, 극장골 터뜨리며 우니온 베를린에 2-1 역전",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRW54bDFBY3A5RU9GZ3l5cW15czh1RFRWVE1HZmx5RElBYVFFRExYRFR1UzJ6T0RGelBHOXNPb3lWRVJGQTFLWE9va1dZd3htT3JHNmNyLWdNTTZtOVc3N0JIb1ljMVFIV1dUSk5FdW0yeHJCRnZkSXVKLXJDSmJ6NVBBZ1A2ZmRzUi1ORzFtVy0xTEhPTlJR0gGXAUFVX3lxTE1FbnhsMUFjcDlFT0ZneXlxbXlzOHVEVFZUTUdmbHlESUFhUUVETFhEVHVTMnpPREZ6UEc5c09veVZFUkZBMUtYT29rV1l3eG1Pckc2Y3ItZ01NNm05Vzc3QkhvWWMxUUhXV1RKTkV1bTJ4ckJGdmRJdUotckNKYno1UEFnUDZmZHNSLU5HMW1XLTFMSE9OUlE?oc=5",
+     "title": "이재성 교체 출전 마인츠, 우니온 베를린에 역전승",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBWDhINjFoMlY4bGM0VFpqOVNyTk5ObUlTMnU3MFdoZHQzakJlVEpXcW9Bek90ZHdBTG1EY1VnbllVd3ZsYV8zSGl6WFc3XzZldUJySkxYdzBULW5VbzhUV2xR?oc=5",
      "date": "2026-11-29",
      "sentiment": "pos"
     },
     {
-     "title": "'정우영 빠지자마자 와르르' 83분까지 이기고 있었는데...이재성 투입한 마인츠, 극장골 터뜨리며 우니온 베를린에 2-1 역전승",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX2d1Z0dsUHF4eGNySzllOERDLVd0OUpPV3c3WGJ1bTU2clF5Y3FjcElWTzlqNTV3UWN5Yk1EUFlmV2owYW5QeWRZM1VIRWthelVxaHcwaV9DeUVEU0N0b2dlYmY5enF6OGFEeENGX21PeDVqY0Y5X3F6a2c1dm04RnpEZV96LWlwYmNF?oc=5",
+     "title": "'이재성 교체 출전' 마인츠, '정우영 선발' 베를린에 2-1 역전승",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qWGFmNUNhSEFuN2dDWTVxUkFncU95OWVyTTJKcnJUNk5FNFNiMllBQ2pDS3pXZ0wwM2dTNWN2OFgwNnRhekI5S3diZ1dpWllhaV9tRWhQS3NsZnBB?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "pos"
+    },
+    {
+     "title": "‘5분 남짓’ 코리안 더비, 이재성 웃었다…마인츠, 정우영의 우니온 베를린에 극적인 역전승",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWDlXN0JXOHNwVkN5NEFmVEJQdTN5WW5DSnBFazNsU0hMSE9FZnliakQwak9SME5YYmVaUnFEdkViZ0FCcnNjZnRTTDE5RzlBZ09VY0JyT0dFWFpMSGfSAWNBVV95cUxQLWx3NmFPUy1TV0wxQUJMeWN6Mjk0QjVDWkxlV2h1ZUF4Uk5qelVaRW9oWWxWU1pSaGxVT2lOdTg4U1I4bGpsemlvQUhvcmF1WUF4U3JleGJQQVRIenNtOXEzdms?oc=5",
      "date": "2026-11-29",
      "sentiment": "pos"
     }
    ],
    "comm": {
-    "n": 1,
+    "n": 10,
     "sentiment": {
-     "pos": 0,
-     "neu": 1,
+     "pos": 8,
+     "neu": 2,
      "neg": 0
     },
     "top": [
      {
-      "text": "이재성 마지막 월드컵이니깐 더욱 그렇지\n다음 월드컵 2030년 이재성 40살이라 못나온다",
-      "url": "https://www.youtube.com/watch?v=2NxED7pOj4w&lc=UgwAp1qN_wqKMuTvGth4AaABAg",
-      "sentiment": "neu"
+      "text": "안정형 선수 그 자체\n이재성 선수❤",
+      "url": "https://www.youtube.com/watch?v=ziaa7q9zpN4&lc=UgywwJdQHB7xiIKnheN4AaABAg",
+      "sentiment": "pos"
+     },
+     {
+      "text": "냉정한 프로의 세계에서 늘 한결같이 최선을 다해주는 선수님의 축구여정엔 울림이 있는 감동이 있어요 매경기 이재성 선수님 감사합니다❤",
+      "url": "https://www.youtube.com/watch?v=ziaa7q9zpN4&lc=UgzIcETItXKCFkqYTcx4AaABAg",
+      "sentiment": "pos"
+     },
+     {
+      "text": "귀하다 정말!!!!!",
+      "url": "https://www.youtube.com/watch?v=ziaa7q9zpN4&lc=UgwolcpWB9GWgFiG43d4AaABAg",
+      "sentiment": "pos"
      }
     ]
    }
@@ -3176,36 +3186,36 @@
     }
    ],
    "comm": {
-    "n": 24,
+    "n": 29,
     "sentiment": {
      "pos": 4,
-     "neu": 2,
-     "neg": 18
+     "neu": 4,
+     "neg": 21
     },
     "top": [
      {
-      "text": "7번 제발 사라져",
-      "url": "https://www.youtube.com/watch?v=SCKzbr8sdvU&lc=UgytCYYCSY-05byaKRN4AaABAg",
+      "text": "진짜 이해가 안가는데 이 영상에서 도대체 황인범 선수를 까내리는 댓글들은 뭐임? 도대체 뭘 말하고 싶은거임?",
+      "url": "https://www.youtube.com/watch?v=SCKzbr8sdvU&lc=UgwX5FuVWZRoOLBCMcd4AaABAg",
       "sentiment": "neg"
      },
      {
-      "text": "쟤가 지단 이라고?   손흥민 진짜 성격 좋다.",
-      "url": "https://www.youtube.com/watch?v=SCKzbr8sdvU&lc=UgyPgYh0l_IEKMI10YJ4AaABAg",
+      "text": "선수들끼리 사이 좋아보이는데 괜히 정확하지 않는 언론에 좌지우지 되지 않길...",
+      "url": "https://www.youtube.com/watch?v=SCKzbr8sdvU&lc=UgzrO5iqjjicQxY2nnl4AaABAg",
       "sentiment": "neu"
      },
      {
-      "text": "황인범 진짜 사람 좋아 보였는데..",
-      "url": "https://www.youtube.com/watch?v=SCKzbr8sdvU&lc=UgxUS70TaNtaIwqBMOF4AaABAg",
-      "sentiment": "pos"
+      "text": "정보. 황인범은 2022 카타르 월트컵 소파스코어 워스트 11중 자랑스럽게 한자리해줌.  \n정보. 원종이들이 일본 매체로 소파스코어랑 비빌려함.",
+      "url": "https://www.youtube.com/watch?v=SCKzbr8sdvU&lc=UgzM5AFeM_VrkvYeNhR4AaABAg",
+      "sentiment": "neg"
      }
     ]
    }
   },
   "7": {
-   "n": 8,
-   "h24": 8,
+   "n": 9,
+   "h24": 1,
    "sentiment": {
-    "pos": 0,
+    "pos": 1,
     "neu": 6,
     "neg": 2
    },
@@ -3232,7 +3242,7 @@
     },
     {
      "date": "2026-11-28",
-     "n": 8
+     "n": 9
     },
     {
      "date": "2026-11-29",
@@ -3297,11 +3307,11 @@
    }
   },
   "8": {
-   "n": 22,
-   "h24": 1,
+   "n": 23,
+   "h24": 2,
    "sentiment": {
     "pos": 11,
-    "neu": 10,
+    "neu": 11,
     "neg": 1
    },
    "daily": [
@@ -3331,7 +3341,7 @@
     },
     {
      "date": "2026-11-29",
-     "n": 0
+     "n": 1
     }
    ],
    "topics": [
@@ -3348,6 +3358,12 @@
    ],
    "headlines": [
     {
+     "title": "스토크 배준호, 웨스트햄전서 3경기 연속 선발출전…과제는 공격 포인트 생산",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Rc0xMbzZTZFNiR3ZMNlg1c19uQ0FOZlpld2twSUdiQkZ0Q3JKcy15OTlUSFdOUWpjc3owN1lEQXhkaVAwY1FLeElaZGdidnd0T2hXU1BoWFlyOFVFTW9vdkpGd0lOOUZvWWd3MU5GZjU1QQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    },
+    {
      "title": "'韓 프리미어리거 0명 시대 끝낸다!' 파죽의 5연승 스토크 시티 배준호, PL 승격 직행 정조준... 英 BBC \"결정적 한 방 증명해야\"",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBId293M2RFbjlDbTU4T25LcWJCNTZhMGJQS1VVVzVwb3J1Ujg1X1hMZ25kWVR4ZllIbjhLVGpkT25SOFJacnNxN2xIZFgwakp4b1hVZDVyaDY3TU0xS3NYZDBKTkZkTW5RN3hCblkzYVc3YWFy?oc=5",
      "date": "2026-11-28",
@@ -3358,36 +3374,30 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmdMMjlNay0tOWwzQm5ZeTdYWEt0NGROdTBMQ1RFaExFenNUMTlRRDVsQ2poTjJvRmgwek9pcEhPcEdQYl9mMEdFRlJHWHJhQTFEVGxSRUtHTmJXeklJQmhHSmtVQi02WU4tR0xBajY0SWJKMlh3LVNHTUg5ODRsWEJ3?oc=5",
      "date": "2026-11-28",
      "sentiment": "neg"
-    },
-    {
-     "title": "韓 축구, 프리미어리그 승격 4호 탄생하나…배준호의 스토크 파죽의 5연승→리그 2위 도약, 9시즌 만의 PL 복귀 청신호",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZLWE3Zk1hWHJnVUxRQkFueGd5S3NvZW5hNDl6ZXBLYS15ZHlNQ29JUktGZ0QxaGZtYktHMHZndVBSNmNZcXEtWnR6bllmVDdkaEpmbDN1OHdvY3lvMjFIZnRpcGQ2a3FQUEFUMkpZbmxBMy1X?oc=5",
-     "date": "2026-11-27",
-     "sentiment": "pos"
     }
    ],
    "comm": {
-    "n": 12,
+    "n": 16,
     "sentiment": {
-     "pos": 3,
-     "neu": 3,
+     "pos": 6,
+     "neu": 4,
      "neg": 6
     },
     "top": [
      {
-      "text": "와우 승격될것같네요 응원합니다.\n와우내년에 EPL 에서 꼭보고싶습니다~",
-      "url": "https://www.youtube.com/watch?v=ZDDzT7sZLrA&lc=Ugy03-GtA1IbdNhEmpN4AaABAg",
+      "text": "응원합니다   준호  Bae",
+      "url": "https://www.youtube.com/watch?v=ZDDzT7sZLrA&lc=UgySJqGgrXiwZ1wd4Et4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "👏👏",
-      "url": "https://www.youtube.com/watch?v=jYUHrFcv6cs&lc=UgxhRjOYNgVgXgePVGZ4AaABAg",
+      "text": "최고다.한국 축구의 미래",
+      "url": "https://www.youtube.com/watch?v=ZDDzT7sZLrA&lc=Ugx1tDqHSBmQ5xaAaiN4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "설레발 죽인다.. 장난하나",
-      "url": "https://www.youtube.com/watch?v=ZDDzT7sZLrA&lc=UgxXGYu7sXNrJ8BCu7d4AaABAg",
-      "sentiment": "neg"
+      "text": "배준호 흥해라",
+      "url": "https://www.youtube.com/watch?v=ZDDzT7sZLrA&lc=Ugxvzyml8BmHy70PYZh4AaABAg",
+      "sentiment": "pos"
      }
     ]
    }
@@ -3468,7 +3478,7 @@
   },
   "10": {
    "n": 15,
-   "h24": 2,
+   "h24": 1,
    "sentiment": {
     "pos": 4,
     "neu": 4,
@@ -3538,12 +3548,12 @@
    ]
   },
   "11": {
-   "n": 25,
-   "h24": 0,
+   "n": 27,
+   "h24": 2,
    "sentiment": {
     "pos": 24,
     "neu": 0,
-    "neg": 1
+    "neg": 3
    },
    "daily": [
     {
@@ -3572,7 +3582,7 @@
     },
     {
      "date": "2026-11-29",
-     "n": 0
+     "n": 2
     }
    ],
    "topics": [
@@ -3589,46 +3599,46 @@
    ],
    "headlines": [
     {
+     "title": "안방서 무너진 레알 마드리드, 알라베스에 1-2 패배…음바페 추격골에도 역전 실패…레알, 선두 경쟁서 후퇴",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZUFdwa2xlbUJpaHFFampfXzdXN2k3QkxpbnFCQTFPS2pUTjBmellHZXZfS1Qzbjk4Z2tCUzZwU0lLMnROMTF1MXhvVQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
+    {
+     "title": "\"음바페 퇴장시킨 그 심판이 권력 과시\" '다이빙 퇴장' 벨링엄 감싼 무리뉴... 레알, 알라베스에 1-2패 '10연승 끝'",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zcFp5dmZXRHZRREFiN3BjMFNJQ2dEQ1hxc00wY3pUczBlVnpXdFUwakNjMzRvZWFQa2Rya0V4eVQxUWMxdXdLdGxHbEg4cXZnWk4xYksxMzVWUHVJbUU1eGVycUlxMGNmdGZmRlNpSFpYOEUtZm02MktlMGRKQQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
+    {
      "title": "[포토] 음바페 멀티골 폭발⋯ 레알 마드리드 챔스 5연승",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Dc1BOb2pZNTlwbWFrVlFSbE1jd3NOcEY3X0MwT1BRcVJYVThWOWgtOWk5OGNBcEtycU9FcFNnSm00SkpPSkR6VXJYS1BHT1d0eG5ZQml0RnI?oc=5",
-     "date": "2026-11-25",
-     "sentiment": "pos"
-    },
-    {
-     "title": "킬리안 음바페는 챔피언스 리그에서 수많은 기록을 세웠습니다.",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLU5wWGMyUm5WMzBEQ1ZXb0JvTUdDRjJEX2J3VVZOdGFjTFBDUmpFTGFiVms0OXdReTAtczByTFhPQm5xLUJWdUFxQ2RvMHlGeFJkME9FMVVwMVotMG4tYXhVZ0V4MGstUFZaUGg1TXRUd1JPUFdTdU1OeHBMMlU3VVZiTThfdi1UQWc?oc=5",
-     "date": "2026-11-25",
-     "sentiment": "pos"
-    },
-    {
-     "title": "음바페 멀티골",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNzZmM0IzOVlmbGlUamU1WXFqak1NQXQzbDRRZi1OWmlxaDFjeEpxZW5pTUFKajlibE5iNG5NVUFxNjJoQXFIYWN0TXczenprVzQ1cGIzQ19TbDBTX0RJU1hhT2xkejRBS0MyNzd4UUw2WGk0ZkxCanNKaXhmZThMWEsxY2hEWldGVmFj?oc=5",
      "date": "2026-11-25",
      "sentiment": "pos"
     }
    ],
    "comm": {
-    "n": 28,
+    "n": 32,
     "sentiment": {
-     "pos": 20,
+     "pos": 23,
      "neu": 7,
-     "neg": 1
+     "neg": 2
     },
     "top": [
      {
-      "text": "이정도면 스타선수들이 십시일반 모아서 모스만 생계 해결해줘야지 ㅋㅋ 보스만 덕에 지들 더 잘 먹고 잘 사는건데",
-      "url": "https://www.youtube.com/watch?v=tknLuHnFwF4&lc=Ugy7oUaCFCQ6EUU8gjV4AaABAg",
+      "text": "와 음바페 슛페이크 죽이네 진짜 ㅋㅋㅋ 화면으로 보는 나도 속았니",
+      "url": "https://www.youtube.com/watch?v=bLB08CfDIfQ&lc=UgyBpRi453CjkbTn29N4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "아이쿠~보스만은  열일을했는데\n진정 해택은못봤았다는게 아쉬워요😢😂😂",
-      "url": "https://www.youtube.com/watch?v=tknLuHnFwF4&lc=UgxSe-V5ZUVcOVEd7DV4AaABAg",
-      "sentiment": "neu"
+      "text": "ㅋㅋㅋㅋㅋ 존나 잘하네",
+      "url": "https://www.youtube.com/watch?v=bLB08CfDIfQ&lc=UgzT_NAVGlnqmJ3clbx4AaABAg",
+      "sentiment": "pos"
      },
      {
-      "text": "애초에 겨울 이적시장에 다 안팔듯 ,팔겠냐고 제발",
-      "url": "https://www.youtube.com/watch?v=GM8nprCbMs0&lc=UgwxKZS8o4SiH1T08Fp4AaABAg",
-      "sentiment": "neu"
+      "text": "역시 비니시우스랑 음바페랑 같이나오면 경기가 결과가 이상해지더라",
+      "url": "https://www.youtube.com/watch?v=bLB08CfDIfQ&lc=UgwfjotUEr_8ZxaV0tZ4AaABAg",
+      "sentiment": "neg"
      }
     ]
    }
@@ -3705,12 +3715,12 @@
    ]
   },
   "13": {
-   "n": 46,
-   "h24": 2,
+   "n": 51,
+   "h24": 5,
    "sentiment": {
     "pos": 34,
     "neu": 11,
-    "neg": 1
+    "neg": 6
    },
    "daily": [
     {
@@ -3739,7 +3749,7 @@
     },
     {
      "date": "2026-11-29",
-     "n": 0
+     "n": 5
     }
    ],
    "topics": [
@@ -3751,50 +3761,50 @@
     "원더골",
     "무리뉴 감독",
     "역전골",
-    "지단 비교",
-    "역전 결승골"
+    "다이빙 퇴장",
+    "지단 비교"
    ],
    "headlines": [
     {
-     "title": "무리뉴는 벨링엄을 지단과 비교하는 것을 거부했다.",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtWGZYU0hoTnJqcG5lLXNhc1Rzbjd4TnZXVGcwUzl4NXBySlRabExSV3JJZXhLam0wRVBxb3hmNVpaeG13WkhsdnVad3N0ZjhwTmVsV2NQaE00aHQ2VXM0V202WVpnbTI2QWVRaU5PM3FoRUx0WS1WZlVpZU4?oc=5",
-     "date": "2026-11-28",
-     "sentiment": "neu"
+     "title": "레알 마드리드는 벨링엄이 '악당'으로 몰린 날, 알라베스에게 충격적인 패배를 당했다.",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnRkLUZfUUdwM2xKcEIyZ2tYM0lwakVZWDlrd1JNUWxfWEVTQXNoZmNIUDgxbndZLXA2RmFBWUxyTGdUbmdqSFNvbEZqaFNTN2JVemxwZld1SG5aV3JCRmFsSkNvMFpveVZxTGJ2elIwVWpXRDlTa3lxLTR3NEJITUZXQWVrWWdXMU5jSUZuTQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
     },
     {
-     "title": "벨링엄·귈러 피해 레알 복귀 거부한 파스…‘같은 에이전시’ 포체티노 앞세운 맨유의 2027년 최대 타깃",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HSDd1dUg3SExqRmlWS01QUm5GYldBOF90cHhkOTBFTGtNTjlhQXdWUmN2QkE5UUo3UVBxZFY5U0Z5QWlhQTZTeV9KczB0M2w0c2d2SHZyOE55UHM?oc=5",
-     "date": "2026-11-28",
-     "sentiment": "neu"
+     "title": "\"음바페 퇴장시킨 그 심판이 권력 과시\" '다이빙 퇴장' 벨링엄 감싼 무리뉴... 레알, 알라베스에 1-2패 '10연승 끝'",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zcFp5dmZXRHZRREFiN3BjMFNJQ2dEQ1hxc00wY3pUczBlVnpXdFUwakNjMzRvZWFQa2Rya0V4eVQxUWMxdXdLdGxHbEg4cXZnWk4xYksxMzVWUHVJbUU1eGVycUlxMGNmdGZmRlNpSFpYOEUtZm02MktlMGRKQQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
     },
     {
-     "title": "도대체 부족한게 뭐야? \"죄송한데, 이 분이 질문이 더 남았습니다\" 외모, 실력에 인성까지...벨링엄, 여성 기자 질문권 지켜주며 '찬사'",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb3I3S2ZIUk5UbzhDVm5lM2RUQURxSC1aMTA1eFEzT3BBRmFycTluUGxXVlBDT05FVkJDbGhycTFnd21CVEo0RVM5bkZ3NEdGV0ItRXlYSDBfSTJ2LWtQSVhxX01xVi1TeFNGOVAzNHpHWno1UEcwcUlhSXN1elNEUHRicnhETHJnNFNZ?oc=5",
-     "date": "2026-11-27",
-     "sentiment": "pos"
+     "title": "‘왜 이러나’ 레알 3위 추락! 하위선 호러쇼, 벨링엄 다이빙 퇴장! 알라베스전 충격패",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBobkJSZVhaMkJiVUxXRFRBVnBrMjBDWkZTN0xvbXVGNF9IRExuN3EyUUd2NnFIY2RBV1MtVzRoVnJuLU85M0VuRXdpQXZJMWltd2JYQ2JYTF8zTzFfYlNRTlVzdG1LNjFvbF9ZWjV4UVBNQQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
     }
    ],
    "comm": {
-    "n": 27,
+    "n": 47,
     "sentiment": {
-     "pos": 27,
+     "pos": 47,
      "neu": 0,
      "neg": 0
     },
     "top": [
      {
-      "text": "진짜 존나 멋있음\n내가 본 선수 중에 간지 하나는 1황임",
-      "url": "https://www.youtube.com/watch?v=oviTQppNMNI&lc=Ugxi-9gY9du4buoDo_h4AaABAg",
+      "text": "무리뉴 엄청 흐뭇하게 웃는거 너무 보기좋다...",
+      "url": "https://www.youtube.com/watch?v=2HjdK93YHhI&lc=UgwY_NjrLEzA_DojOeF4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "얼굴 실력 몸 모든걸 가진남자 거기에 낭만까지.. 질투난다",
-      "url": "https://www.youtube.com/watch?v=oviTQppNMNI&lc=Ugx5e6QnA-aATIWr1aV4AaABAg",
+      "text": "무리뉴가 벨링엄 맘에 들어할 듯. \n그동안 스타성 믿고 자유분방한 선수들만 계속 만나다가, 스타성이 있으면서도 진지한 선수를 오랜만에 접해서.",
+      "url": "https://www.youtube.com/watch?v=2HjdK93YHhI&lc=Ugz7yOK6qcllwpla2qZ4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "벨링엄 축신의 경지에 이르렀다",
-      "url": "https://www.youtube.com/watch?v=CO8fNqT9RMM&lc=UgyPS6TqBvlpCWHXnWd4AaABAg",
+      "text": "This guy looks like a movie carácter what a player 😬😬😬😬",
+      "url": "https://www.youtube.com/watch?v=UW_E-GD4Ohw&lc=UgwefrbuPbPE_XwUYcd4AaABAg",
       "sentiment": "pos"
      }
     ]
@@ -3856,7 +3866,7 @@
   },
   "15": {
    "n": 19,
-   "h24": 3,
+   "h24": 1,
    "sentiment": {
     "pos": 6,
     "neu": 9,
@@ -4007,7 +4017,7 @@
   },
   "17": {
    "n": 26,
-   "h24": 3,
+   "h24": 2,
    "sentiment": {
     "pos": 6,
     "neu": 8,
@@ -4102,11 +4112,11 @@
    }
   },
   "18": {
-   "n": 37,
-   "h24": 9,
+   "n": 38,
+   "h24": 3,
    "sentiment": {
     "pos": 1,
-    "neu": 13,
+    "neu": 14,
     "neg": 23
    },
    "daily": [
@@ -4136,12 +4146,12 @@
     },
     {
      "date": "2026-11-29",
-     "n": 1
+     "n": 2
     }
    ],
    "topics": [
-    "논란",
     "부상",
+    "논란",
     "이적"
    ],
    "keywords": [
@@ -4153,6 +4163,12 @@
    ],
    "headlines": [
     {
+     "title": "\"충분히 피할 수 있었던 부상이었다\" 독일 언론의 충격 폭로... 무시알라 만류했던 콤파니, 고액 연봉 비판한 수뇌부, 결국 터져버린 비극 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpeFNTTFdoSFNONVBrektiT1RZZVZZbUNhX1JmX2JzazdBQWUwUEQxUkh4M2JUNnJTc0RxRE52cHNPaS0wck9MM19VTFBFVnpfQnVpTEdmX3NRNmI2bzktMWc2Y1E1ZHRqQWpOeUtIWdIBb0FVX3lxTFBpeFNTTFdoSFNONVBrektiT1RZZVZZbUNhX1JmX2JzazdBQWUwUEQxUkh4M2JUNnJTc0RxRE52cHNPaS0wck9MM19VTFBFVnpfQnVpTEdmX3NRNmI2bzktMWc2Y1E1ZHRqQWpOeUtIWQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    },
+    {
      "title": "바이에른 뮌헨 키미히 구단 비판…무시알라 공개 대응 반발 : 스포츠",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14V3dnTFNZOExtRlFrbXlVdGlBMFJHckNBaTh1MVZDZnlIU2FTVUc5MGp4QkdoQ24ybzA3T3pYMVBTUHo4U2Uxb2psTQ?oc=5",
      "date": "2026-11-29",
@@ -4161,12 +4177,6 @@
     {
      "title": "[오피셜] ‘충격’ 공식발표 “오른쪽 허벅지 근육 부상” 김민재 팀 동료 무시알라 또또또 쓰러졌다…현지선 올해 남은 경기 출전불가 전망",
      "url": "https://news.google.com/rss/articles/CBMirw1BVV95cUxORWs2NXN2LU1OYjJlN3Qxc3NkRGpwS2NwUzVlczgzN3p3VGRVZ2NIWVpHbHdGX0Nyb21nNHdwTHpGOFRPUGc4NldJVjRVVHJObHBTYXhNd3JyeFN4SXZTeGlUUjlXX25PR3JGSDdUYldyY3JIMWl0bXhRUC02VXhxMjRzU2xsYUZMQTJCMURVV0p3OU1DTTNFWkR3cDFwV0l5dGlYR2tuOU9wdzlNeldfcmo0TmRRb0E2Vm9SNTJSWVZVX3lTbUFrWmN6MlVXM25KQ3hZQ05FMzd4THV6REFxNkRFU3VVb2syS2tITzJvLVR6aVdDN0VPTTlsUkN5S0tHQ0hWN3VPTFZndzNLNE9jcWdwQnlvWWZpRi03RDNVcUpYTWcxNlNPajg4U1pMWGM0WFExTEpidk1fbjNXQk9tUXVLV0UyY2Eza1FkcVV2d2w1cUhOV0Eza25IbXlKanR3TGROSmhpU2NKdlRHMDJ1ZjJfSk1SZXhaOU5CbUI5VjhDTFFNc1VOR3VIbTM3bF8wYXpHYXhOMU5MejhYbzQ0WmxsUXNNcGtrOU5Lb1Q2WUkxbndTaUZlUE53YVNSYVF4WHJaYUhNOTFZQUlqUEpzWnRXb2o1MGRBaDh2MEhsdlktSWh2bnhFbjhhRTZWU3h5RUp5bXBZbXlwWFF2RG5nMWV3Rm1DVjJGNkpIRC1LLUEwRjhwLXJ3aXVxQXc5b1NmVU1Fb3NGN3k4NVB4dnByYmtEWXl3Y29DUDU0dnE1UEUxX3N4MTRUVWhMdnBCZmYteTBlTkdRTGdfYVJobEtUcmZQSG1keXl6d3NSUHN6TE1faEJfMHZKMEpzWlJLVExuWGo5ZncyOXY5VEtULWNpRzlJak5QMmNIeE9uTkJWWWQ1QngtZTlpVkRFT0NrRTRiVWVFYmhYTGhlb0VoQ3ZzZ191aFBhaV9uQm1zVUVQOW9qUTBZa3BGQmhlY3IzMVF0SkhET2VRZzZ6MVhyMUs2ZDV2aGdXN09hSlRoYXk3Vjd6WnNSaENqdEZ1MUhSaG56dE9xVGh3SHJ6SlN0eXh2WkhFRWh4cW5VZkhNMDBLTlJpRlhfUno0T3BIMDc4MW5wejZNTWFYd2pvaDJtRlZfNzVyNmNtMWNBSFA1bkVkWVNKOVd4cnFRRXNLc1RFclByT1RFRVNZamF5X3ZEYW1FcmZkcndES0xWN2VJaEtZUjFkS3lfbUVKODdtT3Z1RlJPYllScjNpa2V0ek55Z2x0VERyWFJxckxQYlhjbmY5cHAzclhBZTh2YVE4VEtxWHRSWXp3SHJHMDMxbmMxbnhjdkJJRmhQTUVzVXFzN1VtR2ZUN2ZSWWJtTGo5TTFlWHNjRVQ2ZnhscXRFRGo5bWNoams3Q0VNcjU2YU13Rmw4WG5tSzVGdHZYYzBFVl85dl9sTlNwX2I1ZmRzNUJkeXJVMmhHdU5UbUlKekdGdmtQM1BGaDBJV1RIWkpzbGdRUXVMZXJpQjZ5Qy1FalZZRVZGVThXbFFObFNaem1iR0hNZTFQcUVqVFJZb2ZCOTViR2dDOHpCd0xTT3laTW9aYVpTWlQ1SzFENFRLRzRGUmxSb2R3Ync1OWtmc2tfYUhQcG1nUFgwRFdJSjdtTFpoczBQY2ZOUzEzLXkyTUUyakZIZnVWSkFMNGh1OVNUb2YxMmtBaUFtc0JCWTU5NVN1SjctbWJ3N0FsbW1iNXZ4d0ZuWEMzekUtSnpfU2pMMTlUNF9RR1dHdjRFSFVHd25VeTJaX1JtYUhkU01OOTFJQ1ZneXQwMlN6bEktT3V1SHVIWnJSSFFxSzdCLTN2cS0yd3J0YWdZRWN5RTNlMjNmNk9xd0w1SGJYc1VvWWd6dE5LWkduS0tiSkFXOE1JLXdId0lqNFF5ZURyM1BRV2lwODEwaTFUM01udDd5bW9LeDdzWFVPcDR0bWdpV3hoMm1sVldEcXRHdGE2NUstdFFZbS03VUZqWlozUEw3WWpWNmhmNnpQUERlUjJTUkd1dHl5a01xX1FjbllwdmlGODRqRll2aEM1ay1HZ0VXRjZYWTdYY2EtUmp2WlR4ai1iTmlZZHd0TEFwLTdwTmlIMHMxTUd2YlBLYzgwa1JyVmZaZVdJZlZmRkpRdE5KTmN6eVp5RUZ0UmtwX3UzT3FyVjFraWFXSjdYZ3Z4RldGRnU2ZE55OVV1VjE5dmswUDdORU9zQVNjbjBySGJ4XzJjaTJTWUYzbk1iR1NIdGZXMVM4b29xeGwzaGRWNWFLRFBIUGsteWNN?oc=5",
-     "date": "2026-11-28",
-     "sentiment": "neg"
-    },
-    {
-     "title": "'김민재 뮌헨 탈출해야 하나'...부상 병동+무시알라 대우 문제! 뮌헨 내홍 폭발→콤파니는 \"관련 질문 답할 수 없어\" 회피",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CT1c0LWlLWVVLWXlQRlBNZEtmNmdsbGxpSHd1VW82X0h1REwwRmNMRTdfSlF5dVZNX01MUlBpdEUyajh2WlJFcHRXbFgzZVFyLUJEd0pfNkVTZThfTUxIb0FyVUl3bnBTTW1UbmxodElLc0Zf?oc=5",
      "date": "2026-11-28",
      "sentiment": "neg"
     }
@@ -4437,11 +4447,11 @@
    "headlines": []
   },
   "23": {
-   "n": 3,
-   "h24": 1,
+   "n": 4,
+   "h24": 2,
    "sentiment": {
     "pos": 2,
-    "neu": 1,
+    "neu": 2,
     "neg": 0
    },
    "daily": [
@@ -4471,22 +4481,28 @@
     },
     {
      "date": "2026-11-29",
-     "n": 0
+     "n": 1
     }
    ],
    "topics": [
+    "이적",
     "인터뷰",
-    "경기력",
-    "이적"
+    "경기력"
    ],
    "keywords": [
+    "FA 이적설",
+    "러브콜",
+    "재회 가능성",
     "성장",
-    "축구 지능",
-    "동료 조언",
-    "신체 능력",
-    "속도"
+    "축구 지능"
    ],
    "headlines": [
+    {
+     "title": "‘FA 임박’ 반 다이크, 살라와 재회? 튀르키예 ‘러브콜’...오현규와 맞대결 관심",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BWWRkck1udFlfb0ozc0VKV3ZURFd4T01ZclBEbE42OTh0c1B2SVEzaENkVUhXcWhKMS05Zm4yMmRjdjNSR2ticUN1Tk12b1F0OFA2Mi1VWWd0OWF2SEZEVzd0ZWk4dXhTb3IzUjRzMHVIdw?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    },
     {
      "title": "트레이 뇨니: 아버지는 축구 지능을 길러주셨고, 버질 반 다이크와 알리송은 성장을 도왔다",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WUDhTZmw3MUVncG9kcDh4TDNUMFd5ek0zcVVCSGxyWmNlT0dQbjNnYjZlQ0hjZXVDRG1PZmxBTk81TnZnem13ZE15alBJd0RySS1RWllNTkdVYlhUQWVj?oc=5",
@@ -4498,12 +4514,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50bEY5TG1sNDlPVU9zZjlDQlRfN3FtR29TWVFfZm1GQk5XTGFXREZMbnBralZ1dW9Ed2JDMVZvTWtTVTNZXzRiMlRORkdwSmZlM2RnTXpEdkJzemc?oc=5",
      "date": "2026-11-28",
      "sentiment": "pos"
-    },
-    {
-     "title": "‘세계 최고 CB’ 반 다이크, 리버풀 정말 떠나려고 하나...‘발롱도르 수비수’ 칸나바로 “나한테 세리에 뛰고 싶다고 했어, AC밀란에 딱이야!”",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMQ28xS1VuclpPOGVSZG11VHA0MGRJQVJ0OWh1cm9VLUpqUGxMa1hzTk9US3JVcWlmaUdNeUZ4MndfOXBoSFZNaVB0OTdXRk9jQmpJdzdORmc2M0JZM0g4OExxUjVqbGpaR3VESEpZM2Jsdw?oc=5",
-     "date": "2026-11-27",
-     "sentiment": "neu"
     }
    ]
   },
@@ -4824,10 +4834,10 @@
    ]
   },
   "29": {
-   "n": 0,
-   "h24": 0,
+   "n": 1,
+   "h24": 1,
    "sentiment": {
-    "pos": 0,
+    "pos": 1,
     "neu": 0,
     "neg": 0
    },
@@ -4858,12 +4868,24 @@
     },
     {
      "date": "2026-11-29",
-     "n": 0
+     "n": 1
     }
    ],
-   "topics": [],
-   "keywords": [],
-   "headlines": []
+   "topics": [
+    "경기력"
+   ],
+   "keywords": [
+    "맹활약",
+    "격차 벌림"
+   ],
+   "headlines": [
+    {
+     "title": "뎀벨레의 맹활약으로 PSG는 추격하는 팀들과의 격차를 더욱 벌렸다.",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96U1RmT2RYemNTT092NDVkaTgzN2UxRkdkMzlkeWNYZWpjTi1xWjJJYzlMdk5PRmstLTE2bVpiV2RadzFSSzF5TkJLNmVvaEVjdW9vTlhFRTMyR1FqZGd1TDY1ejFWckVrN2NIZ3RKY3c5aHlO?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "pos"
+    }
+   ]
   },
   "30": {
    "n": 0,
@@ -5051,7 +5073,7 @@
   },
   "33": {
    "n": 7,
-   "h24": 2,
+   "h24": 1,
    "sentiment": {
     "pos": 4,
     "neu": 3,
@@ -5121,12 +5143,12 @@
    ]
   },
   "34": {
-   "n": 58,
-   "h24": 26,
+   "n": 61,
+   "h24": 27,
    "sentiment": {
     "pos": 9,
-    "neu": 20,
-    "neg": 29
+    "neu": 21,
+    "neg": 31
    },
    "daily": [
     {
@@ -5155,7 +5177,7 @@
     },
     {
      "date": "2026-11-29",
-     "n": 1
+     "n": 4
     }
    ],
    "topics": [
@@ -5172,46 +5194,46 @@
    ],
    "headlines": [
     {
-     "title": "월드컵 함께 누빈 10년 우정…'축구의 신' 메시, 옛 동료 테베스 작별 무대 위해 아르헨티나행",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15cGg1c0FGbGNVa0pNOWEzR25VOHZKY0o0b2NsMG9oUEl0YUdCYXdpMllKeGl3bXVjeV9wYm0zXzhBd0w0UWZxZ0tRc29laEszVmItNXo1enJQb1k?oc=5",
+     "title": "'조기 귀국 가능성' 손흥민 초대박! '디펜딩 챔피언' 메시 충격의 1라운드 탈락...MLS 역대급 이변 발생",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1RXdxZlE5a29jOVRxNzRER0xkeVhJdU9JMzlSdUkzdDQ1MVZqZHdMV1R5UkkyWDJaVkRpQWlfT0hSU2JJREY1WERRNm1DNlJ0T3p5S1JscE9wX2hNVjRTeWJNQm9xblRIMjdTTmxPQjVMX3pUSHA4OXpJNE1GZw?oc=5",
      "date": "2026-11-29",
      "sentiment": "neu"
     },
     {
-     "title": "'슈퍼스타' 메시의 우승 도전, 1라운드서 '끝'…마이애미, MLS컵 탈락",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15SlpIVThxc2dHNENpYUhDQnNCTlB1cTdBeEJxSEh5Y3RLeVkwZTZwN3QzdkR2YWVabExlcHBiQjZxeVg1WE9acTl1YjQ2ZHVzcUJOenFjMXdJZWxPdnF4cQ?oc=5",
-     "date": "2026-11-28",
+     "title": "[오피셜]1라운드 충격 탈락 발생, 손흥민에게 대형 희소식...'역대급 우승 후보' 떨어졌다, '메시 친구' 수아레스 \"방심 없다\" 선언에도 2차전 패배로 탈락 확정",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HSXRFSk9HYkxaTUpzTWtIRlpHWHloNV9EYU9qLUZLeE53Y2FpdjZLNHN0LUs2R1E1Z3pGRDFsUmdLSEVJajhxNEJtZWoyMnNxS3l0dTQ0eXlqNUd2T1p1S2kzVFVJWGQtTFdCVjZWYktsNDJNTXJjeXNrRHY2UQ?oc=5",
+     "date": "2026-11-29",
      "sentiment": "neg"
     },
     {
-     "title": "'축구 역사상 가장 꿈같은 조합' 탄생하나…메시 출전 확정했는데 호날두까지 합류 가능성→맨유 레전드 깜짝 발언에 英 매체도 주목 \"근사한 크리스마스 선물 온다\"",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FVGc2ZWJ3UHpBcm1ZX2tUOHNoUmJoSWg4dkY1clM3TnRxQjRLOTJIVXNZcklROUI1Mzh4MVJNNFZjRV9TRTJfNU1ZU3huMG85WnR5MWFjVkF4alNXLTRRb2haS1NFZ0dVcmJzVXU1S0s?oc=5",
-     "date": "2026-11-28",
-     "sentiment": "pos"
+     "title": "메시의 침묵, 인터 마이애미 MLS컵 1라운드 탈락...2연패 도전 무산",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZU0psZ0M1eXN0QTR5SGx2YkJremczdUJlSkdJX0FJMlpDSWZmZHdYdVVlZ2FuV2YwZElaS1pfbUpuR3FJakhnS0VNU3lXcG5URlZn?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
     }
    ],
    "comm": {
-    "n": 23,
+    "n": 27,
     "sentiment": {
-     "pos": 7,
+     "pos": 11,
      "neu": 6,
      "neg": 10
     },
     "top": [
      {
-      "text": "나 호기견인데 메시 아들은 키 크게 자라서 메시보다 더 ㄹㅈㄷ 되는게 소망임",
-      "url": "https://www.youtube.com/watch?v=uzwh0-6tg3c&lc=Ugz_cjcYnjhx3h0D7rN4AaABAg",
+      "text": "네이마르아들축구검나잘하네 ㄷㄷㄷㄷㄷ",
+      "url": "https://www.youtube.com/watch?v=uzwh0-6tg3c&lc=Ugyk8hmPQHiiF-FMW_x4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "나중에 호날두아들\n메시 아들\n경기 재미겠다",
-      "url": "https://www.youtube.com/watch?v=uzwh0-6tg3c&lc=UgwXnWrJ9DB2fX3tYGR4AaABAg",
-      "sentiment": "neu"
+      "text": "아들들 플레이에서 부모의 축구철학이 보이네ㅋㅋㅋㅋ 호날두 단단 간결, 네이마르 화려함, 메시 극한의 효율ㅋㅋㅋ",
+      "url": "https://www.youtube.com/watch?v=uzwh0-6tg3c&lc=UgySXzkpkCM7HpiAXz14AaABAg",
+      "sentiment": "pos"
      },
      {
-      "text": "메시 아들이랑 호날두 아들 축구로 싸우면 누가이김?",
-      "url": "https://www.youtube.com/watch?v=uzwh0-6tg3c&lc=UgyO5e43uZtzP4fqOOt4AaABAg",
-      "sentiment": "neu"
+      "text": "메시아들한테서 메시가 보인다..",
+      "url": "https://www.youtube.com/watch?v=uzwh0-6tg3c&lc=Ugz_PnqSMU6Lebs05ut4AaABAg",
+      "sentiment": "pos"
      }
     ]
    }
@@ -5287,27 +5309,27 @@
     }
    ],
    "comm": {
-    "n": 57,
+    "n": 61,
     "sentiment": {
-     "pos": 41,
-     "neu": 3,
-     "neg": 13
+     "pos": 43,
+     "neu": 4,
+     "neg": 14
     },
     "top": [
      {
-      "text": "나 호기견인데 메시 아들은 키 크게 자라서 메시보다 더 ㄹㅈㄷ 되는게 소망임",
-      "url": "https://www.youtube.com/watch?v=uzwh0-6tg3c&lc=Ugz_cjcYnjhx3h0D7rN4AaABAg",
+      "text": "확실히 키작은 누군가보단 멋있네",
+      "url": "https://www.youtube.com/watch?v=PXZJwoP7BVw&lc=UgxU5mTe1kOhzO-q02p4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "두두렸두",
-      "url": "https://www.youtube.com/watch?v=PXZJwoP7BVw&lc=UgxLiE7UM8Mp9y-SsxZ4AaABAg",
+      "text": "날두 억까하려는게 아니라 실력으론 ㄹㅇ 까고 싶지 않음...근데 인성은 좀;; 예전엔 젊고 혈기왕성해서 그랬다고 쳐도 30살 넘어가도 똑같아서 나이도 나이인데 아직도 가끔은 제멋대로 어린애 같음..",
+      "url": "https://www.youtube.com/watch?v=PXZJwoP7BVw&lc=Ugw_XE_FgcEMCEOT6Q14AaABAg",
       "sentiment": "neg"
      },
      {
-      "text": "나중에 호날두아들\n메시 아들\n경기 재미겠다",
-      "url": "https://www.youtube.com/watch?v=uzwh0-6tg3c&lc=UgwXnWrJ9DB2fX3tYGR4AaABAg",
-      "sentiment": "neu"
+      "text": "날두 점프력은 숫자로 설명하면 좀 짜침\n점마는 공중에서 져본적이 없음",
+      "url": "https://www.youtube.com/watch?v=SNir_vKFbiM&lc=UgzoHxyr7Ncy_ZQj6NJ4AaABAg",
+      "sentiment": "pos"
      }
     ]
    }
@@ -5462,11 +5484,11 @@
    ]
   },
   "39": {
-   "n": 68,
-   "h24": 21,
+   "n": 69,
+   "h24": 12,
    "sentiment": {
     "pos": 14,
-    "neu": 36,
+    "neu": 37,
     "neg": 18
    },
    "daily": [
@@ -5496,7 +5518,7 @@
     },
     {
      "date": "2026-11-29",
-     "n": 3
+     "n": 4
     }
    ],
    "topics": [
@@ -5508,10 +5530,16 @@
     "계약 연장",
     "훈련 불참",
     "멀티골",
-    "출전 불투명",
-    "주장"
+    "옵션 발동",
+    "출전 불투명"
    ],
    "headlines": [
+    {
+     "title": "맨유 팬 기뻐할 英 BBC '비피셜' 떴다, 페르난데스 계약 1년 연장 옵션 발동…그러나 재계약 여부는 여전히 '불투명'",
+     "url": "https://news.google.com/rss/articles/CBMivgpBVV95cUxOX1l1NUhFaVh0VUQxRjFnSmVnU1FaazFyTWFEV1FPbDhyYUhxbUltT1ZOanVsbWhxY25OeUxpQXh5SnJ5Y0ZBTUdrWmxnQ0hVdU83cXNUT01SZTNZdjR5M2dYMlBMM3h3REI3c3VkVUNwNGFfaDNReU5hVWlQa1JTU1ExY1Z2VVlBWGxlM2hoLUlzRWhyMG5oRTVEUGFCN3RPdWthelg1UmFpd1NaRVRTb0NzZV9SSWhkcHAtaGp0VjdZQnowUVF2emNTUHA5VkNWVnZoSm9QaDFITUlaMXBPam14X0dSRjFNcDhDcXZYcnlSUUFDdVY5bkJwbkNpY3ZYS1YtOV93Y3J6NE9uSXpabWxUdGdrNUtWQ2lIMTdQeG1JYjhYajQ1bTY5NGZWUkZHckJhUkJzVmNFQm9SVnREV2FmVEw5cExEU1pRNkY1Mk9GZnpMTXVBWnVzblgwT29VNjhVNUV0NWZ4aHlNdjUxbmZZRmkzSjJZdUFaa0VTWHc1TENNYmlvWEdoZWRSZVN2bjhxc2hGLU1NR0ZmbV9wYV9kemRUN2hYQXZTTEtGank5TnRFNVp1blZQUVVVMFQ5RkpIRDBveGRhQXNYMGlqemVJb1BybjE1Y1BOS2JrMk1LM3Fib0F4OS1IcUJCWnAxa1dnZkVDM1R0QzB2M3RnSGNoaEJYenpRckJ3clFqWE1uV1lnNHVIQVpyTDJHcTNDdWJpaXZjeXFGbm1rR0tfMTZvOU1lbVNsbmRSS3BaRkR4ekROZThpRF9Bd1FvR1RJOExQTzdYMEJUc3JmTlYxRzN4MHV6VmkyVjd4YnRwWG9sX0g4NjJZRm1fY05BeW1Gcmd2dEhlaFNTQW9pN2EtNkFfQm05SXR1ZjRTdTNKTVJiN3R6MThuSG5xNVBJcDI2dDV6TVZ4VWp6QkVrNnpiR1U0T05LMEk2QVRvUEt0ZjVaS05mTlNjREFlMGtnblMtdzRITEpVaEhBczM3SWJFWXJHTTM1bnVCWkg1U2oyM1AxVFBMNEZXUGdwbmk2d1VqdGdLQjNlbEw4QzZoS21uaFBsYzFGenhUN3pqbUI0SkJuaVhLSlRhem1tM2NUR0ZwTFRKUFdhUF93SWhGRmlKTHUteHZBWm9ZM0FzQ0NqZ3V4U2Zmak9FMHE3c1hhRVZEMzF1MFpsS29DdkdRSjJNeFVRcV9pR3ZOVXdkaUphWjBWYi1FeWZQQ1B3SHdFNF9NamFGRTV1aVFZTGlHU0ZlcTdMXzdTZTZ5d251TEVtYUpoQmpSZ0Q0LW04dXBvcVhPZk4zdW1UTGx4amZYbFVDdENxaEdQZXprb2tQYkliZ25oOUhsa3NoMTN4U1U5a29Ecnl2VENnX0hxYWhPTWkzU0NkekNtRWZZdDlGYzhabXB0eVRPLW5MUURxaWRpM1VXdndmV1Q1bHJiTFVRLXFDX0tUZWQ5aHAyWkRwZXlIYzlEaURvM1BpVHFUbjA2QnJIM0kwQ3BqZk1MeE9qdE4wZ1diWkkyUXlQdzdHZ2huWi1WbzlFa2c1UU92c0FVNXd5TnNrbjBTUkl6V2VnMGZ1dUdDdHpqUmJuZWpmMlB4S2VOSUxiZ0RiV2l6UG9rQnBPZjJGZDN0LXZCOXB1SER2ZVI4ektGZFRwcTZnUEVnZXpaamVVZ25uRTFZdjRTYnRPS2VVbnc4ZlN0eHNQS3BrZ0h3S05NckV4MEwzMHBzd2lSTUhKYmFROWlTbXJfMjdiLW9LLXpMc3ZCMGZudFhBdE1lM2dOWGQzbmxtbHBB?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    },
     {
      "title": "맨유 페르난데스 주급 협상 중단…이적 가능성 제기 : 스포츠",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UTk44NlBQT1FENXZ6WWpST0NvZWhxTTI1bEJuQ3d4Rmxia2Joai1PX2pxdHdvUndiUXlEYmlaQ251VXpYejBTZHlFaw?oc=5",
@@ -5523,36 +5551,30 @@
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ET1VDQzlNUXJaWHpSZUNkVGU5aFYtNWY5bEtDcV9oR1BiaFhBazR2TGpWd09ZVE1zeFNGMHgwSnRLOS1vOUdoYkQtaw?oc=5",
      "date": "2026-11-29",
      "sentiment": "neu"
-    },
-    {
-     "title": "‘비피셜’ 英 BBC 떴다, “1년 연장 옵션 발동”…맨체스터 유나이티드, ‘캡틴’ 페르난데스와 2028년까지 1년 더!",
-     "url": "https://news.google.com/rss/articles/CBMigwlBVV95cUxNWnBYVHlpTXRXLXF2d2dwVmZTU2Q2UnlUSVdCdHYxUFV2NVRid2xwaGI5eWdXQ0xxTUUxU1BGZjZsWFdPaHdUaTNiOE1UTGkxTzFfTVEyNHZJMHk4MU1NVVVseEtKNDNHVFA2czhteFF2MU11N0dPN2RtektRaDU5SnpVdTVUX3R6Nk9mdEFjU0drZHhPVGliSjhzQkEzRVZuNDV5bDQxU25EZlIzMk9oakMzZGdYY1JUTTUzenhxS0ZldS1GeDBkTVFrcUpEcXQyOGdBT3RoU2dMOHM3M050M0JpWWtrU3dXWndQck1lUEhrLTFMVzRnaEpHMnlNTldwNGJIaUdmMW1MSzh1UnN0VFlCTzhMOENzbWtqUi1rNnAzbVc0SXVrSktVNjhjYzN5ZVhlYmlpMkNDTUZ3blRCUWM4ZG1uU1ZMUHZ4VC0tbmQ3LXptdmdkcWxuS19MMTNPd1cwYTFvNERBb29nY0U3ak5sd2lZSEprVnd5X1gwWGY2UktEVHk5SzFpek96ZEdoWmZUM2ZLeXl3Q2lNcS1XN2RXWE5yLWllbUozTlU1aFp0NFFjSWx2MlZJM0ZoWVVsaUlWWEwtdDRGNG0wOF9jS2JUa0gyVWdBbDlRRnlBcGxiWDRCeXRrQXdKdDQ1ZmZyc2lpX2F0N1FXc1ZkTlNjcldXLV9sQzRKVkIyOVFtNm16RTctZlN0MjhkTFpPR3lxMEk2UUtGaE42cGV5ZW5NblFKRnVMV2VjVmx2N2pRMHVSeXlNRnJoaURhX1RZVHJJQy13d09aeU1LTERHOHI5N1NBUDQ1aTNBQWJsZmttRmZER3lBSDlLdENvMVZOT3VxaGhZZ2phOGpwNGs2WTJzOVVSYnk0QjVybFd3MkdhdkR0WHdDdXJ6UEJxeXRPWnZlXy1LU3RTaHVwQXd2UXRmMWhlcHVIbmpmTnM4bkFZbHByLUZhWk1mS3hUWDVlczRJV2NjOFFYbmZhbmp5QW9rMFNRblpMOEpiWUd3cF93b28xM0ZiMzNaMXNLQ0V1dldaLTRRYjJld3NfWmhUMGpod3ZEbkxZd1ZrWnEtc1pkQU50enZmWTNBNnBSTlVSQmtpZmVWaXhnYV9kZ245MGV0MXByRFROaldzVVNmZTJHeGo1VkVDcjItOXRDSU1mT3J1WVdsbnQ2VXJtNnU3WDdqOFlfRlpKOXR1OGVVYWVGUTIwMG9KN3lHaUM2QTJzUHpOMnh1cnlOSWRkak5TZE1GWjZkalpIWkpkWmdhWm5ObzBxWWc1bmlOWXJCNHNiWDhHeDNvbW5NbWFuTmloN2xrQkl1dXVmRy10b0hZblI4anJybWFZdHdqWDdMWFctYlBiRGlOQzl5bXRWQ1ZmMFZqT1JQdElnZDNoZWJaM0FnS2NKMkIzMHJFS1hzd2lfa29wYldwQURiT0pPMjFfRFRCYlpkZDhtRU00a1NXRWxGWHdMTXM1bEpORW1ZemFKeGJ4Q1Jpbk9nUU5PRTZ6Y1VvdjhzcVl4alB0V2M5UmxBR3ZUVTA?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "pos"
     }
    ],
    "comm": {
-    "n": 20,
+    "n": 23,
     "sentiment": {
-     "pos": 7,
+     "pos": 9,
      "neu": 2,
-     "neg": 11
+     "neg": 12
     },
     "top": [
+     {
+      "text": "역시 체래우 출신들은ㅋㅋ",
+      "url": "https://www.youtube.com/watch?v=WCswqTkZMoY&lc=UgxFKCQInidz3Zntn_l4AaABAg",
+      "sentiment": "pos"
+     },
+     {
+      "text": "브페가 레전드인건 맞지만 나이들고 폼이 떨어지고 있으면 재계약이 아니라 보내는게 맞음 그게 선수랑 구단 모두에게 좋은거임 그래도 암흑기였는데 부상없이 잘 뛰어줘서 고맙다",
+      "url": "https://www.youtube.com/watch?v=4cltPQS5pq8&lc=UgxcCiXkFheENICRCgl4AaABAg",
+      "sentiment": "neg"
+     },
      {
       "text": "아스날에게는 익숙한 레알산 공미",
       "url": "https://www.youtube.com/watch?v=4cltPQS5pq8&lc=Ugw8No-27hOQH8smNX94AaABAg",
       "sentiment": "pos"
-     },
-     {
-      "text": "이 정도면 레전드 해줘라\n영광의 시절만 함께한 사람보다 어려울때 안떠나고 있어준 사람이 더 대단하지",
-      "url": "https://www.youtube.com/watch?v=4cltPQS5pq8&lc=UgwGXc5xYtVWR9MI2lZ4AaABAg",
-      "sentiment": "pos"
-     },
-     {
-      "text": "억까 없이 솔직히 챔스 맨날 가는 거라면 아스날 가는게 맞긴함 그리고 경쟁자 없고 닥 주전으로 뛸 pl  빅클럽은 솔직히 맨유 밖에 없긴함 그래서 프로젝트 매려적이다 느낀게 브페 데체자 같은데 아마도",
-      "url": "https://www.youtube.com/watch?v=4cltPQS5pq8&lc=UgzXOYGgFPkRnT1lsyF4AaABAg",
-      "sentiment": "neg"
      }
     ]
    }
@@ -5774,12 +5796,12 @@
    ]
   },
   "44": {
-   "n": 9,
-   "h24": 1,
+   "n": 10,
+   "h24": 2,
    "sentiment": {
     "pos": 2,
     "neu": 2,
-    "neg": 5
+    "neg": 6
    },
    "daily": [
     {
@@ -5808,7 +5830,7 @@
     },
     {
      "date": "2026-11-29",
-     "n": 1
+     "n": 2
     }
    ],
    "topics": [
@@ -5819,11 +5841,17 @@
    "keywords": [
     "공개 비판",
     "질병 은폐",
-    "퇴장",
-    "머리채",
-    "무승부"
+    "상대 머리카락 잡아당김",
+    "다이렉트 퇴장",
+    "주장 사고"
    ],
    "headlines": [
+    {
+     "title": "'부상자만으로도 미치겠는데 주장까지 사고 쳤다' 콤파니도 속 터질 노릇...키미히, 상대 머리카락 잡아당겨 다이렉트 퇴장 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55STZuWDRIeVZWaEdxOFRTYVB0R0pja0pXYVhwSGlSVXV3a2NDOEpZZExodV9fMmRSXzZ4RHNEdlZyZ2FfR0hHMGQyZjdsTlZWNmxGMm1GbGZ4cHYyZGNvdkt2R2dPZjMyNEHSAW9BVV95cUxNOWZxcEFrSnNBcnF4MGVCYjFEWEY0SFRRbHE3VGF6dWtCTGNVRXN2MkRJdnFUUWVscy1oZ2Vwb3pVT05OU0JJYXpTQW5hWThhemNrdlUwdXZBQXRKV0VURld5WVBtUnR4YmZEb0pnLW8?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
     {
      "title": "'키미히, 상대 머리채 콱' 충격 퇴장 바이에른, 함부르크 원정서 0-0 무승부...김민재 풀탕임에도 선두 탈환 실패 - 머니투데이",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xTjBqNlJyY3JvanRxc1J5M0l3b1dncUthN2Q3RWxlN1VVbU1UMG9ySlBHUzJEbVVvWjNvNXpJcXdFSTFXaTA3SEFiZHpCNGlNUURPSWg0c1lobWJBcW52QS1SVGZOOUtIVlA2a3R0VdIBb0FVX3lxTE0xTjBqNlJyY3JvanRxc1J5M0l3b1dncUthN2Q3RWxlN1VVbU1UMG9ySlBHUzJEbVVvWjNvNXpJcXdFSTFXaTA3SEFiZHpCNGlNUURPSWg0c1lobWJBcW52QS1SVGZOOUtIVlA2a3R0VQ?oc=5",
@@ -5835,12 +5863,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fWjdRQ0pMa1h4N1RLRGlNYWp4R25uVzRwOE9fcWk4TzlrcVpvQkxaelpmbGhPV0h6a2lQYTVLNm80czMtbDdWX3ZNX1FxUkk0bHhqMEtOeEhxQ2c?oc=5",
      "date": "2026-11-27",
      "sentiment": "neg"
-    },
-    {
-     "title": "키미히, 챔피언스리그 113경기 출전으로 독일 선수 역대 5위 등극",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PRWV3Uzh4VHBCZWhvUnExYnA1SmtPTDY3YkZFS2RKUGRUNDMyRFRVSE0wNWxQTndtaERiMnpBZ1RSd2Z4ckl2alFaM1gzR2FrY3JWMFVKQjZaSDA5WTE4T0FWeF81dGc?oc=5",
-     "date": "2026-11-27",
-     "sentiment": "pos"
     }
    ]
   },
@@ -6127,12 +6149,12 @@
    ]
   },
   "49": {
-   "n": 3,
+   "n": 4,
    "h24": 1,
    "sentiment": {
     "pos": 3,
     "neu": 0,
-    "neg": 0
+    "neg": 1
    },
    "daily": [
     {
@@ -6149,7 +6171,7 @@
     },
     {
      "date": "2026-11-26",
-     "n": 0
+     "n": 1
     },
     {
      "date": "2026-11-27",
@@ -6165,15 +6187,15 @@
     }
    ],
    "topics": [
-    "기록",
-    "경기력"
+    "경기력",
+    "기록"
    ],
    "keywords": [
     "공격 효율",
     "분당 득점",
     "팀 내 1위",
-    "4골",
-    "원정 승리"
+    "선발 제외",
+    "로테이션"
    ],
    "headlines": [
     {
@@ -6183,26 +6205,26 @@
      "sentiment": "pos"
     },
     {
+     "title": "문도 데포르티보: 바르셀로나, 챔피언스리그 원정서 대규모 로테이션… 파우 쿠바르시·하피냐 선발 제외",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LYTVZQlJzclVOMXA5RjF5bS1kNU14QnNqTTJ6eGNLQVh2cFNsM200T2d3RVByOVNNQXFWeHdVTmIxQjIwZklDanM5UElqenRLeUI0VmtsZlExczNHdzJZ?oc=5",
+     "date": "2026-11-26",
+     "sentiment": "neg"
+    },
+    {
      "title": "바르셀로나 사바 FK 원정…4골 하피냐 앞세워 맞대결 : 챔피언스리그",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oUVhsYWhDbGtkcUZrWkRJcXNyRUV0OTU0aTZTM2dpVWJqQkt5enRaS0p5NlE0RzVfZll0XzYwaUd3RDhzb1c1ODQ4OA?oc=5",
      "date": "2026-11-25",
-     "sentiment": "pos"
-    },
-    {
-     "title": "2026년 유럽 5대 리그 득점 순위: 도니엘 말렌 26골로 1위, 하피냐·해리 케인 21골로 공동 2위",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1S2I4b0g3a3pfa2ZwVHVCN05WeUxDcDVlSVd0Z3lxQl9iOXJnUnlLM081Qm95ZXI0a3V6R01rT0hGaG1OUC1NS3JrVUt2UGhzMG9DdjQtOW9RTkpDaE5GZWdueGRZQmduRVJ2ZGNpZHpBbnVBTVE?oc=5",
-     "date": "2026-11-24",
      "sentiment": "pos"
     }
    ]
   },
   "50": {
-   "n": 2,
-   "h24": 0,
+   "n": 3,
+   "h24": 1,
    "sentiment": {
     "pos": 0,
     "neu": 2,
-    "neg": 0
+    "neg": 1
    },
    "daily": [
     {
@@ -6231,22 +6253,28 @@
     },
     {
      "date": "2026-11-29",
-     "n": 0
+     "n": 1
     }
    ],
    "topics": [
+    "경기력",
     "대표팀",
-    "이적",
-    "인터뷰"
+    "이적"
    ],
    "keywords": [
+    "부진",
+    "슈팅 0회",
+    "박스 내 터치",
     "월드컵 불참",
-    "훈련",
-    "이적설",
-    "충성 발언",
-    "부인"
+    "훈련"
    ],
    "headlines": [
+    {
+     "title": "첼시 ‘에이스’ 콜 파머의 부진은 언제까지...노팅엄전 슈팅+박스 내 터치 ‘0회’ 대굴욕",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZ3BrVnprOUdZQW9ZdTA1dGlwUl9SOWhMMzRTXy1YSVpCRmc0bWpXZ1g1LUZXUTF1U0QtY1RrYVVwYkZZUlVCMFltTjRnbzdUemF4Nk5SLVBHamdwWENDU3VvV3MtY0hOSmFSMXlNMVc5YmxD?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
     {
      "title": "2026년 월드컵에 나오지 않은 콜 파머, 오히려 더 열심히 일한다.",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYnp0RHdsVVk1WHZUby1lUHFKMGhSTTJvMjRaSk5ndkVNYWx0TU1NMFY2UGRuY2RkbzNBOWZvcHl2eHZ5NDhFcFhaY2hnemZNLVZhMzRpNXlydVNTVi03cl9rTHA1emJkYmQ3TWtiRkxDaVlzVXo5b2dQeWRhXzUwZ0pYcTVtZld3ZEJnYUpwcmdxUmM1NndWODRwRTZlVno3cHdESWlwdW1vWHF5U2FZ?oc=5",
@@ -6451,10 +6479,10 @@
    ]
   },
   "55": {
-   "n": 3,
-   "h24": 1,
+   "n": 4,
+   "h24": 2,
    "sentiment": {
-    "pos": 0,
+    "pos": 1,
     "neu": 1,
     "neg": 2
    },
@@ -6485,7 +6513,7 @@
     },
     {
      "date": "2026-11-29",
-     "n": 0
+     "n": 1
     }
    ],
    "topics": [
@@ -6494,12 +6522,18 @@
    ],
    "keywords": [
     "부상",
+    "수비",
+    "몸싸움",
     "포지션 변경",
-    "팀 부진",
-    "리그 패배",
-    "원정경기"
+    "팀 부진"
    ],
    "headlines": [
+    {
+     "title": "[첼시 노팅엄] 델랍 온몸으로 막는 카이세도",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzc0pfNFFvY2otVFlCSDlHYWZvaGVxZ0FqQXBLa0ZTV25xUXc2ekN6dldudDBsVXFRUW5IZU5YbFFhVnBtR2cwWlVaWW54cHptWENiWmJ3UHdZalJvam53WFFKTHkyOUJBd3RsTnl3?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "pos"
+    },
     {
      "title": "'카이세도를 센터백으로?' 알론소의 이해할 수 없는 용병술, 첼시의 추락은 어디까지...리그 6패+최다 실점 2위",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tb1NQalp6OGhoVERIMWtNZFpOUm5BOXowOE4xbnpnX0NpczBXNzZUUXVTZHZSLUhoeEp3LV9mQUtBREc1ZnppZHdub2k5dFl6bjdvazh5Um9sNVkxbllzSkQyczVocGxseHJRa09JMlZBWGNG?oc=5",
@@ -6511,12 +6545,6 @@
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE44cjJqTFI0UjFJN2EwOXV2RWVsNDd0UUNzN2lKUUlNOXNvc0VOZmdaOXZmYmwtNXR2RXBiTFVlRThCVFo1UjV5cw?oc=5",
      "date": "2026-11-25",
      "sentiment": "neu"
-    },
-    {
-     "title": "주포 빠지니 5경기 무승에 고작 2골… 첼시 골잡이 주앙 페드루 연내 복귀 어렵다, 카이세도 부상까지 설상가상",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYQ1pWMHdQQW15UHdJQ3hZSjVSd3E4Z21fMUZZcld2WkNFZWo5am54OThYMWhMd0lLRGhWTnZZQ05BQk8xQWZOLTFqazlmVlFtVWNHY0R6MGE3VXlTTWJBX1pURDVOLTNLZnpfbmln?oc=5",
-     "date": "2026-11-24",
-     "sentiment": "neg"
     }
    ]
   },
@@ -7317,7 +7345,7 @@
   },
   "120": {
    "n": 7,
-   "h24": 1,
+   "h24": 0,
    "sentiment": {
     "pos": 0,
     "neu": 0,
@@ -7548,7 +7576,7 @@
   },
   "177": {
    "n": 1,
-   "h24": 1,
+   "h24": 0,
    "sentiment": {
     "pos": 0,
     "neu": 1,
@@ -7785,13 +7813,67 @@
     }
    ]
   },
-  "237": {
-   "n": 6,
+  "228": {
+   "n": 1,
    "h24": 1,
    "sentiment": {
     "pos": 0,
     "neu": 1,
-    "neg": 5
+    "neg": 0
+   },
+   "daily": [
+    {
+     "date": "2026-11-23",
+     "n": 0
+    },
+    {
+     "date": "2026-11-24",
+     "n": 0
+    },
+    {
+     "date": "2026-11-25",
+     "n": 0
+    },
+    {
+     "date": "2026-11-26",
+     "n": 0
+    },
+    {
+     "date": "2026-11-27",
+     "n": 0
+    },
+    {
+     "date": "2026-11-28",
+     "n": 0
+    },
+    {
+     "date": "2026-11-29",
+     "n": 1
+    }
+   ],
+   "topics": [
+    "경기력"
+   ],
+   "keywords": [
+    "공 컨트롤",
+    "경기 장면"
+   ],
+   "headlines": [
+    {
+     "title": "[첼시 노팅엄] 공 컨트롤 하는 모건 로저스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QY0taOGRvVkp0enI0d1hIaGlGeUxOUEJ3MHNwaUtGdnhoUXB5MGgzWnNlRzViTUl1MnVfelU1czQ5Zjd5OUhvTU1kN2RjWjJwazVVVkVKMHhmaVRQUGpOTHROSUxNeDRoSWFtazRR?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    }
+   ]
+  },
+  "237": {
+   "n": 7,
+   "h24": 0,
+   "sentiment": {
+    "pos": 0,
+    "neu": 1,
+    "neg": 6
    },
    "daily": [
     {
@@ -7812,7 +7894,7 @@
     },
     {
      "date": "2026-11-27",
-     "n": 3
+     "n": 4
     },
     {
      "date": "2026-11-28",
@@ -7825,8 +7907,8 @@
    ],
    "topics": [
     "논란",
-    "인터뷰",
-    "경기력"
+    "경기력",
+    "인터뷰"
    ],
    "keywords": [
     "은퇴 고민",
@@ -7849,8 +7931,8 @@
      "sentiment": "neg"
     },
     {
-     "title": "구단 허락 없이 입 열었다 ‘논란’…포파나 무단 인터뷰 파문, 사령탑까지 진화 나섰다",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42WXZPcjcza1Ixb1ByQWRRdG93TmFZOHhzWkFyLThCZ2I5WG1MVUlaeWtMNERJOWRLZ3MwanlBRVZCMVBxc2lMT29JeHVoek02QlFkVWZzMVB6NnM?oc=5",
+     "title": "노팅엄 포리스트전 3-2 패배에 첼시 팬들, 웨슬리 포파나에게 야유",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWFOVHFDbHJqSU1xYVRwdWxwUlVJNEhuaWpocVJwdUs4QjQ5aXdLa2JwSWpaTkxQcWQySERNM2VNTmdWVWRhQVBzbW5rSThaUDh1Y0x6Q29qSmZ4d25WMU1QX3RkSGVqa0NPLXVCZENDNGhJdVFsbEd0dGJoMkloV3EyM21EWU9rblRobUQyZURWUkl5UG9CVUluVQ?oc=5",
      "date": "2026-11-27",
      "sentiment": "neg"
     }
@@ -8117,7 +8199,7 @@
   },
   "421": {
    "n": 5,
-   "h24": 2,
+   "h24": 1,
    "sentiment": {
     "pos": 5,
     "neu": 0,
@@ -8305,11 +8387,11 @@
    ]
   },
   "473": {
-   "n": 2,
-   "h24": 1,
+   "n": 3,
+   "h24": 0,
    "sentiment": {
     "pos": 0,
-    "neu": 0,
+    "neu": 1,
     "neg": 2
    },
    "daily": [
@@ -8331,7 +8413,7 @@
     },
     {
      "date": "2026-11-27",
-     "n": 0
+     "n": 1
     },
     {
      "date": "2026-11-28",
@@ -8346,11 +8428,11 @@
     "부상"
    ],
    "keywords": [
-    "결장",
     "출전 불투명",
+    "결장",
     "더비",
-    "무릎 충격",
-    "단순 타박상"
+    "훈련 소화",
+    "더비 출전"
    ],
    "headlines": [
     {
@@ -8358,6 +8440,12 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SY2tpUW5BcWdiQ2lBU3pYaF9NTUpHSnNVM0pSRFJOY2ZqbW8wem80eEJQYmhWc20zMmJ5OHpmX0YzODVtNUhlY0JlcDBxVEFvT0VEWF9PN2trUGZoWVR6Z1ZVSDNwNlNseXlKSTh3?oc=5",
      "date": "2026-11-28",
      "sentiment": "neg"
+    },
+    {
+     "title": "기자: 무뇨스, 내일 훈련 소화 시도... 머지사이드 더비 출전은 불투명",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92VHdsa2ZOTXgtS2xwaVV5cERsakxBMmZ0dFBIOEktdV83MU91UHFyRjRyY3lBdGg3ZUxVeGR6MXRiYjZCX1M1enY4UVZVLWhwZ2s4eG5sUkFaaXc2UlFv?oc=5",
+     "date": "2026-11-27",
+     "sentiment": "neu"
     },
     {
      "title": "“무뇨스 단순 타박상이면 좋겠는데” 3-0 완승에도 웃지 못한 이라올라 리버풀 감독, “무릎에 충격 받았다”",
@@ -8476,12 +8564,12 @@
    ]
   },
   "495": {
-   "n": 11,
-   "h24": 0,
+   "n": 12,
+   "h24": 1,
    "sentiment": {
     "pos": 9,
     "neu": 2,
-    "neg": 0
+    "neg": 1
    },
    "daily": [
     {
@@ -8510,7 +8598,7 @@
     },
     {
      "date": "2026-11-29",
-     "n": 0
+     "n": 1
     }
    ],
    "topics": [
@@ -8527,6 +8615,12 @@
    ],
    "headlines": [
     {
+     "title": "‘징계 여파? 그냥 마레스카가 못하는 거야’ 前 잉글랜드 공격수, 마레스카 전술 역량 맹비난...“홀란드·셰르키 방치하고 있어”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fUFVkY1gwOG1HRDRMU0N1SXo5MmdpQVllZWFGeElPQ0g4aEEtTDBPWVZNaDRRM3BXbUtMZS1FNjYwZm1IbkZVUExQOXBIaGVfeHo1ckJzYURRX0RBSGc4empKbEszWWVPUkQwV2F2RF82LUp3?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
+    {
      "title": "맨시티 셰르키 동점골…나폴리와 2-2 무승부 : 스포츠",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1STVpPSjFRcDNTWUhKQk9PbnV6eWlib3RDajRjM1hSalhaNU5oamNUdGhodlJkMlRQaWtnbVg2UmdmZHJrQW1PQWZPZw?oc=5",
      "date": "2026-11-27",
@@ -8537,18 +8631,12 @@
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yQ21kQ0tvVHc3ZnF4N2ZsQ2puQmxLVnJyOWZ0Xzc3bHNiTlVNLXNPRzg4anlPT1BHTXJWMEpBM0RmZW5lbElsRkQxUnVBSTVXZ1JLM1lOd3lVUnA0ME1IaVk5Z3pKMXAwNXc?oc=5",
      "date": "2026-11-25",
      "sentiment": "pos"
-    },
-    {
-     "title": "라얀 셰르키, 이번 시즌 8골로 프리미어리그 선수 중 4위, 엘링 홀란·티에르노 바리·니콜라스 잭슨 뒤이어",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vc1BURVRkSGpOelR2ajNYLTYwRXEzak1qZ0VDdXA3a0IzRnpsUUhDR3RJY05xYmo5d29xanh2czNvd1Eybk95bXBnd2lmd2lRYlFUbzRRN3ZkeWZmZ3JfX1ZQVFI?oc=5",
-     "date": "2026-11-25",
-     "sentiment": "pos"
     }
    ]
   },
   "505": {
    "n": 3,
-   "h24": 2,
+   "h24": 1,
    "sentiment": {
     "pos": 0,
     "neu": 1,
@@ -9151,6 +9239,60 @@
     }
    ]
   },
+  "568": {
+   "n": 1,
+   "h24": 0,
+   "sentiment": {
+    "pos": 0,
+    "neu": 1,
+    "neg": 0
+   },
+   "daily": [
+    {
+     "date": "2026-11-23",
+     "n": 1
+    },
+    {
+     "date": "2026-11-24",
+     "n": 0
+    },
+    {
+     "date": "2026-11-25",
+     "n": 0
+    },
+    {
+     "date": "2026-11-26",
+     "n": 0
+    },
+    {
+     "date": "2026-11-27",
+     "n": 0
+    },
+    {
+     "date": "2026-11-28",
+     "n": 0
+    },
+    {
+     "date": "2026-11-29",
+     "n": 0
+    }
+   ],
+   "topics": [
+    "경기력"
+   ],
+   "keywords": [
+    "경기 장면",
+    "기쁨 표현"
+   ],
+   "headlines": [
+    {
+     "title": "[첼시 노팅엄] 기뻐하는 제수스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFVUJIdUk2Y2VlazZiOTMxVEctS0ljZTlWaWc1M29ra0x1Vzh5eWt1QkluSzZZcDJYWlpoSjBOVmJEN1lqX0V5Z3U4TVF3MFJEbldWVC1td2Z1RkJqOFFCdDg1Qy1UeHJkdGhIY3FB?oc=5",
+     "date": "2026-11-23",
+     "sentiment": "neu"
+    }
+   ]
+  },
   "575": {
    "n": 1,
    "h24": 0,
@@ -9387,7 +9529,7 @@
   },
   "646": {
    "n": 8,
-   "h24": 4,
+   "h24": 3,
    "sentiment": {
     "pos": 0,
     "neu": 0,
@@ -9779,10 +9921,10 @@
    ]
   },
   "725": {
-   "n": 10,
-   "h24": 2,
+   "n": 11,
+   "h24": 3,
    "sentiment": {
-    "pos": 8,
+    "pos": 9,
     "neu": 1,
     "neg": 1
    },
@@ -9813,7 +9955,7 @@
     },
     {
      "date": "2026-11-29",
-     "n": 2
+     "n": 3
     }
    ],
    "topics": [
@@ -9825,10 +9967,16 @@
     "득점",
     "챔피언스리그",
     "결승골",
-    "진땀승",
-    "리그 경기"
+    "감독 찬사",
+    "진땀승"
    ],
    "headlines": [
+    {
+     "title": "‘결승골’ 알바레스에 찬사 보낸 시메오네 “또 한 번 훌륭한 경기 펼쳤다”",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xZWRBR0V0UjJxbGozaEUzMS1icTNNQXBVdEZrTGl3QXd3d1NvcHdRMTFHYVdHOU1DZ1R6VVZDdTdRU1ZRUkZQa1F0S1A2NE54TUtvRFZwdmhUeTZscXpuZ2xkTdIBY0FVX3lxTE9xZWRBR0V0UjJxbGozaEUzMS1icTNNQXBVdEZrTGl3QXd3d1NvcHdRMTFHYVdHOU1DZ1R6VVZDdTdRU1ZRUkZQa1F0S1A2NE54TUtvRFZwdmhUeTZscXpuZ2xkTQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "pos"
+    },
     {
      "title": "'이강인 시즌 3호골' 아틀레티코, 강등권 엘체에 3-2 진땀승 '훌리안 결승골' [리뷰]",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oMUFVc01aNkw2b2p3SHVCMHV4VkhtNUtjcTczNGR3WW9tbmNmRHQ3TVJJZkRyT09CQngtTzd2TVp0M2UyXzFpSkVzU1pfSzM1YmZMVkloOHRSVlNWaWJ5VHhlWjRKVHQwODNaN1JWNkMzdw?oc=5",
@@ -9840,12 +9988,6 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOC1FY01yQTVHM1BfYXY5Q01pMVhJVENYaWxsTGUtUWNlTV9RdnR4S1lPVk9QUzFLcl8wTzlFSEFCaHRrbnlDR3ItSmJCUEJiVEhRNmJPYTJEYmtaWFRsQWlWT01fYVFGQVJ0NEp1WkpVX0JDb29OaHVzNVVjV0Z3WERTOG82SXhwSXdv?oc=5",
      "date": "2026-11-29",
      "sentiment": "pos"
-    },
-    {
-     "title": "파리 생제르맹, 겨울 이적 시장 앞두고 알바레스 문의했지만 아틀레티코는 \"이적 불가\" 입장 고수",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhbF9zd2t3RG5JeW9vbUNvdUVBeldRT2M5ODdlOHQ5YklFT0twTmhNSS1ZYTN1N29HeUR1blA0YTdxa2NpeV9Fa2ZOcTBfSGdORWM2Um5BX1RidDk2a09j?oc=5",
-     "date": "2026-11-26",
-     "sentiment": "neu"
     }
    ]
   },
@@ -9901,6 +10043,61 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rMjB0N0M1b0d1LURWaDZPTEQ2UlRRT1M3M0RTZFU0em1DOGJ5NWhZMFpuTjhaX1NDTU9leThCMERUWG9OcUtDcFBSOXJHRU9HU3NXcUd5S2piMXV5YzZjQ3ZlQ0RJU2xZUUNwNzFTdmR2V3hM?oc=5",
      "date": "2026-11-25",
      "sentiment": "neu"
+    }
+   ]
+  },
+  "727": {
+   "n": 1,
+   "h24": 1,
+   "sentiment": {
+    "pos": 0,
+    "neu": 0,
+    "neg": 1
+   },
+   "daily": [
+    {
+     "date": "2026-11-23",
+     "n": 0
+    },
+    {
+     "date": "2026-11-24",
+     "n": 0
+    },
+    {
+     "date": "2026-11-25",
+     "n": 0
+    },
+    {
+     "date": "2026-11-26",
+     "n": 0
+    },
+    {
+     "date": "2026-11-27",
+     "n": 0
+    },
+    {
+     "date": "2026-11-28",
+     "n": 0
+    },
+    {
+     "date": "2026-11-29",
+     "n": 1
+    }
+   ],
+   "topics": [
+    "경기력",
+    "기타"
+   ],
+   "keywords": [
+    "경고 누적",
+    "출전 불가"
+   ],
+   "headlines": [
+    {
+     "title": "[오피셜] 이강인 초대형 악재! 로메로 없는데 '아틀레티코 수비 핵심'까지 빠진다...푸빌, 경고 누적으로 바르셀로나전 출전 불가",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02Q0o1Y2k1UHF1anl6bU1QUHJVQ1lWeWp2Rl9uMWxWNnp2MTB5ZTZ6Mzl3OHBpNHJ5OW1STUJFQnZPUm5hWWtxYmVycVJuSnBzcllaRklveXhfd1FSMkdEbVRvUGg2emhxVERIdEdZaUpyZ1ZW?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
     }
    ]
   },
@@ -10380,10 +10577,10 @@
    ]
   },
   "788": {
-   "n": 1,
+   "n": 2,
    "h24": 0,
    "sentiment": {
-    "pos": 0,
+    "pos": 1,
     "neu": 0,
     "neg": 1
    },
@@ -10394,7 +10591,7 @@
     },
     {
      "date": "2026-11-24",
-     "n": 1
+     "n": 2
     },
     {
      "date": "2026-11-25",
@@ -10422,11 +10619,19 @@
     "논란"
    ],
    "keywords": [
+    "라민 야말",
+    "칭찬",
     "램파드 비판",
     "부당한 대우",
     "공개 비난"
    ],
    "headlines": [
+    {
+     "title": "마르코스 알론소 \"여전히 라민 야말을 의심하는 사람들이 있지만, 그 나이에 그만큼 이룬 선수는 아무도 없다\"",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xdTg1RkVsRGswbWRQcm1NcU16TWF6SVYtUEtXSkc1bXIwVlcteEV2dC1seF9qUlgxbFp6MlJtcWNOQkdTS0NrRFZPZWN4YjI3LUszbUw2emhDM3pUbndZ?oc=5",
+     "date": "2026-11-24",
+     "sentiment": "pos"
+    },
     {
      "title": "마르코스 알론소 \"램파드는 나를 부당하게 대했고, 모두 앞에서 나를 비난하며 거짓말을 했다\"",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bG1kUGh6N2dOdTAyWmk5VDljalp2WnRGNV93TzBMN2pvWDliamJRLUxrMzd5ZmpFb2VnUENFc1RYZHp5aFJXVE9Ta01EVnllb1FlYXpjdkNQanlhNFdB?oc=5",
@@ -10437,7 +10642,7 @@
   },
   "817": {
    "n": 1,
-   "h24": 1,
+   "h24": 0,
    "sentiment": {
     "pos": 0,
     "neu": 1,
@@ -10557,7 +10762,7 @@
   },
   "942": {
    "n": 1,
-   "h24": 1,
+   "h24": 0,
    "sentiment": {
     "pos": 0,
     "neu": 1,
@@ -10775,7 +10980,7 @@
   },
   "1127": {
    "n": 3,
-   "h24": 1,
+   "h24": 0,
    "sentiment": {
     "pos": 3,
     "neu": 0,
@@ -10967,27 +11172,27 @@
     }
    ],
    "comm": {
-    "n": 18,
+    "n": 25,
     "sentiment": {
      "pos": 17,
-     "neu": 1,
-     "neg": 0
+     "neu": 4,
+     "neg": 4
     },
     "top": [
      {
-      "text": "최고다",
-      "url": "https://www.youtube.com/watch?v=NAzdacq8XQ8&lc=Ugw8Roinr0NPE2C7RfJ4AaABAg",
-      "sentiment": "pos"
+      "text": "송민규 황희찬 정우영\n엄지성 김민수 양현준\nLw 경쟁 치열하다 ㄷㄷ",
+      "url": "https://www.youtube.com/watch?v=5at9eslFVIg&lc=UgxDd7Dlxdxp_aDzjy54AaABAg",
+      "sentiment": "neu"
      },
      {
-      "text": "43:22 침소에들라하라 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅜㅠㅜ 사이버도화살은 숨길수없다",
-      "url": "https://www.youtube.com/watch?v=C-08TgKgpmE&lc=Ugx5nVdpjEc-Kq0cZ4V4AaABAg",
-      "sentiment": "pos"
+      "text": "존나 못하네",
+      "url": "https://www.youtube.com/watch?v=5at9eslFVIg&lc=Ugzjejil7H4EKF7sIgJ4AaABAg",
+      "sentiment": "neg"
      },
      {
-      "text": "살롱드립에서 9트쫑보다 킹덤 보고 왔는데\n욕하고 입 잘터고 무대 잘하는 만능캐인줄 알았는데\n그냥 사람이 진국이네. 인생 2회차야 뭐야\n왜캐 진중하게 상담 잘해주는거야 말도 잘하고 생각의 깊이가 다르네...",
-      "url": "https://www.youtube.com/watch?v=C-08TgKgpmE&lc=UgynyZIXA0Omc8exaMR4AaABAg",
-      "sentiment": "pos"
+      "text": "그 단짝친구는 늙었으면 등번호좀 넘기고 국대좀나가라~ 제발",
+      "url": "https://www.youtube.com/watch?v=5at9eslFVIg&lc=UgyD2cMUAcsPubhllDh4AaABAg",
+      "sentiment": "neg"
      }
     ]
    }
@@ -11642,22 +11847,27 @@
     }
    ],
    "comm": {
-    "n": 2,
+    "n": 4,
     "sentiment": {
-     "pos": 0,
+     "pos": 1,
      "neu": 1,
-     "neg": 1
+     "neg": 2
     },
     "top": [
+     {
+      "text": "얼굴값하네🎉",
+      "url": "https://www.youtube.com/watch?v=4ST51GfNdSU&lc=UgySQa06w6UWSTiRZSl4AaABAg",
+      "sentiment": "pos"
+     },
+     {
+      "text": "저 말을 하는 중에도 지만 생각함",
+      "url": "https://www.youtube.com/watch?v=4ST51GfNdSU&lc=UgwrgE0LdUHP1BoKvxB4AaABAg",
+      "sentiment": "neg"
+     },
      {
       "text": "난 강인이 중앙 미들에서 뛰는 거 보고 싶다. 오른쪽 그만 보고 싶음",
       "url": "https://www.youtube.com/watch?v=B1Au8shozIA&lc=Ugzr0Jh5-0M9cEbFur54AaABAg",
       "sentiment": "neg"
-     },
-     {
-      "text": "⚽ 다음 설영우 vs 이재성 맞대결, 둘 다 선발로 볼 수 있을까요? \n(댓글로!) \n구독하면 매주 코리안리거 소식 받아 보실 수 있어요.",
-      "url": "https://www.youtube.com/watch?v=WuwXzrwPQ3M&lc=UgwZEJNDCrliJ6RiC3F4AaABAg",
-      "sentiment": "neu"
      }
     ]
    }
@@ -12264,26 +12474,26 @@
     }
    ],
    "comm": {
-    "n": 32,
+    "n": 50,
     "sentiment": {
-     "pos": 29,
+     "pos": 47,
      "neu": 2,
      "neg": 1
     },
     "top": [
      {
-      "text": "햐~~완전 폼 직이네~~민규가 희망이다~~",
-      "url": "https://www.youtube.com/watch?v=4-WerF57yx4&lc=Ugy1LQa4iwkvNECgwcF4AaABAg",
+      "text": "요즘 폼 좋네",
+      "url": "https://www.youtube.com/watch?v=Mk4qXAQ-fXY&lc=UgzB1VHmZnB3lY0zmmF4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "황희발씨찬보다 더 잘함",
-      "url": "https://www.youtube.com/watch?v=drZ7v9ZiJoQ&lc=UgxQXHmooXRBbOS_lfN4AaABAg",
+      "text": "지금 몸이랑 자신감이랑 완전 물올랐네 ㅎㅎㅎ",
+      "url": "https://www.youtube.com/watch?v=NXwtwBYhbcg&lc=UgyrW37HgZ6MbM0_IWB4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "골 기가막히네~~~~🎉",
-      "url": "https://www.youtube.com/watch?v=4-WerF57yx4&lc=Ugy5nHPHJRlnPoqffQN4AaABAg",
+      "text": "진짜 황소는 송민규였네",
+      "url": "https://www.youtube.com/watch?v=NXwtwBYhbcg&lc=UgwTl4jI_NyC-4RW9uJ4AaABAg",
       "sentiment": "pos"
      }
     ]
@@ -12393,9 +12603,9 @@
     }
    ],
    "comm": {
-    "n": 18,
+    "n": 19,
     "sentiment": {
-     "pos": 18,
+     "pos": 19,
      "neu": 0,
      "neg": 0
     },
@@ -12411,8 +12621,8 @@
       "sentiment": "pos"
      },
      {
-      "text": "10번 간지",
-      "url": "https://www.youtube.com/watch?v=_5w7XKfKFUo&lc=UgxavQlWnbGFndF6ezl4AaABAg",
+      "text": "의도가 다분했다",
+      "url": "https://www.youtube.com/watch?v=GlfKDpLmgME&lc=UgzsjO85s-Fna_2oaZN4AaABAg",
       "sentiment": "pos"
      }
     ]
@@ -12472,13 +12682,18 @@
     }
    ],
    "comm": {
-    "n": 8,
+    "n": 9,
     "sentiment": {
      "pos": 0,
-     "neu": 3,
+     "neu": 4,
      "neg": 5
     },
     "top": [
+     {
+      "text": "양민혁이 누구?",
+      "url": "https://www.youtube.com/watch?v=m0-HuRY8_lg&lc=UgzlSXXX1rS_CS_Kxmd4AaABAg",
+      "sentiment": "neu"
+     },
      {
       "text": "니가뛸수있는건 상주상무란다",
       "url": "https://www.youtube.com/watch?v=BMIGEmc4Nnk&lc=UgxlvHU8Bh2GSXmPJ-x4AaABAg",
@@ -12488,11 +12703,6 @@
       "text": "아직 상무팀 있나?ㅋㅋㅋ",
       "url": "https://www.youtube.com/watch?v=BMIGEmc4Nnk&lc=Ugz-8ZNLJmOLFnOhWtl4AaABAg",
       "sentiment": "neg"
-     },
-     {
-      "text": "양민혁은 김병지한테 이용당한거지",
-      "url": "https://www.youtube.com/watch?v=BMIGEmc4Nnk&lc=UgyFH8lyTw9lucc-u_R4AaABAg",
-      "sentiment": "neu"
      }
     ]
    }
@@ -12606,13 +12816,18 @@
    "keywords": [],
    "headlines": [],
    "comm": {
-    "n": 7,
+    "n": 8,
     "sentiment": {
      "pos": 7,
      "neu": 0,
-     "neg": 0
+     "neg": 1
     },
     "top": [
+     {
+      "text": "의조야.. 골만 넣어야지..",
+      "url": "https://www.youtube.com/watch?v=D98paWY6zwE&lc=Ugw9q44ln0qXWHssix14AaABAg",
+      "sentiment": "neg"
+     },
      {
       "text": "넣는 건 다 잘하는 의조형😂",
       "url": "https://www.youtube.com/watch?v=SWYxG-c9zSY&lc=UgyBob5-OEyJEt7iAc94AaABAg",
@@ -12621,11 +12836,6 @@
      {
       "text": "황의조는 너무 잘 넣는 바람에 디른 걸 넣어버렸다",
       "url": "https://www.youtube.com/watch?v=SWYxG-c9zSY&lc=UgyPjeuayMhPhbvKfgN4AaABAg",
-      "sentiment": "pos"
-     },
-     {
-      "text": "저래 잘했는데 ..",
-      "url": "https://www.youtube.com/watch?v=SWYxG-c9zSY&lc=Ugw7bXWxGnzHPsk-OT94AaABAg",
       "sentiment": "pos"
      }
     ]
@@ -12695,13 +12905,18 @@
     }
    ],
    "comm": {
-    "n": 8,
+    "n": 9,
     "sentiment": {
      "pos": 0,
-     "neu": 2,
+     "neu": 3,
      "neg": 6
     },
     "top": [
+     {
+      "text": "가뜩이나 이지역 폭탄지대인데 🇬🇪그루지야만 더 위태위태 해졌네.",
+      "url": "https://www.youtube.com/watch?v=qqzaCiRvfcE&lc=UgzVebTdgp4nZ0xgqRx4AaABAg",
+      "sentiment": "neu"
+     },
      {
       "text": "흐음",
       "url": "https://www.youtube.com/watch?v=qqzaCiRvfcE&lc=Ugw6dM7weJyDWgm7jeF4AaABAg",
@@ -12710,11 +12925,6 @@
      {
       "text": "흥민이 믿고 현규 데려왓다가 동상 세우는 이야기 싹들어감 ㅋㅋ",
       "url": "https://www.youtube.com/watch?v=2za6LfdDyJs&lc=Ugyh_E1xMiQnD5lG9LB4AaABAg",
-      "sentiment": "neg"
-     },
-     {
-      "text": "못가는거임 ㅋㅋ",
-      "url": "https://www.youtube.com/watch?v=2za6LfdDyJs&lc=UgyKYKorAzvrlhIYWeF4AaABAg",
       "sentiment": "neg"
      }
     ]
@@ -12895,27 +13105,27 @@
    "keywords": [],
    "headlines": [],
    "comm": {
-    "n": 20,
+    "n": 24,
     "sentiment": {
-     "pos": 16,
-     "neu": 2,
+     "pos": 18,
+     "neu": 4,
      "neg": 2
     },
     "top": [
      {
-      "text": "김주성 감독님 재밌는 분이었구나 너무 재밌게 잘 봤어요 😊",
-      "url": "https://www.youtube.com/watch?v=CWMh_yLJECo&lc=UgwXnHQjZjMZuSpZeo94AaABAg",
+      "text": "FA김주성타형",
+      "url": "https://www.youtube.com/watch?v=OKY-5gbxvEk&lc=UgxXT0WPlQVXQnMaojB4AaABAg",
+      "sentiment": "neu"
+     },
+     {
+      "text": "이 조합 넘 좋네요 ~~ 세분다 흥하시길 !! 응원해요",
+      "url": "https://www.youtube.com/watch?v=OKY-5gbxvEk&lc=UgzrnsQFUEvn63yq1IJ4AaABAg",
       "sentiment": "pos"
      },
      {
-      "text": "알바노는 신이야",
-      "url": "https://www.youtube.com/watch?v=md0M7HBiJyg&lc=UgyaxyjLZdVbAl7kw1R4AaABAg",
-      "sentiment": "pos"
-     },
-     {
-      "text": "ㅋㅋ 김주성형님 농구계의 박찬호시네 ㅋㅋ",
-      "url": "https://www.youtube.com/watch?v=CWMh_yLJECo&lc=Ugxl8vY6hi_VmXO3pGR4AaABAg",
-      "sentiment": "pos"
+      "text": "* 더 해설즈 타임라인\r\n00:00 오프닝\r\n04:32 김주성 & 주성타 첫만남 비하인드\r\n07:45 주성타 채널 근황\r\n09:18 FA 김주성 콜라보?\r\n10:14 추위를 많이 타는 김주성 위원\r\n12:57 주성타의 영향력(?)\r\n17:12 김주성 위원의 원래 성향?\r\n34:58 주성타의 질문ㅣ김주성 위원, 해설에 자신이 있었나?\r\n37:09 밸런스 게임",
+      "url": "https://www.youtube.com/watch?v=OKY-5gbxvEk&lc=UgzDjSvfG7-m05XN1DB4AaABAg",
+      "sentiment": "neu"
      }
     ]
    }
@@ -13505,7 +13715,22 @@
      "date": "2026-11-24",
      "sentiment": "pos"
     }
-   ]
+   ],
+   "comm": {
+    "n": 1,
+    "sentiment": {
+     "pos": 1,
+     "neu": 0,
+     "neg": 0
+    },
+    "top": [
+     {
+      "text": "루빅손 득점해군,",
+      "url": "https://www.youtube.com/watch?v=JygPUMoeHdA&lc=Ugxg_BPO1aqlzAh-03p4AaABAg",
+      "sentiment": "pos"
+     }
+    ]
+   }
   },
   "10872": {
    "n": 1,
