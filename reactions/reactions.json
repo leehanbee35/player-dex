@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T21:33+09:00",
+ "generated_at": "2026-11-30T05:54+09:00",
  "window_days": 7,
  "source": "구글 뉴스",
  "tracked": [
@@ -2636,18 +2636,14 @@
  ],
  "players": {
   "1": {
-   "n": 136,
-   "h24": 3,
+   "n": 198,
+   "h24": 75,
    "sentiment": {
-    "pos": 15,
-    "neu": 53,
+    "pos": 80,
+    "neu": 50,
     "neg": 68
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 13
-    },
     {
      "date": "2026-11-24",
      "n": 72
@@ -2662,47 +2658,51 @@
     },
     {
      "date": "2026-11-27",
-     "n": 17
+     "n": 18
     },
     {
      "date": "2026-11-28",
-     "n": 6
+     "n": 7
     },
     {
      "date": "2026-11-29",
-     "n": 3
+     "n": 71
+    },
+    {
+     "date": "2026-11-30",
+     "n": 5
     }
    ],
    "topics": [
     "경기력",
-    "인터뷰",
-    "기록"
+    "기록",
+    "인터뷰"
    ],
    "keywords": [
+    "멀티골",
     "코리안 더비",
     "침묵",
     "플레이오프",
-    "패배",
-    "공격포인트"
+    "패배"
    ],
    "headlines": [
     {
-     "title": "'손흥민 은혜' 입은 토트넘 충격! 매년 1000억 벌어줬는데 파급력 여전…계속되는 수익 \"팬들은 쏘니 절대 잊지 못할 것\"",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPaER5NmpDLVFWOTItXzdQZ3licmV1NmRiQ3hVWVd1b1VtclRWbnNnQUFYUUdJaUxqTGZCQVZPdGRZTjBlb1IwRVpEeDZOLXliaVJ3SmRjNkxXY01aWjU5MGlTSV9KZVRsSzgxTzU3TF9TekhOWlRyMnRPMG1wQQ?oc=5",
-     "date": "2026-11-29",
+     "title": "손흥민, 멀티 골 작렬…벼랑 끝 LAFC 구출",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZRF9aQ2IzZjhJRmI3VE5IWlJicFJEaFM0S3lZUExMaUx4YUlmWnJTekVNZll5MFRtSDNzLVRUbkx3S281WTZnUmtibEhlQVpyTEtzWk05RW5zMzJkVVlxczZHWkhGSnc?oc=5",
+     "date": "2026-11-30",
      "sentiment": "pos"
     },
     {
-     "title": "손흥민 침묵 깨야 산다…벼랑 끝 LA FC, 안방서 반격 도전",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03dGZVUjNXQmc2cVppNnAtX2phc1B6bjNrc0l5amtVUEN2TnVSVmwzTmdNOFBNQnBQWl9XVHNlcWF5NDk2ZEhJa2N6eHhsWEhUYURWMl8wUy1pUHVuSmVJTA?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "neu"
+     "title": "'45일 만에 득점 대폭발' 손흥민, 드디어 '미국 꼴찌' 오명 벗었다...7계단 올라서며 763명 중 756위 기록 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zOWZwU2tqcHJEVmFaQjN1QS1hMnlMT1pjcGd6d0hoMmtIYVc0YmZGTldHWXZPVHdmN0tqRzZLZEYxeG56MTlDbDB2YnhCUTNseThQRHN4Um1iTzAwZXlMRlJRemEtcVZNSGfSAW9BVV95cUxPcDdIMzA1TVVTQktBdy1GWmtuQ1hoWGVzX3JHZ01OYmgzLVFYUWVLN1U4OExUODQ4bXdBTGp3NlNMcHVRTHR6bTh2Q0NBSVB2ei15aTRyOC05WW5ObElTR2l1Y1J4aHVwdzB6ZGV1aDA?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "pos"
     },
     {
-     "title": "'SON 파트너' 부앙가, PO 2차전 앞두고 \"손흥민과의 호흡, 이제 쉽지 않다\" 충격 고백 - 머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80ZzFwb0hFV2NuTWxUdWhBZUpxekdCLTQ4TjRpNGxqNFlXZUxkM21GS1l2VjBpTFhZT2hrQmttQng4ZEJ5QzhsU0FtWE9veEM1WFlLNTBKWF9xdkc3VzhlMWpBV19CaFhJdmE3ZjZTc9IBb0FVX3lxTE80ZzFwb0hFV2NuTWxUdWhBZUpxekdCLTQ4TjRpNGxqNFlXZUxkM21GS1l2VjBpTFhZT2hrQmttQng4ZEJ5QzhsU0FtWE9veEM1WFlLNTBKWF9xdkc3VzhlMWpBV19CaFhJdmE3ZjZTcw?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "neg"
+     "title": "7번 유니폼 손흥민·이강인, 7분 만에 ‘골 가뭄’ 털었다",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDc3VXVEeFE4WjMycnU2dU9Fcm12aTVZeHpFTkI5ZHFRRXh1NTZOUl9QVHA3eVFhUFhtTDF1bmRsTkUyRHBDYldMWVJSLXYwcnlSdjdMM0d3SFJjMzNJaldyRGF3XzBZRVFZUDRzWEdmamRFd1pLa05kcC1qVEwwRFNHdmU4MGZsR3A4?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "pos"
     }
    ],
    "comm": {
@@ -2732,18 +2732,14 @@
    }
   },
   "2": {
-   "n": 113,
+   "n": 114,
    "h24": 19,
    "sentiment": {
-    "pos": 37,
-    "neu": 40,
-    "neg": 36
+    "pos": 41,
+    "neu": 39,
+    "neg": 34
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 7
-    },
     {
      "date": "2026-11-24",
      "n": 12
@@ -2766,7 +2762,11 @@
     },
     {
      "date": "2026-11-29",
-     "n": 17
+     "n": 24
+    },
+    {
+     "date": "2026-11-30",
+     "n": 1
     }
    ],
    "topics": [
@@ -2777,34 +2777,34 @@
    "keywords": [
     "최고 평점",
     "역전패",
-    "자책골",
+    "무승부",
     "풀타임",
-    "패스 성공률"
+    "자책골"
    ],
    "headlines": [
     {
-     "title": "두 경기 연속 ‘선발’ 김민재, 팀 내 최고 평점 맹활약…다시 찾아온 기회서 주전 경쟁 ‘청신호’ 켰다",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCZEpzQlpxdFdOOHdDdG1ZV3A0dTBMV2lVZ3ctNmdtZ3h0aDVWWmRDS0ZubmRXaEt2NUJHRHZqVWp4T2F6X1I4OWwwZG1FbkJfaW5rcWZkMzl2MFlQaWfSAWNBVV95cUxNWmRBUl9naGtXaWtySlhGZXBJN3FDUE1feGZSNGdmYjRiUlBJVjJlSGFkd21EVmY3MjVkWTA2cWNWTDZoelpCU0p4MjlnVVp6VHh5dDJMRTgzR2lvc0I2RjNzQmM?oc=5",
-     "date": "2026-11-29",
+     "title": "10명 싸움에도 버텨낸 뮌헨… 김민재, 현지 최고 평가 받았다",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zRzNBZ082d0djeE0xVjJ3TzZUZzlaenlVVnd6bEtzU2oydWNqOTJuU2U3NFN1d01KbUNDd0dTbWx2alJZTktRUkJaTnBSal92OXpmV1Z2cXFYUnlRY0NrLWNB?oc=5",
+     "date": "2026-11-30",
      "sentiment": "pos"
     },
     {
-     "title": "’김민재 풀타임’ 뮌헨, 수적 열세 속 함부르크와 무승부…코리안더비서 마인츠 승리",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUaGFNbmlqcVRUUWtzaVYwOEE1SnBfZlprYTVHS01iTGZlTjNxUjJXaklxUXN4NGJmRV9NbjFsLUs4NE9uUndRT25icnROODlqdUc3UHlFWWViNmFjcVJabWtqZnJsTm8?oc=5",
+     "title": "[공식발표] \"충격 소식!\" 김민재, 또또또 동료 잃었다...\"의무실 터져나갈 지경\" 만능 자원 라이머마저 수술→'3개월 OUT' 유력 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12RFhLbGRsTVQ1RDZfTXlsNGNYSUV3WUVUYkFnc2FfaFpWWGk1ckVjQ3NpS3ZUVFFJQmI1R3BOX1Z6SzJXRVB0TDRRY3ZPSV84U3owdVdiLS1YQkphT1JUMDdaRDhuTWdjOGfSAW9BVV95cUxNQ2d4OVdFZFJraHRlRUtpY2lpa3NZVmxFSmVVTkdFbHVxZzFjb0xPZHRnY0l5b0syME9pMVNuYXpuZF9odGNxcFlFLXgxRUJRbGVDYlJZZmtpSU1yWTJLSllHWC1UR0ozM1RXWmJYUVk?oc=5",
      "date": "2026-11-29",
-     "sentiment": "neu"
+     "sentiment": "neg"
     },
     {
-     "title": "센터백이 기대도움+드리블 돌파 1위! '부상 병동' 바이에른 홀로 캐리한 김민재의 환상 원맨쇼...獨언론도 '가장 눈에 띄었다' 최고 평점 세례",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXkxbjRrblBIcFBxY2ItaE1fMWpYYUxiOWhlanp4ZEhXX0VhWTlkMFNPRUFuOGttLWtMOVV6S0JoUDFUcnNramk0T3lVN0xpYlRNdHB4Ty1XZ2xGMUcwc2ZWOWZSUmwyRE85YmRQWmp4bDdaclFUbjdxWm1rMWhMX0I5UUluNHluYkQ0?oc=5",
+     "title": "손흥민, 2골 작렬…이강인은 시즌 3호골, 김민재는 철벽 수비",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51dDc5WGUzMDllZnVwRVNxcndxVTRSRDNUTjJaVGEtLWtScE5ldm1yOUJiYVowaGtwWkVVdUtKQUVrMHZRdHgwZTVXS1RTTGpUUk1MeWpyUDM2c24tb1V2N2Z3?oc=5",
      "date": "2026-11-29",
      "sentiment": "pos"
     }
    ],
    "comm": {
-    "n": 33,
+    "n": 32,
     "sentiment": {
-     "pos": 24,
+     "pos": 23,
      "neu": 5,
      "neg": 4
     },
@@ -2828,18 +2828,14 @@
    }
   },
   "3": {
-   "n": 154,
-   "h24": 31,
+   "n": 139,
+   "h24": 45,
    "sentiment": {
-    "pos": 94,
-    "neu": 33,
-    "neg": 27
+    "pos": 92,
+    "neu": 22,
+    "neg": 25
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 49
-    },
     {
      "date": "2026-11-24",
      "n": 6
@@ -2850,7 +2846,7 @@
     },
     {
      "date": "2026-11-26",
-     "n": 50
+     "n": 52
     },
     {
      "date": "2026-11-27",
@@ -2862,7 +2858,11 @@
     },
     {
      "date": "2026-11-29",
-     "n": 31
+     "n": 62
+    },
+    {
+     "date": "2026-11-30",
+     "n": 1
     }
    ],
    "topics": [
@@ -2871,38 +2871,38 @@
     "인터뷰"
    ],
    "keywords": [
-    "킬패스",
+    "시즌 3호골",
+    "득점",
     "선발 출전",
     "승리",
-    "시즌 3호골",
-    "교체 출전"
+    "73일 만의 골"
    ],
    "headlines": [
     {
-     "title": "이강인, 73일 만에 골...‘뒷공간 침투·압박’으로 시즌 3호 골",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRXRIWEVVWHJQbmJPRkZsYWtfTGJ2RVpKdmFhS1lJSHNLRllZa0EtQlV6STlOazBTekotY3VhNDl0eHJaUHcyNTRpbE5KVXRja1Q1ckgwRW1tS29xNUxRaVhZYnZ5MmlFLTBxcko2LWpiaG45ajF0V3lwSHhoTUJuUzByX0NiaEd6LUZn?oc=5",
+     "title": "7번 유니폼 손흥민·이강인, 7분 만에 ‘골 가뭄’ 털었다",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDc3VXVEeFE4WjMycnU2dU9Fcm12aTVZeHpFTkI5ZHFRRXh1NTZOUl9QVHA3eVFhUFhtTDF1bmRsTkUyRHBDYldMWVJSLXYwcnlSdjdMM0d3SFJjMzNJaldyRGF3XzBZRVFZUDRzWEdmamRFd1pLa05kcC1qVEwwRFNHdmU4MGZsR3A4?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "pos"
+    },
+    {
+     "title": "손흥민 멀티골, 이강인 시즌 3호골…나란히 골맛",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTGF6eUR0TGt3NWdJTERVY3hrajRFSS15QTdGeGRLSm1mOGFIWXVyYk5remRoRFlEZXQ3b1puM2NPeVdxOUlfTWI5OVRrZVBHRWVqNlJzU05UZ1cxZ2dpSnJUSnJ3ZFBWaEEzTmE5QlN4QUE2ckplUGtwXzU2dmEtSHBfYVdtLXJsQjZxZm9B?oc=5",
      "date": "2026-11-29",
      "sentiment": "pos"
     },
     {
-     "title": "이강인, 왼발로 시즌 3호골…아틀레티코, 엘체에 3-2 승",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ETFRyaGNmcFBhZjJyc2U3cGtZcUlaWXpMdG9sTVhTb281TmRwOG4tZjY5Y3I3UmVJOWVnMlFGSzNFM3RWN01ob2NfN1NWUlVfMlQwbjlzaXBxVkFxbWdCdVBwREY?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "pos"
-    },
-    {
-     "title": "73일 만에 침묵 깼다…이강인, 시즌 3호 골로 팀 2연승 견인",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iRng1SkMxOHRzSmZOYlZZcGNMZmVYdVVNdHE5TkpvQS1qWXZxRjd6dFRuNWsxZmdlRUN5UWdrMnlzY3dFRTRwYmpQLWhzWDZxMzdkUDI1YzlYNGJIT2d2Qkg5MzRTb240M2c?oc=5",
+     "title": "손흥민·이강인 나란히 득점포",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83XzhtNFEwZUctcHliMzkyNzBIR1hLaVJ0OGxoNjdWYjZ2bzRVb19nRlR4WENtSGJjRk42SDc4OUVLSzBjRWxRalVkSHZ1ZjRsVjZsaGhmRTdjdw?oc=5",
      "date": "2026-11-29",
      "sentiment": "pos"
     }
    ],
    "comm": {
-    "n": 85,
+    "n": 79,
     "sentiment": {
-     "pos": 38,
-     "neu": 18,
-     "neg": 29
+     "pos": 35,
+     "neu": 16,
+     "neg": 28
     },
     "top": [
      {
@@ -2924,18 +2924,14 @@
    }
   },
   "4": {
-   "n": 54,
-   "h24": 24,
+   "n": 69,
+   "h24": 38,
    "sentiment": {
-    "pos": 5,
-    "neu": 11,
-    "neg": 38
+    "pos": 6,
+    "neu": 15,
+    "neg": 48
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 7
-    },
     {
      "date": "2026-11-24",
      "n": 7
@@ -2946,7 +2942,7 @@
     },
     {
      "date": "2026-11-26",
-     "n": 5
+     "n": 6
     },
     {
      "date": "2026-11-27",
@@ -2958,46 +2954,50 @@
     },
     {
      "date": "2026-11-29",
-     "n": 22
+     "n": 43
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
     "경기력",
     "대표팀",
-    "기록"
+    "인터뷰"
    ],
    "keywords": [
     "교체 출전",
-    "대패",
+    "팀 대패",
     "혹평",
-    "대참사",
-    "참패"
+    "감독 비판",
+    "대패"
    ],
    "headlines": [
     {
-     "title": "'황희찬 10경기 연속 침묵' 샬케, 파더보른에 1-8 충격패",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01YklFbEdNdWJHV2M4SWpOQlRmV3JiV290WVVsd3RmMEcxb3JabDkzZVJNMlNYTDhlSlBVdWl3YkNfblpya3Z1WktuZXJIa0lCdUd4UTNIVWpUWFFNekFXeNIBeEFVX3lxTFA2Y3dPQ3hqcmdnU3BRZEtIN3VHNDRacUIyajRRbDFmRkN1c19TMklsQ2NyMDMwRWowUVZOdTBaaXpUSWhPYnBzOEs2OTU1WTRPT2I2OXlBSEh2dFRXUThVam5JT2Rmb1A3SmE5eFdnRWNTSm9Qbm5saQ?oc=5",
+     "title": "이러다 '강등 전도사' 된다...황희찬의 샬케, '승격팀' 파더보른에 1-8 대패, 감독도 \"팀 이끌 선수가 없어\" 절망",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYjJGYmFDREFhM1NCbTExMlhDSGxYcDZ1ZGlxNncyLXZlM05aaVN0aU9BU2pJMl9raWlzQl9jamZzR1Z5T21ocV9fSElwOENibWVzaW9LREhLWWlwSFlkTUxLV280UlpzNEVWMHZpZTlnbURvSUF3Q1NkVm00cGUxNzY0MUh1VVhCN3dxOHdNRU9jaWUtVlpV0gGXAUFVX3lxTE9iMkZiYUNEQWEzU0JtMTEyWENIbFhwNnVkaXE2dzItdmUzTlppU3RpT0FTakkyX2tpaXNCX2NqZnNHVnlPbWhxX19ISXA4Q2JtZXNpb0tESEtZaXBIWWRNTEtXbzRSWnM0RVYwdmllOWdtRG9JQXdDU2RWbTRwZTE3NjQxSHVVWEI3d3E4d01FT2NpZS1WWlU?oc=5",
      "date": "2026-11-29",
      "sentiment": "neg"
     },
     {
-     "title": "황희찬 샬케, 파더보른에 1-8 대패…김민재 풀타임 : 해외축구",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kVnEtRS13YjhnUzl2c1hiLUNkRUFjQ2hlSk5vVlh1aEdObHdSNmRHU2JISzhLa0I0ampYSTV5WDJpX1ZGS0V3WWtfOA?oc=5",
+     "title": "이러다 '강등 전도사' 된다...황희찬의 샬케, '승격팀' 파더보른에 1-8 대패, 감독도 \"팀 이끌 선수가 없어\" 절망 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wLXdYRGpIbDlxdUpCVFFFX0E2eURUNW1BbU44enpacUlYcDhRUzQ1UEppeE5aSFJ1WkdrYTN5YXNtT0VvWTdxTzRRRWZYR3dkUlhxd3g3dElfQU9pdFJiTDlOOW4xU3BJc1FDVnJIY9IBb0FVX3lxTE9wLXdYRGpIbDlxdUpCVFFFX0E2eURUNW1BbU44enpacUlYcDhRUzQ1UEppeE5aSFJ1WkdrYTN5YXNtT0VvWTdxTzRRRWZYR3dkUlhxd3g3dElfQU9pdFJiTDlOOW4xU3BJc1FDVnJIYw?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
+    {
+     "title": "황희찬 교체 출전한 샬케, 승격팀 파더보른에 1-8 기록적 대패",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xblB6QjNKOGd6azJvYnBqckN2WHVfX3Rwb1NkaGVEVUVtX0FoRVNMSjBlYnRZLTQxaWd2OGxLT3p2ZlJzMnVEYzFGNlFTbmpzRzBwQTN0d1dYOWhnelNmdDl3cFY?oc=5",
      "date": "2026-11-29",
      "sentiment": "neu"
-    },
-    {
-     "title": "'야구 아닙니다' 황희찬 역대급 대참사, 교체 출전에도 소속팀 샬케는 파더보른에 1-8 대패...감독은 분노",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YdHlacFhwUTJVNm93Y25oTXpVMVgxV0VFMG9VdElYLVpOSlpwcFRFQUxaYTZTWEFsMHU0Sm51eXBnYlZXTjBEYWpDR0FKeUY5OWtwSElmS1hNaWFaUFBITlREMWg1WHh6TUJhWjhnQmc?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "neg"
     }
    ],
    "comm": {
-    "n": 32,
+    "n": 29,
     "sentiment": {
-     "pos": 9,
-     "neu": 6,
+     "pos": 8,
+     "neu": 4,
      "neg": 17
     },
     "top": [
@@ -3020,18 +3020,14 @@
    }
   },
   "5": {
-   "n": 14,
-   "h24": 8,
+   "n": 13,
+   "h24": 5,
    "sentiment": {
     "pos": 8,
-    "neu": 5,
+    "neu": 4,
     "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 2
-    },
     {
      "date": "2026-11-24",
      "n": 2
@@ -3054,7 +3050,11 @@
     },
     {
      "date": "2026-11-29",
-     "n": 7
+     "n": 8
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -3071,6 +3071,12 @@
    ],
    "headlines": [
     {
+     "title": "'이재성 교체 22분' 마인츠, '정우영 선발 83분' 우니온 베를린에 2-1 역전승",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yNU1sd01hQ0tVc3Z5SEZsbjk1T2QtblBIU0d1N2ZWTUpBamlqMXpaUU1BTV9WWUJlR0kxaVZXNkNKSHlNTUkzblFYMHcxRVFyazg1WHRhbkTSAVhBVV95cUxNcjVNbHdNYUNLVXN2eUhGbG45NU9kLW5QSFNHdTdmVk1KQWppajF6WlFNQU1fVllCZUdJMWlWVzZDSkh5TU1JM25RWDB3MUVRcms4NVh0YW5E?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    },
+    {
      "title": "이재성 교체 출전 마인츠, 우니온 베를린에 역전승",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBWDhINjFoMlY4bGM0VFpqOVNyTk5ObUlTMnU3MFdoZHQzakJlVEpXcW9Bek90ZHdBTG1EY1VnbllVd3ZsYV8zSGl6WFc3XzZldUJySkxYdzBULW5VbzhUV2xR?oc=5",
      "date": "2026-11-29",
@@ -3079,12 +3085,6 @@
     {
      "title": "'이재성 교체 출전' 마인츠, '정우영 선발' 베를린에 2-1 역전승",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qWGFmNUNhSEFuN2dDWTVxUkFncU95OWVyTTJKcnJUNk5FNFNiMllBQ2pDS3pXZ0wwM2dTNWN2OFgwNnRhekI5S3diZ1dpWllhaV9tRWhQS3NsZnBB?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "pos"
-    },
-    {
-     "title": "‘5분 남짓’ 코리안 더비, 이재성 웃었다…마인츠, 정우영의 우니온 베를린에 극적인 역전승",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWDlXN0JXOHNwVkN5NEFmVEJQdTN5WW5DSnBFazNsU0hMSE9FZnliakQwak9SME5YYmVaUnFEdkViZ0FCcnNjZnRTTDE5RzlBZ09VY0JyT0dFWFpMSGfSAWNBVV95cUxQLWx3NmFPUy1TV0wxQUJMeWN6Mjk0QjVDWkxlV2h1ZUF4Uk5qelVaRW9oWWxWU1pSaGxVT2lOdTg4U1I4bGpsemlvQUhvcmF1WUF4U3JleGJQQVRIenNtOXEzdms?oc=5",
      "date": "2026-11-29",
      "sentiment": "pos"
     }
@@ -3125,10 +3125,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 4
     },
@@ -3150,6 +3146,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -3186,11 +3186,11 @@
     }
    ],
    "comm": {
-    "n": 29,
+    "n": 27,
     "sentiment": {
      "pos": 4,
-     "neu": 4,
-     "neg": 21
+     "neu": 3,
+     "neg": 20
     },
     "top": [
      {
@@ -3221,10 +3221,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -3246,6 +3242,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -3281,11 +3281,11 @@
     }
    ],
    "comm": {
-    "n": 7,
+    "n": 3,
     "sentiment": {
-     "pos": 4,
+     "pos": 1,
      "neu": 0,
-     "neg": 3
+     "neg": 2
     },
     "top": [
      {
@@ -3307,18 +3307,14 @@
    }
   },
   "8": {
-   "n": 23,
-   "h24": 1,
+   "n": 25,
+   "h24": 3,
    "sentiment": {
     "pos": 11,
     "neu": 11,
-    "neg": 1
+    "neg": 3
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -3341,7 +3337,11 @@
     },
     {
      "date": "2026-11-29",
-     "n": 1
+     "n": 3
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -3358,22 +3358,22 @@
    ],
    "headlines": [
     {
+     "title": "‘韓 국가대표’ 배준호, 결국 잉글랜드 생활 마무리하나…3경기 연속 선발에도 냉정한 전망 “올겨울 프랑스로 향할 수도”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sOV9rZ2RZUU1leE9FN0dULUlkWWZEcHJkaTU4bjRMNlBrZ3dXVDl0TlpiUmVXdW9uY0JiekltVWc1R1RrOVZBbUxvWGcwWDg4MzBteGtyZ0E2aExFTWNWczc4eHBpc2FMZUpfVmhIVW5XcUlj?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
+    {
+     "title": "배준호, 3경기 연속 선발에도 공격 포인트 침묵…스토크 챔피언십 5연승 마감",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ra0xUSUNpRXhVS0NGNk9fMTc4MGthQkRmZWE5enpCSDVWV0ZBQUxEcnJXeHJtRjA3bGhNdzhZQXdSa0pSWjBaZWZvYUEyYjRSNGNIQ0tCS09NNWUtaUg2R28tTTZ3YlFxRzd2bk5raDNXZ2ZSSS1UWXJSVdIBf0FVX3lxTE56X0RVWGhHR1k0dXhSQl9WQ0E3YjRPOU5hYVJyY0xLb2F5Sk5ad1RkbG5lRUppaUctdFRSclZrR0UxNHZlLTVjU3BCc0xkdFdudm5RdzJJd1RQaDVYdWpZYUlKRHE5ejlLbHNsMnhXbU1MWVFWVGNqR1JaQndEVEU?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
+    {
      "title": "스토크 배준호, 웨스트햄전서 3경기 연속 선발출전…과제는 공격 포인트 생산",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Rc0xMbzZTZFNiR3ZMNlg1c19uQ0FOZlpld2twSUdiQkZ0Q3JKcy15OTlUSFdOUWpjc3owN1lEQXhkaVAwY1FLeElaZGdidnd0T2hXU1BoWFlyOFVFTW9vdkpGd0lOOUZvWWd3MU5GZjU1QQ?oc=5",
      "date": "2026-11-29",
      "sentiment": "neu"
-    },
-    {
-     "title": "'韓 프리미어리거 0명 시대 끝낸다!' 파죽의 5연승 스토크 시티 배준호, PL 승격 직행 정조준... 英 BBC \"결정적 한 방 증명해야\"",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBId293M2RFbjlDbTU4T25LcWJCNTZhMGJQS1VVVzVwb3J1Ujg1X1hMZ25kWVR4ZllIbjhLVGpkT25SOFJacnNxN2xIZFgwakp4b1hVZDVyaDY3TU0xS3NYZDBKTkZkTW5RN3hCblkzYVc3YWFy?oc=5",
-     "date": "2026-11-28",
-     "sentiment": "pos"
-    },
-    {
-     "title": "'9경기 0골 0도움' 배준호, 韓 21호 프리미어리거 앞두고 비상! 5연승에도 충격 경고 \"순식간에 뒤처질 수 있다\"",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmdMMjlNay0tOWwzQm5ZeTdYWEt0NGROdTBMQ1RFaExFenNUMTlRRDVsQ2poTjJvRmgwek9pcEhPcEdQYl9mMEdFRlJHWHJhQTFEVGxSRUtHTmJXeklJQmhHSmtVQi02WU4tR0xBajY0SWJKMlh3LVNHTUg5ODRsWEJ3?oc=5",
-     "date": "2026-11-28",
-     "sentiment": "neg"
     }
    ],
    "comm": {
@@ -3412,10 +3412,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -3437,6 +3433,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -3477,18 +3477,14 @@
    }
   },
   "10": {
-   "n": 15,
-   "h24": 0,
+   "n": 17,
+   "h24": 2,
    "sentiment": {
     "pos": 4,
-    "neu": 4,
+    "neu": 6,
     "neg": 7
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 2
@@ -3511,55 +3507,55 @@
     },
     {
      "date": "2026-11-29",
+     "n": 2
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
    "topics": [
     "경기력",
-    "이적",
-    "기록"
+    "기록",
+    "이적"
    ],
    "keywords": [
     "이적설",
     "레알 마드리드",
+    "득점 순위",
     "부진",
-    "팀 부진",
-    "연패 우려"
+    "팀 부진"
    ],
    "headlines": [
+    {
+     "title": "아스널·맨체스터 시티 맞대결…홀란 9골 vs 외데고르 3골 : EPL",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qeDd0b3NaUzIzNlVhUzJYV2ZJYlVUT3hjV21XVVMzeW9zeU9fM3JEX0otMWdZX1FVUko2QkxleFZmaWplb2VDREpEcw?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    },
+    {
+     "title": "홀란 바르셀로나 이적 현실화! 영입 유력 이유 3가지 나왔다…오랜 기간 '초대형 영입' 관심 이어온 회장",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HLWZEYmFTMlNuNzZOTENrUEZZZVhvQjZRcmw4bHdTSE8xb3V4cHd1OVBwVTNiOTMyWmhJaEtPdE4zTFZWUmlpOGhmOF80TjNBN2JLTlRNZUtMRmZ4VnVnLThPT05Lampfd3FVZmZMbUFLNDBjRncxYl9EcUsyUQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    },
     {
      "title": "“뭔가 달라졌어, 곧 맨시티 떠날 것” 맨유 레전드 게리 네빌, 홀란 맨시티 이탈 확신...“레알 가는건 시간문제!”",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKTkthZ2J6eXlMYWlCQVF0NVJSeUdfT1VsN3JsNjh6RzdwMDdNVDBxcm1HMkdHaVFFXzNVMGgyUWwzdm1FTEtXQS1zTzQ5ZGdZQXREd1l2N0lyTHlJYzU2SG9pZGxCbEdqQkQ3TDlDYmxUbVZu?oc=5",
      "date": "2026-11-28",
      "sentiment": "neu"
-    },
-    {
-     "title": "“맨시티 분위기가 달라졌다”… 맨유 레전드 네빌의 예언, “홀란 18개월 내에 레알 간다고 확신해”",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TdEdGYXg0WEh2SnlqMGo3cXpfSlFiN0FOQWtGYjJnaks1VXZVMkhuN0xPOWpJS0tUYTJmbDRRSEFaX3dRSUlmRmxpc05xM19LbTNZbDc2endZVk1UM09HSUVKTUp2WUpyTGNUOVl3?oc=5",
-     "date": "2026-11-28",
-     "sentiment": "neu"
-    },
-    {
-     "title": "네빌 \"홀란, 18개월 내 레알 마드리드 합류 확신... 이번 시즌 직후일 수도\"",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00ZFhoYkNfS2tQUVVVd3RyQWU5V0RrWDJ4MTY3Q0tDWlRBakxiTVc4QVBweE5LcVd1MGg3Z0RWaDlsSzZ3eTNrTzVHRG5aNThSUVJ6Sy0tMG1VVmM3WW5tbmxzTQ?oc=5",
-     "date": "2026-11-27",
-     "sentiment": "neu"
     }
    ]
   },
   "11": {
-   "n": 27,
-   "h24": 2,
+   "n": 28,
+   "h24": 3,
    "sentiment": {
     "pos": 24,
     "neu": 0,
-    "neg": 3
+    "neg": 4
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 2
@@ -3582,7 +3578,11 @@
     },
     {
      "date": "2026-11-29",
-     "n": 2
+     "n": 3
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -3595,9 +3595,15 @@
     "역전승",
     "연승",
     "대승",
-    "챔피언스리그"
+    "퇴장"
    ],
    "headlines": [
+    {
+     "title": "아틀레티코에 2위 내주더니…무리뉴 대폭발 “음바페·비니 이어 벨링엄까지, 다음 퇴장은 쿠르투아일 듯”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41a1FvWVFuTFB0NkF5V2NES0EwRXM5OVNJaHRyYTdOWXJjLU5UcTlIQlR2T1pQamZIbGdkaWpySjlwYTlFVkFvblQxV284LWYzVDNZbEJJY1NkTm5JZU1FQW00UTdTSFh6RUhqTklhY0tmZw?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
     {
      "title": "안방서 무너진 레알 마드리드, 알라베스에 1-2 패배…음바페 추격골에도 역전 실패…레알, 선두 경쟁서 후퇴",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZUFdwa2xlbUJpaHFFampfXzdXN2k3QkxpbnFCQTFPS2pUTjBmellHZXZfS1Qzbjk4Z2tCUzZwU0lLMnROMTF1MXhvVQ?oc=5",
@@ -3609,18 +3615,12 @@
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zcFp5dmZXRHZRREFiN3BjMFNJQ2dEQ1hxc00wY3pUczBlVnpXdFUwakNjMzRvZWFQa2Rya0V4eVQxUWMxdXdLdGxHbEg4cXZnWk4xYksxMzVWUHVJbUU1eGVycUlxMGNmdGZmRlNpSFpYOEUtZm02MktlMGRKQQ?oc=5",
      "date": "2026-11-29",
      "sentiment": "neg"
-    },
-    {
-     "title": "[포토] 음바페 멀티골 폭발⋯ 레알 마드리드 챔스 5연승",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Dc1BOb2pZNTlwbWFrVlFSbE1jd3NOcEY3X0MwT1BRcVJYVThWOWgtOWk5OGNBcEtycU9FcFNnSm00SkpPSkR6VXJYS1BHT1d0eG5ZQml0RnI?oc=5",
-     "date": "2026-11-25",
-     "sentiment": "pos"
     }
    ],
    "comm": {
-    "n": 32,
+    "n": 30,
     "sentiment": {
-     "pos": 23,
+     "pos": 21,
      "neu": 7,
      "neg": 2
     },
@@ -3653,10 +3653,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 4
     },
@@ -3678,6 +3674,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -3715,18 +3715,14 @@
    ]
   },
   "13": {
-   "n": 51,
-   "h24": 5,
+   "n": 56,
+   "h24": 10,
    "sentiment": {
-    "pos": 34,
-    "neu": 11,
-    "neg": 6
+    "pos": 35,
+    "neu": 12,
+    "neg": 9
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 5
@@ -3749,37 +3745,41 @@
     },
     {
      "date": "2026-11-29",
-     "n": 5
+     "n": 9
+    },
+    {
+     "date": "2026-11-30",
+     "n": 1
     }
    ],
    "topics": [
     "경기력",
     "인터뷰",
-    "이적"
+    "논란"
    ],
    "keywords": [
+    "다이빙 퇴장",
     "원더골",
     "무리뉴 감독",
     "역전골",
-    "다이빙 퇴장",
     "지단 비교"
    ],
    "headlines": [
     {
-     "title": "레알 마드리드는 벨링엄이 '악당'으로 몰린 날, 알라베스에게 충격적인 패배를 당했다.",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnRkLUZfUUdwM2xKcEIyZ2tYM0lwakVZWDlrd1JNUWxfWEVTQXNoZmNIUDgxbndZLXA2RmFBWUxyTGdUbmdqSFNvbEZqaFNTN2JVemxwZld1SG5aV3JCRmFsSkNvMFpveVZxTGJ2elIwVWpXRDlTa3lxLTR3NEJITUZXQWVrWWdXMU5jSUZuTQ?oc=5",
+     "title": "“무릎과 허벅지에 분명히 닿았다”… 분노한 레알 MF 벨링엄, 알라베스전 다이빙 퇴장에 판정 정면 비판",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lS3NIN1cwMWZreHdMekU0N1NVUlNlVGtHYmZlbGJRTjBDZnc5UU5jVTRNMDlWRWFVSjNpa0dhTjNaYzMzVlUxZG5TMjZOSllrYkMzSG1WUnljbHJRVVltT3RMZ3BpNU5FWWRTS2x3?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "neu"
+    },
+    {
+     "title": "아틀레티코에 2위 내주더니…무리뉴 대폭발 “음바페·비니 이어 벨링엄까지, 다음 퇴장은 쿠르투아일 듯”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41a1FvWVFuTFB0NkF5V2NES0EwRXM5OVNJaHRyYTdOWXJjLU5UcTlIQlR2T1pQamZIbGdkaWpySjlwYTlFVkFvblQxV284LWYzVDNZbEJJY1NkTm5JZU1FQW00UTdTSFh6RUhqTklhY0tmZw?oc=5",
      "date": "2026-11-29",
      "sentiment": "neg"
     },
     {
-     "title": "\"음바페 퇴장시킨 그 심판이 권력 과시\" '다이빙 퇴장' 벨링엄 감싼 무리뉴... 레알, 알라베스에 1-2패 '10연승 끝'",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zcFp5dmZXRHZRREFiN3BjMFNJQ2dEQ1hxc00wY3pUczBlVnpXdFUwakNjMzRvZWFQa2Rya0V4eVQxUWMxdXdLdGxHbEg4cXZnWk4xYksxMzVWUHVJbUU1eGVycUlxMGNmdGZmRlNpSFpYOEUtZm02MktlMGRKQQ?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "neg"
-    },
-    {
-     "title": "‘왜 이러나’ 레알 3위 추락! 하위선 호러쇼, 벨링엄 다이빙 퇴장! 알라베스전 충격패",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBobkJSZVhaMkJiVUxXRFRBVnBrMjBDWkZTN0xvbXVGNF9IRExuN3EyUUd2NnFIY2RBV1MtVzRoVnJuLU85M0VuRXdpQXZJMWltd2JYQ2JYTF8zTzFfYlNRTlVzdG1LNjFvbF9ZWjV4UVBNQQ?oc=5",
+     "title": "레알 마드리드의 굴욕적인 하루, 이강인에게 순위 밀리고 벨링엄은 다이빙하다 퇴장...알라베스에 1-2 충격패→리그 3위 추락 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZNnpUeEQwaGlac081V0tLYURxYTlxc2JhMkJqNU0zT0lfZllfWW9VYU9IWjNycXF2VVhSdXBLOFRoaVZfZk5uUGdjbjdKOG53Tm9IVTlQQTZLMXdVdmIwOWdQWWd2OXdCQ2VCM3gwMNIBb0FVX3lxTE5ZNnpUeEQwaGlac081V0tLYURxYTlxc2JhMkJqNU0zT0lfZllfWW9VYU9IWjNycXF2VVhSdXBLOFRoaVZfZk5uUGdjbjdKOG53Tm9IVTlQQTZLMXdVdmIwOWdQWWd2OXdCQ2VCM3gwMA?oc=5",
      "date": "2026-11-29",
      "sentiment": "neg"
     }
@@ -3820,10 +3820,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -3846,6 +3842,10 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -3865,18 +3865,14 @@
    ]
   },
   "15": {
-   "n": 19,
+   "n": 13,
    "h24": 0,
    "sentiment": {
-    "pos": 6,
-    "neu": 9,
-    "neg": 4
+    "pos": 5,
+    "neu": 7,
+    "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 6
-    },
     {
      "date": "2026-11-24",
      "n": 4
@@ -3900,19 +3896,23 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
     "경기력",
-    "논란",
-    "기타"
+    "기타",
+    "논란"
    ],
    "keywords": [
     "결장",
-    "챔피언스 리그",
     "차세대 기대",
-    "임신 세리머니",
-    "동료 반응"
+    "챔피언스 리그",
+    "유스 유망주",
+    "득점"
    ],
    "headlines": [
     {
@@ -3933,46 +3933,17 @@
      "date": "2026-11-28",
      "sentiment": "pos"
     }
-   ],
-   "comm": {
-    "n": 10,
-    "sentiment": {
-     "pos": 6,
-     "neu": 1,
-     "neg": 3
-    },
-    "top": [
-     {
-      "text": "3:10 멋지다",
-      "url": "https://www.youtube.com/watch?v=DVVs8csoQ9I&lc=UgzoIu5PvAhfm8SqYjB4AaABAg",
-      "sentiment": "pos"
-     },
-     {
-      "text": "우리가 자주봐서 잘 안 보여서 그렇지 공포만 보면 시즌마다 성장중임 ㅇㅇ 앞으로도 응원한다",
-      "url": "https://www.youtube.com/watch?v=DVVs8csoQ9I&lc=UgyNYMsdmBXqi-f4ZR54AaABAg",
-      "sentiment": "pos"
-     },
-     {
-      "text": "썸네일보고 야말 10년 후인줄...",
-      "url": "https://www.youtube.com/watch?v=DVVs8csoQ9I&lc=UgwMPuQk762mBYWfxg54AaABAg",
-      "sentiment": "pos"
-     }
-    ]
-   }
+   ]
   },
   "16": {
-   "n": 1,
+   "n": 0,
    "h24": 0,
    "sentiment": {
-    "pos": 1,
+    "pos": 0,
     "neu": 0,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -3996,38 +3967,25 @@
     {
      "date": "2026-11-29",
      "n": 0
-    }
-   ],
-   "topics": [
-    "경기력"
-   ],
-   "keywords": [
-    "역전승",
-    "골",
-    "팀 승리"
-   ],
-   "headlines": [
+    },
     {
-     "title": "‘이것이 바로 강팀의 자격’ 바르셀로나, 2실점 후 3골 몰아쳐 역전승! ‘페드리 축구레슨’ 개강",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91WFktbllqa3NtNGNmNHNtWGhKbzJUejU5ajE4TWpyTTliNEJiRFpzV09fajdseGtoM05DVGVsVTJscXpreDJMakNZeE1tbHZsMmZobHVYQmNuTE4tUFk3cDJVOWZrWEhlcW9YcGROUlJfdw?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
+     "date": "2026-11-30",
+     "n": 0
     }
-   ]
+   ],
+   "topics": [],
+   "keywords": [],
+   "headlines": []
   },
   "17": {
-   "n": 26,
-   "h24": 1,
+   "n": 18,
+   "h24": 0,
    "sentiment": {
-    "pos": 6,
-    "neu": 8,
-    "neg": 12
+    "pos": 5,
+    "neu": 7,
+    "neg": 6
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 8
-    },
     {
      "date": "2026-11-24",
      "n": 5
@@ -4051,19 +4009,23 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
     "부상",
     "경기력",
-    "기록"
+    "이적"
    ],
    "keywords": [
     "발롱도르",
     "결장",
-    "줄부상",
-    "발목 인대 파열",
-    "극찬"
+    "극찬",
+    "득점",
+    "부상"
    ],
    "headlines": [
     {
@@ -4086,11 +4048,11 @@
     }
    ],
    "comm": {
-    "n": 12,
+    "n": 4,
     "sentiment": {
      "pos": 1,
-     "neu": 6,
-     "neg": 5
+     "neu": 2,
+     "neg": 1
     },
     "top": [
      {
@@ -4112,18 +4074,14 @@
    }
   },
   "18": {
-   "n": 38,
-   "h24": 2,
+   "n": 36,
+   "h24": 3,
    "sentiment": {
     "pos": 1,
-    "neu": 14,
-    "neg": 23
+    "neu": 15,
+    "neg": 20
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 4
-    },
     {
      "date": "2026-11-24",
      "n": 4
@@ -4146,7 +4104,11 @@
     },
     {
      "date": "2026-11-29",
-     "n": 2
+     "n": 4
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -4155,38 +4117,38 @@
     "이적"
    ],
    "keywords": [
-    "구단 비판",
     "결장",
     "근육 부상",
     "허벅지 근육 파열",
-    "키미히 비판"
+    "키미히 비판",
+    "내분설"
    ],
    "headlines": [
+    {
+     "title": "클린스만 또 일침 \"그거 독일 DNA야, 악의는 없다고\"...무시알라 사태에 직접 나서 변호!",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LT3h6SUstY0Ftc0J3TEZQbzNNdW13dkpjb3RGV3g2b0h3QXlYYlZaRUNBRERxMC1GRzVyZ2pFODZSRmlKS2QxMzZnSUZVak5DNDA3aWhYY2ltQzBOUDhXRXVIaEpneTJIU2YyRVA0Y0s4TnZf?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    },
+    {
+     "title": "\"충분히 피할 수 있었던 부상이었다\" 독일 언론의 충격 폭로... 무시알라 만류했던 콤파니, 고액 연봉 비판한 수뇌부, 결국 터져버린 비극",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Lb3ZHTVpzSWpnRDdJMVNKZTFjSXlkc0lUNlNFRVZBVEtBRDRua1JvSUEzcmdxN2pWSGsxcG81d2pmY3lPVV93VVV5b2NJYUppNXFXUw?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
     {
      "title": "\"충분히 피할 수 있었던 부상이었다\" 독일 언론의 충격 폭로... 무시알라 만류했던 콤파니, 고액 연봉 비판한 수뇌부, 결국 터져버린 비극 - 머니투데이",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpeFNTTFdoSFNONVBrektiT1RZZVZZbUNhX1JmX2JzazdBQWUwUEQxUkh4M2JUNnJTc0RxRE52cHNPaS0wck9MM19VTFBFVnpfQnVpTEdmX3NRNmI2bzktMWc2Y1E1ZHRqQWpOeUtIWdIBb0FVX3lxTFBpeFNTTFdoSFNONVBrektiT1RZZVZZbUNhX1JmX2JzazdBQWUwUEQxUkh4M2JUNnJTc0RxRE52cHNPaS0wck9MM19VTFBFVnpfQnVpTEdmX3NRNmI2bzktMWc2Y1E1ZHRqQWpOeUtIWQ?oc=5",
      "date": "2026-11-29",
      "sentiment": "neu"
-    },
-    {
-     "title": "바이에른 뮌헨 키미히 구단 비판…무시알라 공개 대응 반발 : 스포츠",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14V3dnTFNZOExtRlFrbXlVdGlBMFJHckNBaTh1MVZDZnlIU2FTVUc5MGp4QkdoQ24ybzA3T3pYMVBTUHo4U2Uxb2psTQ?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "neg"
-    },
-    {
-     "title": "[오피셜] ‘충격’ 공식발표 “오른쪽 허벅지 근육 부상” 김민재 팀 동료 무시알라 또또또 쓰러졌다…현지선 올해 남은 경기 출전불가 전망",
-     "url": "https://news.google.com/rss/articles/CBMirw1BVV95cUxORWs2NXN2LU1OYjJlN3Qxc3NkRGpwS2NwUzVlczgzN3p3VGRVZ2NIWVpHbHdGX0Nyb21nNHdwTHpGOFRPUGc4NldJVjRVVHJObHBTYXhNd3JyeFN4SXZTeGlUUjlXX25PR3JGSDdUYldyY3JIMWl0bXhRUC02VXhxMjRzU2xsYUZMQTJCMURVV0p3OU1DTTNFWkR3cDFwV0l5dGlYR2tuOU9wdzlNeldfcmo0TmRRb0E2Vm9SNTJSWVZVX3lTbUFrWmN6MlVXM25KQ3hZQ05FMzd4THV6REFxNkRFU3VVb2syS2tITzJvLVR6aVdDN0VPTTlsUkN5S0tHQ0hWN3VPTFZndzNLNE9jcWdwQnlvWWZpRi03RDNVcUpYTWcxNlNPajg4U1pMWGM0WFExTEpidk1fbjNXQk9tUXVLV0UyY2Eza1FkcVV2d2w1cUhOV0Eza25IbXlKanR3TGROSmhpU2NKdlRHMDJ1ZjJfSk1SZXhaOU5CbUI5VjhDTFFNc1VOR3VIbTM3bF8wYXpHYXhOMU5MejhYbzQ0WmxsUXNNcGtrOU5Lb1Q2WUkxbndTaUZlUE53YVNSYVF4WHJaYUhNOTFZQUlqUEpzWnRXb2o1MGRBaDh2MEhsdlktSWh2bnhFbjhhRTZWU3h5RUp5bXBZbXlwWFF2RG5nMWV3Rm1DVjJGNkpIRC1LLUEwRjhwLXJ3aXVxQXc5b1NmVU1Fb3NGN3k4NVB4dnByYmtEWXl3Y29DUDU0dnE1UEUxX3N4MTRUVWhMdnBCZmYteTBlTkdRTGdfYVJobEtUcmZQSG1keXl6d3NSUHN6TE1faEJfMHZKMEpzWlJLVExuWGo5ZncyOXY5VEtULWNpRzlJak5QMmNIeE9uTkJWWWQ1QngtZTlpVkRFT0NrRTRiVWVFYmhYTGhlb0VoQ3ZzZ191aFBhaV9uQm1zVUVQOW9qUTBZa3BGQmhlY3IzMVF0SkhET2VRZzZ6MVhyMUs2ZDV2aGdXN09hSlRoYXk3Vjd6WnNSaENqdEZ1MUhSaG56dE9xVGh3SHJ6SlN0eXh2WkhFRWh4cW5VZkhNMDBLTlJpRlhfUno0T3BIMDc4MW5wejZNTWFYd2pvaDJtRlZfNzVyNmNtMWNBSFA1bkVkWVNKOVd4cnFRRXNLc1RFclByT1RFRVNZamF5X3ZEYW1FcmZkcndES0xWN2VJaEtZUjFkS3lfbUVKODdtT3Z1RlJPYllScjNpa2V0ek55Z2x0VERyWFJxckxQYlhjbmY5cHAzclhBZTh2YVE4VEtxWHRSWXp3SHJHMDMxbmMxbnhjdkJJRmhQTUVzVXFzN1VtR2ZUN2ZSWWJtTGo5TTFlWHNjRVQ2ZnhscXRFRGo5bWNoams3Q0VNcjU2YU13Rmw4WG5tSzVGdHZYYzBFVl85dl9sTlNwX2I1ZmRzNUJkeXJVMmhHdU5UbUlKekdGdmtQM1BGaDBJV1RIWkpzbGdRUXVMZXJpQjZ5Qy1FalZZRVZGVThXbFFObFNaem1iR0hNZTFQcUVqVFJZb2ZCOTViR2dDOHpCd0xTT3laTW9aYVpTWlQ1SzFENFRLRzRGUmxSb2R3Ync1OWtmc2tfYUhQcG1nUFgwRFdJSjdtTFpoczBQY2ZOUzEzLXkyTUUyakZIZnVWSkFMNGh1OVNUb2YxMmtBaUFtc0JCWTU5NVN1SjctbWJ3N0FsbW1iNXZ4d0ZuWEMzekUtSnpfU2pMMTlUNF9RR1dHdjRFSFVHd25VeTJaX1JtYUhkU01OOTFJQ1ZneXQwMlN6bEktT3V1SHVIWnJSSFFxSzdCLTN2cS0yd3J0YWdZRWN5RTNlMjNmNk9xd0w1SGJYc1VvWWd6dE5LWkduS0tiSkFXOE1JLXdId0lqNFF5ZURyM1BRV2lwODEwaTFUM01udDd5bW9LeDdzWFVPcDR0bWdpV3hoMm1sVldEcXRHdGE2NUstdFFZbS03VUZqWlozUEw3WWpWNmhmNnpQUERlUjJTUkd1dHl5a01xX1FjbllwdmlGODRqRll2aEM1ay1HZ0VXRjZYWTdYY2EtUmp2WlR4ai1iTmlZZHd0TEFwLTdwTmlIMHMxTUd2YlBLYzgwa1JyVmZaZVdJZlZmRkpRdE5KTmN6eVp5RUZ0UmtwX3UzT3FyVjFraWFXSjdYZ3Z4RldGRnU2ZE55OVV1VjE5dmswUDdORU9zQVNjbjBySGJ4XzJjaTJTWUYzbk1iR1NIdGZXMVM4b29xeGwzaGRWNWFLRFBIUGsteWNN?oc=5",
-     "date": "2026-11-28",
-     "sentiment": "neg"
     }
    ],
    "comm": {
-    "n": 12,
+    "n": 9,
     "sentiment": {
-     "pos": 2,
-     "neu": 4,
-     "neg": 6
+     "pos": 1,
+     "neu": 3,
+     "neg": 5
     },
     "top": [
      {
@@ -4208,18 +4170,14 @@
    }
   },
   "19": {
-   "n": 22,
+   "n": 18,
    "h24": 0,
    "sentiment": {
-    "pos": 19,
-    "neu": 3,
+    "pos": 16,
+    "neu": 2,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 4
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -4243,19 +4201,23 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
     "경기력",
-    "인터뷰",
-    "기록"
+    "기록",
+    "인터뷰"
    ],
    "keywords": [
-    "맨유전",
     "부활",
     "이주의 선수",
-    "완승",
-    "활약"
+    "맨유전",
+    "활약",
+    "상승세"
    ],
    "headlines": [
     {
@@ -4280,69 +4242,7 @@
   },
   "20": {
    "n": 2,
-   "h24": 0,
-   "sentiment": {
-    "pos": 0,
-    "neu": 2,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 1
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "이적"
-   ],
-   "keywords": [
-    "그리움",
-    "전 동료",
-    "레알 마드리드",
-    "바르셀로나 선택"
-   ],
-   "headlines": [
-    {
-     "title": "맨시티의 로드리와 베르나르두 실바에 대한 그리움",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0RFRnV3cjRFdi1Wa2lKMVpRUGJwTDFyUC12TWstWGY1Q1dCSVVzSURkUGtfdTI2NVkyV1N1OFN3Ml82YTBrOWdhV0k4TV90bGJsTmVGUjBLbWR3TjlHUHhqNDNMMzhMVmo3aUthYnRPQTlQS0ZYU2ZnQmJRRjR5MUEwSjN0TWVtM2RDWE02OGpVUVUtbVVrdWJ3?oc=5",
-     "date": "2026-11-27",
-     "sentiment": "neu"
-    },
-    {
-     "title": "레알 마드리드에 쫓기던 로드리, 바르셀로나 선택",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55RHdWSnhnRmVCazFXRktOVzZKZzRnR193dFlRcVdJZEE2THlNMHlfLUhTcUJMdnVZT2ZhcGtqYUd3UUZBS3pDZGItaFRqVzMxNnlLRUFEMDBGaGhNQ1lyWmxFRVlJdndrZ203QVJ3RkNCcEpiU1VVXzE3SDdrTDA?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neu"
-    }
-   ]
-  },
-  "21": {
-   "n": 2,
-   "h24": 0,
+   "h24": 1,
    "sentiment": {
     "pos": 1,
     "neu": 1,
@@ -4350,9 +4250,68 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-24",
+     "n": 0
+    },
+    {
+     "date": "2026-11-25",
+     "n": 0
+    },
+    {
+     "date": "2026-11-26",
+     "n": 0
+    },
+    {
+     "date": "2026-11-27",
      "n": 1
     },
+    {
+     "date": "2026-11-28",
+     "n": 0
+    },
+    {
+     "date": "2026-11-29",
+     "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
+    }
+   ],
+   "topics": [
+    "경기력",
+    "이적"
+   ],
+   "keywords": [
+    "중요성",
+    "팀 핵심",
+    "그리움",
+    "전 동료"
+   ],
+   "headlines": [
+    {
+     "title": "로드리는 바르셀로나에게 매우 중요한 선수입니다.",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aNVFOREVaSFg5SkIyeHNBUHVPYkZXRFhpMmg0SlZIcEFNeE4zX2VqQjVkZUR3YkpmMTVnaUp0dG5IQ0p5R0pYRjFqYThGekluaENST3ppWlN6MUZaWGpoU2dhT3VtWFEwZElOTQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "pos"
+    },
+    {
+     "title": "맨시티의 로드리와 베르나르두 실바에 대한 그리움",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0RFRnV3cjRFdi1Wa2lKMVpRUGJwTDFyUC12TWstWGY1Q1dCSVVzSURkUGtfdTI2NVkyV1N1OFN3Ml82YTBrOWdhV0k4TV90bGJsTmVGUjBLbWR3TjlHUHhqNDNMMzhMVmo3aUthYnRPQTlQS0ZYU2ZnQmJRRjR5MUEwSjN0TWVtM2RDWE02OGpVUVUtbVVrdWJ3?oc=5",
+     "date": "2026-11-27",
+     "sentiment": "neu"
+    }
+   ]
+  },
+  "21": {
+   "n": 1,
+   "h24": 0,
+   "sentiment": {
+    "pos": 0,
+    "neu": 1,
+    "neg": 0
+   },
+   "daily": [
     {
      "date": "2026-11-24",
      "n": 0
@@ -4376,18 +4335,18 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
-    "부상",
-    "경기력"
+    "부상"
    ],
    "keywords": [
     "결장",
-    "맨체스터 시티전",
-    "득점",
-    "챔피언스리그",
-    "결승"
+    "맨체스터 시티전"
    ],
    "headlines": [
     {
@@ -4395,28 +4354,18 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iZDM5bkh1cUFxWExvd2xJbU5RUElYNWxCTzNqNWdid1J3SDh0dkxGNm9YZ2xFYXhacjRRY3g2NzU5a1JhMWhLWVpNenVQbWFqTUZkdFF3X3B3UFFvMVVV?oc=5",
      "date": "2026-11-26",
      "sentiment": "neu"
-    },
-    {
-     "title": "부카요 사카의 골, 아틀레티코에 넣어 아스날을 챔피언스 리그 결승에 이끌다",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSFZuVmpiM1lHempjVVk3dEgtRm94NHZnN0VESktraTlLcUttMVlnbHJ6c19ybUlnSWx1SDR5emxUT1VVa25hT3owblo5bEplbmpQcDRSQXlxUk5hWnhGN0haamZtbWdZTnZvMi1uU0M5WHZBcnVMMHU5SEdSVmFaTmU2Q0syLTVRcV9fWnpWakxzTEg5R3drVnNiOC1OVWRHdUdXTzUxSG5QSWRtNVE?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
     }
    ]
   },
   "22": {
-   "n": 0,
-   "h24": 0,
+   "n": 1,
+   "h24": 1,
    "sentiment": {
     "pos": 0,
-    "neu": 0,
+    "neu": 1,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -4439,12 +4388,29 @@
     },
     {
      "date": "2026-11-29",
+     "n": 1
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
-   "topics": [],
-   "keywords": [],
-   "headlines": []
+   "topics": [
+    "부상"
+   ],
+   "keywords": [
+    "결장",
+    "선발 출전",
+    "맨체스터 시티전"
+   ],
+   "headlines": [
+    {
+     "title": "이브닝 스탠더드: 데클란 라이스 맨체스터 시티전 결장, 다비드 라야 부상 복귀 후 선발 출전",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQRFNtOFo4cFFZM2U3NTg5QzBET0hPZHlPNFZBcF9YVGx3eVZ5bl9ZNmlOWkFobEJLZWgzSGltN1dhQm9RdVZGYkNyV0xyTlJ1cWxXT2cwYU5iajFkczRz?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    }
+   ]
   },
   "23": {
    "n": 4,
@@ -4455,10 +4421,6 @@
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -4482,6 +4444,10 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -4527,10 +4493,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -4552,6 +4514,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -4591,10 +4557,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -4616,6 +4578,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -4646,18 +4612,14 @@
    ]
   },
   "26": {
-   "n": 3,
-   "h24": 0,
+   "n": 5,
+   "h24": 2,
    "sentiment": {
     "pos": 2,
     "neu": 0,
-    "neg": 1
+    "neg": 3
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 3
@@ -4680,36 +4642,41 @@
     },
     {
      "date": "2026-11-29",
-     "n": 0
+     "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 1
     }
    ],
    "topics": [
     "인터뷰",
-    "기록"
+    "경기력",
+    "논란"
    ],
    "keywords": [
-    "구단 자부심",
-    "발롱도르",
-    "음바페 비교",
-    "재계약",
-    "은퇴 희망"
+    "과거 회상",
+    "골키퍼 평가",
+    "괴물 상대",
+    "무리뉴 비판",
+    "퇴장 발언"
    ],
    "headlines": [
     {
-     "title": "쿠르투아는 레알 마드리드의 역사에 함께하게 된 것을 자랑스럽게 생각합니다.",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTZ2STRuWkZzNkVEVlBGaS01YUxwbk5TYVZzMFcyMnI3bGhCcWlsRFF6cmpGWkx1VVltYkd0Ym1RalMwU3FMRm5vLUtlQV9FdE5IUXlyX3FPZHJydDlnQzFVdlVGbWMtMk9lN0QySXQ1SFAxekJ3QXVFU3otbXFZVTJvV0lrdw?oc=5",
-     "date": "2026-11-24",
-     "sentiment": "pos"
-    },
-    {
-     "title": "“도대체 얼마나 잘해야 발롱도르를 받을까?”… 레알 GK 쿠르투아의 씁쓸한 진단, “아무리 잘해도 음바페가 골 넣으면 끝”",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxaVpuU1pMWFdIMldvLTd3TUhlcnBabS03ZHhsVWUzNDN2YVdMNzU1YjhGWWloZl9rb0VIMkxUekxEbmNwSDI0M3B0ZUJLM0N4NnNabTh0M2UyemVlanY4R1Z4d3k1eDRxUFgtbk1B?oc=5",
-     "date": "2026-11-24",
+     "title": "참 슬픈 사연이네...“쿠르투아만 아니라면 누구든지 이길 수 있어” 당찬 포부로 아틀레티코 합류했던 前 골키퍼, 더한 괴물 만났던 상황 회상",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kMy1xMjFnWkpfbEFXMXViUjVqV3dINGxxNF9DLWtDSkROdldlelhKVXVNSmZaSXY1QVhiRXpYdS00VTZidmFyTXhyRVNGZGt3NU02MjNNTE1SRDlhUVZSUmpHVnhqTVlZNXh5TE0xWnlTdw?oc=5",
+     "date": "2026-11-30",
      "sentiment": "neg"
     },
     {
-     "title": "‘2028년까지 재계약’ 쿠르투아의 바람, “내 꿈은 레알 마드리드에서 은퇴하는 하는 것”",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43TzFSQTh6REg5d19wNV9GZWRnMHpDcGFfdkJfbUpqbUNTRUlxU2ZQR3JPU1MyRUZaOEl0VGwzX3NrQnlmdThXS3Zhd083MlNraGFsTm1iLThJNlpBZ0ZuX1lZdWJVRm1HS0docllFelM5QQ?oc=5",
+     "title": "아틀레티코에 2위 내주더니…무리뉴 대폭발 “음바페·비니 이어 벨링엄까지, 다음 퇴장은 쿠르투아일 듯”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41a1FvWVFuTFB0NkF5V2NES0EwRXM5OVNJaHRyYTdOWXJjLU5UcTlIQlR2T1pQamZIbGdkaWpySjlwYTlFVkFvblQxV284LWYzVDNZbEJJY1NkTm5JZU1FQW00UTdTSFh6RUhqTklhY0tmZw?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
+    {
+     "title": "쿠르투아는 레알 마드리드의 역사에 함께하게 된 것을 자랑스럽게 생각합니다.",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTZ2STRuWkZzNkVEVlBGaS01YUxwbk5TYVZzMFcyMnI3bGhCcWlsRFF6cmpGWkx1VVltYkd0Ym1RalMwU3FMRm5vLUtlQV9FdE5IUXlyX3FPZHJydDlnQzFVdlVGbWMtMk9lN0QySXQ1SFAxekJ3QXVFU3otbXFZVTJvV0lrdw?oc=5",
      "date": "2026-11-24",
      "sentiment": "pos"
     }
@@ -4724,10 +4691,6 @@
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -4750,6 +4713,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -4779,10 +4746,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -4804,6 +4767,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -4834,18 +4801,14 @@
    ]
   },
   "29": {
-   "n": 1,
-   "h24": 1,
+   "n": 2,
+   "h24": 2,
    "sentiment": {
-    "pos": 1,
+    "pos": 2,
     "neu": 0,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -4868,17 +4831,29 @@
     },
     {
      "date": "2026-11-29",
-     "n": 1
+     "n": 2
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
     "경기력"
    ],
    "keywords": [
+    "쐐기골",
+    "승리",
     "맹활약",
     "격차 벌림"
    ],
    "headlines": [
+    {
+     "title": "마율루 선제골에 뎀벨레 쐐기골…PSG, 로리앙에 2-0 승리 : 스포츠",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ab2dPUlFsdUxJUHJ6SG9JSllZOUlpb2stZ0Z4eDFmU3BNeDQ5d0tTSlZMM29JakNDTTJHVk9LVjRUY3lEQzNSb25mNA?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "pos"
+    },
     {
      "title": "뎀벨레의 맹활약으로 PSG는 추격하는 팀들과의 격차를 더욱 벌렸다.",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96U1RmT2RYemNTT092NDVkaTgzN2UxRkdkMzlkeWNYZWpjTi1xWjJJYzlMdk5PRmstLTE2bVpiV2RadzFSSzF5TkJLNmVvaEVjdW9vTlhFRTMyR1FqZGd1TDY1ejFWckVrN2NIZ3RKY3c5aHlO?oc=5",
@@ -4897,10 +4872,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -4923,6 +4894,10 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [],
@@ -4930,18 +4905,14 @@
    "headlines": []
   },
   "31": {
-   "n": 4,
+   "n": 3,
    "h24": 0,
    "sentiment": {
     "pos": 1,
     "neu": 1,
-    "neg": 2
+    "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 1
@@ -4964,6 +4935,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -5010,10 +4985,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -5035,6 +5006,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -5072,18 +5047,14 @@
    ]
   },
   "33": {
-   "n": 7,
+   "n": 6,
    "h24": 0,
    "sentiment": {
     "pos": 4,
-    "neu": 3,
+    "neu": 2,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -5106,6 +5077,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -5144,17 +5119,13 @@
   },
   "34": {
    "n": 61,
-   "h24": 4,
+   "h24": 8,
    "sentiment": {
     "pos": 9,
-    "neu": 21,
-    "neg": 31
+    "neu": 20,
+    "neg": 32
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 6
-    },
     {
      "date": "2026-11-24",
      "n": 6
@@ -5177,7 +5148,11 @@
     },
     {
      "date": "2026-11-29",
-     "n": 4
+     "n": 9
+    },
+    {
+     "date": "2026-11-30",
+     "n": 1
     }
    ],
    "topics": [
@@ -5186,38 +5161,38 @@
     "기록"
    ],
    "keywords": [
-    "은퇴 경기",
     "플레이오프 탈락",
-    "침묵",
+    "은퇴 경기",
     "조기 탈락",
+    "침묵",
     "MLS"
    ],
    "headlines": [
     {
-     "title": "'조기 귀국 가능성' 손흥민 초대박! '디펜딩 챔피언' 메시 충격의 1라운드 탈락...MLS 역대급 이변 발생",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1RXdxZlE5a29jOVRxNzRER0xkeVhJdU9JMzlSdUkzdDQ1MVZqZHdMV1R5UkkyWDJaVkRpQWlfT0hSU2JJREY1WERRNm1DNlJ0T3p5S1JscE9wX2hNVjRTeWJNQm9xblRIMjdTTmxPQjVMX3pUSHA4OXpJNE1GZw?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "neu"
+     "title": "네이마르가 바르셀로나를 떠났던 이유...메시 때문이다! ‘캄 노우의 기적 원맨쇼’→다음날 신문 1면은 네이마르 아닌 메시",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WZEh1R3dsOXpVekFEREVZV1FPYWFYcG9GXzBPekNXa2I0a3d6aC1EaEhFc1JlYTNLaHV0NklKT3FUSmptdmVGNkpBU1Z0QWNMT1BpcWxFNUpnR3dEc3dzN2hQWFdjRWJiWDc1WVc5RFJLZw?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "pos"
     },
     {
-     "title": "[오피셜]1라운드 충격 탈락 발생, 손흥민에게 대형 희소식...'역대급 우승 후보' 떨어졌다, '메시 친구' 수아레스 \"방심 없다\" 선언에도 2차전 패배로 탈락 확정",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HSXRFSk9HYkxaTUpzTWtIRlpHWHloNV9EYU9qLUZLeE53Y2FpdjZLNHN0LUs2R1E1Z3pGRDFsUmdLSEVJajhxNEJtZWoyMnNxS3l0dTQ0eXlqNUd2T1p1S2kzVFVJWGQtTFdCVjZWYktsNDJNTXJjeXNrRHY2UQ?oc=5",
+     "title": "손흥민 2골 대폭발 LAFC 구했는데…MLS컵 역대급 대이변, 메시에 레반돕까지 ‘충격 탈락’",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QN0FGZThoUWRxSHNlaTBSZHJzd2EwR3JxdUdkZi1PdGRiQVpEUWdVODBvZjZlWVBxTEl4Q283NUxXQjlaNzFyRW5EX0hrVnVNTmptcDlLSkZGYzRKSzNsUHNJc3BzLTkzNnFXUzdhSHVzQQ?oc=5",
      "date": "2026-11-29",
      "sentiment": "neg"
     },
     {
-     "title": "메시의 침묵, 인터 마이애미 MLS컵 1라운드 탈락...2연패 도전 무산",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZU0psZ0M1eXN0QTR5SGx2YkJremczdUJlSkdJX0FJMlpDSWZmZHdYdVVlZ2FuV2YwZElaS1pfbUpuR3FJakhnS0VNU3lXcG5URlZn?oc=5",
+     "title": "손흥민이 대단한 거였다...메시 이어 레반도프스키도 2패로 MLS 플레이오프 광탈→시카고 떠날 가능성 제기",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzWXdENW1Wb09CVTJlMmZvbWlzb1JoZDlSVzhtclJmdVI4aFNxN2RxVjlwbEFQMTVhMktqNEI0MkkwQ2Q5UWdLTGF3V1VTTXd4WnRtcF82eUY3cGhOb1d6VkFCaHktY1AzeS1XNVIzMGNyZw?oc=5",
      "date": "2026-11-29",
      "sentiment": "neg"
     }
    ],
    "comm": {
-    "n": 27,
+    "n": 22,
     "sentiment": {
-     "pos": 11,
-     "neu": 6,
-     "neg": 10
+     "pos": 10,
+     "neu": 5,
+     "neg": 7
     },
     "top": [
      {
@@ -5239,18 +5214,14 @@
    }
   },
   "35": {
-   "n": 52,
-   "h24": 2,
+   "n": 50,
+   "h24": 0,
    "sentiment": {
     "pos": 18,
-    "neu": 20,
+    "neu": 18,
     "neg": 14
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 2
-    },
     {
      "date": "2026-11-24",
      "n": 4
@@ -5274,6 +5245,10 @@
     {
      "date": "2026-11-29",
      "n": 2
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -5309,11 +5284,11 @@
     }
    ],
    "comm": {
-    "n": 61,
+    "n": 54,
     "sentiment": {
-     "pos": 43,
+     "pos": 37,
      "neu": 4,
-     "neg": 14
+     "neg": 13
     },
     "top": [
      {
@@ -5344,10 +5319,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -5369,6 +5340,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -5386,10 +5361,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -5411,6 +5382,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -5419,18 +5394,14 @@
    "headlines": []
   },
   "38": {
-   "n": 2,
+   "n": 1,
    "h24": 0,
    "sentiment": {
     "pos": 0,
     "neu": 0,
-    "neg": 2
+    "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -5454,19 +5425,19 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
-    "이적",
-    "부상",
-    "대표팀"
+    "이적"
    ],
    "keywords": [
     "방출 가능성",
     "재계약",
-    "구단 정리",
-    "월드컵 불참",
-    "대표팀 은퇴"
+    "구단 정리"
    ],
    "headlines": [
     {
@@ -5474,28 +5445,18 @@
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrenpOR25zVTVKYnJDWGJBNlQ5dzRkSkMycW9hLTZXakVhaDNVeURYSkRFQ0E5OXd5VE5lNWZRMFFiU0lCZWpacDFDY1JfOFA0alRmbjJub2VNbXZZb2cxXzBFakFIeW9SQXpNWEkxd0daZw?oc=5",
      "date": "2026-11-28",
      "sentiment": "neg"
-    },
-    {
-     "title": "엔도 와타루, 부상으로 2026년 월드컵 출전 불가, 일본 대표팀 은퇴 발표",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbFVqTUtmcmpZV3NaSmFfSDFDbngyY0x5NUhkbkp4T1g1b3lOLWllbWxxbkMycWNHTmdQcGNndWZBSHVtSEZKN3pQQWZObDlDMHRhaXN2MHMxY21NSU15Wk5GU05wZGx6T1RzandGRElEV3QwZTN0UkJONnZpWVVpSVhUd3o4NmRqOEpwZzJmTU9pSmJRVWlQUktidWY5V3JvS1pYSHNzb2hCN2hzeWdick1meFZIS0F2Znd0SU1Wdw?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neg"
     }
    ]
   },
   "39": {
-   "n": 69,
-   "h24": 6,
+   "n": 63,
+   "h24": 1,
    "sentiment": {
-    "pos": 14,
-    "neu": 37,
-    "neg": 18
+    "pos": 13,
+    "neu": 31,
+    "neg": 19
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 10
-    },
     {
      "date": "2026-11-24",
      "n": 2
@@ -5510,15 +5471,19 @@
     },
     {
      "date": "2026-11-27",
-     "n": 11
+     "n": 12
     },
     {
      "date": "2026-11-28",
-     "n": 19
+     "n": 22
     },
     {
      "date": "2026-11-29",
      "n": 4
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -5580,18 +5545,14 @@
    }
   },
   "40": {
-   "n": 1,
+   "n": 0,
    "h24": 0,
    "sentiment": {
-    "pos": 1,
+    "pos": 0,
     "neu": 0,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -5615,24 +5576,15 @@
     {
      "date": "2026-11-29",
      "n": 0
-    }
-   ],
-   "topics": [
-    "경기력"
-   ],
-   "keywords": [
-    "3골",
-    "맨시티전",
-    "승리"
-   ],
-   "headlines": [
+    },
     {
-     "title": "페데리코 발베르데, 맨시티를 꺾고 3골 넣은 레알 마드리드",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ3F3Ul95LV9tVTJwVmxaNnRRNEVrMEUwRFVvM1pMX1hBbzB5cEY4UmRpM3dRVzY3TWNzMlkyb24tV3pHWmlmN0dSQ01NRWJFcWdUSUp1TnhHc3VQRFNjcnJCdVFZRm9IMmZCNnFjczZWZ2pPcEF6bERvZkh2SjFVRFd4NXpRSWtlZ2haMW8zeko4Sno0Yjhybi1SOHFxZw?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
+     "date": "2026-11-30",
+     "n": 0
     }
-   ]
+   ],
+   "topics": [],
+   "keywords": [],
+   "headlines": []
   },
   "41": {
    "n": 1,
@@ -5644,10 +5596,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -5669,6 +5617,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -5698,10 +5650,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -5723,6 +5671,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -5731,18 +5683,14 @@
    "headlines": []
   },
   "43": {
-   "n": 2,
+   "n": 1,
    "h24": 0,
    "sentiment": {
     "pos": 0,
-    "neu": 2,
+    "neu": 1,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -5766,19 +5714,18 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
-    "부상",
-    "인터뷰",
-    "논란"
+    "부상"
    ],
    "keywords": [
     "근육 불편함",
-    "결장",
-    "아모림 감독",
-    "GTA 논란",
-    "빅리그"
+    "결장"
    ],
    "headlines": [
     {
@@ -5786,28 +5733,18 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YbU1FZDVHVzVLU0NOclBpSmoxQzVsX2cyeWM4RUltZXBRU3ZDU2ZNZW5BY0p2V3hVTTBMZDJXOWV3OU92VGVBZHF3alhEaHZ5R2VyN1Q4bXJHb2h4V0hF?oc=5",
      "date": "2026-11-25",
      "sentiment": "neu"
-    },
-    {
-     "title": "‘41세’ 호날두랑 동갑인데 아직도 빅리그 뛰는 이유 있네...아모림 감독, ‘GTA 논란’ 질문에 “모드리치는 그런 거 모를걸?”",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HckJ5dWZYR1hFU0Y1XzlqTi1yUER1YjZBeFk0djF1T0E3d1lCX0w4S19NLXdMMjR1czZpd0d5VGFHRUM0N29CN19fdVlldzBFRkxvNURVV25aZ21xNHJzWTdKT1B4bGR0eGRNZktIS1ZFQQ?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neu"
     }
    ]
   },
   "44": {
-   "n": 10,
+   "n": 12,
    "h24": 2,
    "sentiment": {
     "pos": 2,
     "neu": 2,
-    "neg": 6
+    "neg": 8
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -5830,7 +5767,11 @@
     },
     {
      "date": "2026-11-29",
-     "n": 2
+     "n": 4
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -5839,13 +5780,19 @@
     "경기력"
    ],
    "keywords": [
+    "퇴장",
+    "머리채",
+    "무승부",
     "공개 비판",
-    "질병 은폐",
-    "상대 머리카락 잡아당김",
-    "다이렉트 퇴장",
-    "주장 사고"
+    "질병 은폐"
    ],
    "headlines": [
+    {
+     "title": "'바이에른답지 않다던 선수가 바이에른을 망쳤다' 수뇌부 저격했던 키미히, 불과 3일 만에 상대 머리채 잡고 퇴장...함부르크전 0-0 졸전 \"불 끌 사람이 없다!\" - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10VEhweXczbVV5Nl9jbVBGWlVESy12M2lfb21aNmNRblVhNkRoTXBYV3lXNHNmcjY3SjFYNnVTV2gwaWdzR3FqcFVvczRac1pQTUZaTWk2ZVY5N041TnhOd013TjZDaGRaUmtiaXAzZ9IBb0FVX3lxTE10VEhweXczbVV5Nl9jbVBGWlVESy12M2lfb21aNmNRblVhNkRoTXBYV3lXNHNmcjY3SjFYNnVTV2gwaWdzR3FqcFVvczRac1pQTUZaTWk2ZVY5N041TnhOd013TjZDaGRaUmtiaXAzZw?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
     {
      "title": "'부상자만으로도 미치겠는데 주장까지 사고 쳤다' 콤파니도 속 터질 노릇...키미히, 상대 머리카락 잡아당겨 다이렉트 퇴장 - 머니투데이",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55STZuWDRIeVZWaEdxOFRTYVB0R0pja0pXYVhwSGlSVXV3a2NDOEpZZExodV9fMmRSXzZ4RHNEdlZyZ2FfR0hHMGQyZjdsTlZWNmxGMm1GbGZ4cHYyZGNvdkt2R2dPZjMyNEHSAW9BVV95cUxNOWZxcEFrSnNBcnF4MGVCYjFEWEY0SFRRbHE3VGF6dWtCTGNVRXN2MkRJdnFUUWVscy1oZ2Vwb3pVT05OU0JJYXpTQW5hWThhemNrdlUwdXZBQXRKV0VURld5WVBtUnR4YmZEb0pnLW8?oc=5",
@@ -5853,32 +5800,22 @@
      "sentiment": "neg"
     },
     {
-     "title": "'키미히, 상대 머리채 콱' 충격 퇴장 바이에른, 함부르크 원정서 0-0 무승부...김민재 풀탕임에도 선두 탈환 실패 - 머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xTjBqNlJyY3JvanRxc1J5M0l3b1dncUthN2Q3RWxlN1VVbU1UMG9ySlBHUzJEbVVvWjNvNXpJcXdFSTFXaTA3SEFiZHpCNGlNUURPSWg0c1lobWJBcW52QS1SVGZOOUtIVlA2a3R0VdIBb0FVX3lxTE0xTjBqNlJyY3JvanRxc1J5M0l3b1dncUthN2Q3RWxlN1VVbU1UMG9ySlBHUzJEbVVvWjNvNXpJcXdFSTFXaTA3SEFiZHpCNGlNUURPSWg0c1lobWJBcW52QS1SVGZOOUtIVlA2a3R0VQ?oc=5",
+     "title": "'키미히, 상대 머리채 콱' 충격 퇴장 바이에른, 함부르크 원정서 0-0 무승부...김민재 풀타임에도 선두 탈환 실패",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNak01amlyblpmZ1c3OXNFRkIyLU5jOHJDS0NtbmtDSmpnZUxrYk9PZHM5aG1fckNlSGhSSk1Uak5oOFczMGlqb1lFQ3pNTUJBZmx3ZHhiZy1FZ2NGdjZYNWpWamR6bEFjTU9aS3ZrUDFhYUdOUC1OT25Xb2JFV1hTTlFrWGNKSDB6TlQ0?oc=5",
      "date": "2026-11-29",
-     "sentiment": "neg"
-    },
-    {
-     "title": "“인간보다 구단이 클 순 없다” 키미히도 작심 비판…무시알라 둘러싼 바이에른 내홍",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fWjdRQ0pMa1h4N1RLRGlNYWp4R25uVzRwOE9fcWk4TzlrcVpvQkxaelpmbGhPV0h6a2lQYTVLNm80czMtbDdWX3ZNX1FxUkk0bHhqMEtOeEhxQ2c?oc=5",
-     "date": "2026-11-27",
      "sentiment": "neg"
     }
    ]
   },
   "45": {
-   "n": 7,
+   "n": 6,
    "h24": 0,
    "sentiment": {
     "pos": 0,
-    "neu": 5,
+    "neu": 4,
     "neg": 2
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -5902,12 +5839,15 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
     "부상",
-    "경기력",
-    "이적"
+    "경기력"
    ],
    "keywords": [
     "부상 결장",
@@ -5947,10 +5887,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -5972,6 +5908,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -6009,18 +5949,14 @@
    ]
   },
   "47": {
-   "n": 5,
-   "h24": 0,
+   "n": 6,
+   "h24": 1,
    "sentiment": {
     "pos": 4,
     "neu": 1,
-    "neg": 0
+    "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -6044,21 +5980,31 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 1
     }
    ],
    "topics": [
     "경기력",
-    "기타",
-    "인터뷰"
+    "논란",
+    "기타"
    ],
    "keywords": [
+    "핸드볼 반칙",
+    "노PK 파문",
+    "결승골 무효",
     "대조적 모습",
-    "원더골",
-    "빅찬스 미스",
-    "공격력",
-    "다음 경기"
+    "원더골"
    ],
    "headlines": [
+    {
+     "title": "'두 팔 뻗고 점프했는데도 고의성 없다고?' 요케레스 막판 핸드볼 노PK 파문... 캐러거·킨·네빌 모두 입 모았다 \"결승골 가로막은 명백한 반칙!\"",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TWGZ6anh4UjhTS0loempXbzJ1V1I3bjRpQmI5SE9vZUhLRVBXSkx5ZkhEWFFjOVVrVHZvUkZHNklYbG9wR0ZXWGdNbl9qR0FRdE80YzQzTjBkSFc4VUppVW14SGVvVng0Rzc1OGlnWllOYTc4?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "neg"
+    },
     {
      "title": "빅토르 요케레스의 두 가지 대조적인 모습",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMnI2NzN6TTBENE5WWUdhQ1R5V1I5ZU8wU3lua0t0bkRMMFFWZEZLS0xGRW1Qa0JhTTBiT2pGY0VodzA2VHo1WFdIeHhZQl9lWHBHaEtvQnZDYkMwNDM1eGFFaFNETG5Td3FtTU9mQWdMaFpYSldlMW9NTzZuNS1oaGU4NDJqN1EyWS00WEtwMV9ZQjVvb1E?oc=5",
@@ -6068,12 +6014,6 @@
     {
      "title": "요케레스 원더골 넣고도 욕먹는 법! ‘빅찬스미스 4회’ 아스널, 도르트문트전 무승부",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pOGltcjJNeUZnZmt1ZDBtRllSc0V0bFBXSnNRdkc4V05PUzZORUY4T0VaeEIwZXVrNFpIU3hSMkQ3TWZPR3kzeU50VVhpcmlRODhrbGVpd1o1Z24xclMxNVk2alFONlJjMWU1NnVDM1gxUQ?oc=5",
-     "date": "2026-11-25",
-     "sentiment": "pos"
-    },
-    {
-     "title": "빅토르 요케레스 \"우리 공격은 위협적이다, 다음 경기에서는 많은 골을 넣을 것\"",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IRms1NWxVb0hmR21vUHVBLXdKdXhqbGpDX2liWm0wX3hlMnVMZDg0VHhvNVJGZ0RnYUFwNy1vVm00SllLOUxfaGE2MDlRSzRCblhZQlkyZTFTY0RuelJB?oc=5",
      "date": "2026-11-25",
      "sentiment": "pos"
     }
@@ -6088,10 +6028,6 @@
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -6114,6 +6050,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -6149,18 +6089,14 @@
    ]
   },
   "49": {
-   "n": 4,
-   "h24": 0,
+   "n": 5,
+   "h24": 1,
    "sentiment": {
-    "pos": 3,
+    "pos": 4,
     "neu": 0,
     "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 1
@@ -6184,6 +6120,10 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 1
     }
    ],
    "topics": [
@@ -6191,13 +6131,19 @@
     "기록"
    ],
    "keywords": [
+    "해트트릭",
+    "대승",
+    "라리가",
     "공격 효율",
-    "분당 득점",
-    "팀 내 1위",
-    "선발 제외",
-    "로테이션"
+    "분당 득점"
    ],
    "headlines": [
+    {
+     "title": "[라리가 REVIEW] ’선두 독주 체제 굳힌다!‘ 바르셀로나, 데포르티보에 5-1 대승...하피냐 해트트릭+2위 레알과 승점 6점차",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04RjNPWmUxLUZsOG5oMm5XZEwzbktQVnNDNXo2RVdWZnRCTW1taDkyYmVFRGFpVjB6ekxfRGEzbWluSTlRUkl0UndSRDRQUnJCRmtiVThpaURlVE9DOVc2X3p5WlBqTU4zY3JEWWl4RVNIc19G?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "pos"
+    },
     {
      "title": "바르셀로나, 하피냐 59분당 1골로 팀 내 공격 효율 1위",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqOGVpcm9rd21mQVQ3RTNOeHpCQ3hHZGRRTUVvWnlONUQyQ2RSNC03QnAzZHNEdllXNFZUMWlrSXBOU095azY1dThtM1RkQXJhTFE1VzZTTjd3V05BeWNDNFNSbjdDcjN2?oc=5",
@@ -6209,12 +6155,6 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LYTVZQlJzclVOMXA5RjF5bS1kNU14QnNqTTJ6eGNLQVh2cFNsM200T2d3RVByOVNNQXFWeHdVTmIxQjIwZklDanM5UElqenRLeUI0VmtsZlExczNHdzJZ?oc=5",
      "date": "2026-11-26",
      "sentiment": "neg"
-    },
-    {
-     "title": "바르셀로나 사바 FK 원정…4골 하피냐 앞세워 맞대결 : 챔피언스리그",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oUVhsYWhDbGtkcUZrWkRJcXNyRUV0OTU0aTZTM2dpVWJqQkt5enRaS0p5NlE0RzVfZll0XzYwaUd3RDhzb1c1ODQ4OA?oc=5",
-     "date": "2026-11-25",
-     "sentiment": "pos"
     }
    ]
   },
@@ -6228,10 +6168,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -6254,6 +6190,10 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -6299,10 +6239,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -6324,6 +6260,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -6341,10 +6281,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -6366,6 +6302,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -6383,10 +6323,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -6408,6 +6344,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -6425,10 +6365,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -6450,6 +6386,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -6488,10 +6428,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -6514,6 +6450,10 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -6549,18 +6489,14 @@
    ]
   },
   "56": {
-   "n": 3,
+   "n": 4,
    "h24": 0,
    "sentiment": {
     "pos": 0,
     "neu": 3,
-    "neg": 0
+    "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -6575,7 +6511,7 @@
     },
     {
      "date": "2026-11-27",
-     "n": 0
+     "n": 1
     },
     {
      "date": "2026-11-28",
@@ -6583,6 +6519,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -6593,9 +6533,9 @@
    "keywords": [
     "결장",
     "선발 복귀",
+    "약 3주",
     "근육 문제",
-    "교체",
-    "안심 발언"
+    "교체"
    ],
    "headlines": [
     {
@@ -6605,14 +6545,14 @@
      "sentiment": "neu"
     },
     {
-     "title": "근육 문제로 교체된 알레산드로 바스토니, 경기 후 \"괜찮다\"며 팬들 안심시켜",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MZVdZaHZwMHRrenlkaURIUEphQ0N5WXRaaEZyMFY4alZRSEk0WVExcnl2UWxTcHNGS2F3WDZxaHhCWFAxT2otWnBMUU4yVExkZDUwUmVkOGUwbEtaSkpn?oc=5",
-     "date": "2026-11-26",
-     "sentiment": "neu"
+     "title": "과로 \"알레산드로 바스토니, 부상으로 약 3주 결장 예상\"",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVVXAxV1dKS0JxTEZ0MDZ4SktaclRKMFJZYkFtVWo5c09QMGUxZWxiUXZpUXlLcDdlcFdKZ09UQlhRbERqMGpma296Z2dISHhhYm9yQ3o5R3hFcTFRTlBVeXVB?oc=5",
+     "date": "2026-11-27",
+     "sentiment": "neg"
     },
     {
-     "title": "크리스티안 키부: 바스토니는 근육 염좌가 아니라 단순 근육 경직으로 보인다",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfSExBRmhzRmZ1ZUZwbkRLZGlzTlBGUU1hc3FBdGdRTGdlQ1g2Z3oxWWRRWnBkby16dXlWUWRzQy1ZZzJWakdzTmM4ekpWMnU1R2NQNWZJSFYwX2xMeW1n?oc=5",
+     "title": "근육 문제로 교체된 알레산드로 바스토니, 경기 후 \"괜찮다\"며 팬들 안심시켜",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MZVdZaHZwMHRrenlkaURIUEphQ0N5WXRaaEZyMFY4alZRSEk0WVExcnl2UWxTcHNGS2F3WDZxaHhCWFAxT2otWnBMUU4yVExkZDUwUmVkOGUwbEtaSkpn?oc=5",
      "date": "2026-11-26",
      "sentiment": "neu"
     }
@@ -6628,10 +6568,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -6653,6 +6589,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -6682,10 +6622,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -6708,6 +6644,10 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [],
@@ -6715,18 +6655,14 @@
    "headlines": []
   },
   "59": {
-   "n": 18,
+   "n": 16,
    "h24": 0,
    "sentiment": {
-    "pos": 13,
-    "neu": 4,
+    "pos": 12,
+    "neu": 3,
     "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 2
-    },
     {
      "date": "2026-11-24",
      "n": 12
@@ -6749,6 +6685,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -6811,18 +6751,14 @@
    }
   },
   "60": {
-   "n": 2,
+   "n": 1,
    "h24": 0,
    "sentiment": {
-    "pos": 2,
+    "pos": 1,
     "neu": 0,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 1
@@ -6846,29 +6782,24 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
-    "경기력",
-    "이적"
+    "경기력"
    ],
    "keywords": [
     "챔피언스리그",
-    "득점",
-    "감독 기대",
-    "팀 개편"
+    "득점"
    ],
    "headlines": [
     {
      "title": "맨체스터 시티, 나폴리와 격돌…홀란 5골 vs 맥토미니 3골 : 챔피언스리그",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zLXRLNHNLNzN2NFRmTlpvT2ZNc0Z6ZzdVc2hFejZrZkVia1BvZVNLUVJjSHJ1SnJndVNoekltWldDcDQ2X0xPNGYzQQ?oc=5",
      "date": "2026-11-24",
-     "sentiment": "pos"
-    },
-    {
-     "title": "‘7500억’ 총탄 장전한 아모림, 맨유 출신 선수들 ‘정조준’...브루노-맥토미니를 새 시대의 얼굴로 삼겠다!",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wTWV4N2NHekZ4OEQ2WUNQZklLSUxqeVFRSXRxWmhsRDFrRWdOTHJXdjlPcE5qMGVIVzkwYnloZUMxdW5xdmdBRzhhWk45OHFUYTNoQW81Z2FHRFB6MEFYQ1RpQ2x0dHZpdU9oOUQwblluZw?oc=5",
-     "date": "2026-11-23",
      "sentiment": "pos"
     }
    ]
@@ -6883,10 +6814,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -6908,6 +6835,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -6939,10 +6870,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -6965,6 +6892,10 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -6985,17 +6916,13 @@
   },
   "96": {
    "n": 6,
-   "h24": 0,
+   "h24": 1,
    "sentiment": {
     "pos": 2,
-    "neu": 3,
-    "neg": 1
+    "neu": 4,
+    "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 3
@@ -7018,21 +6945,32 @@
     },
     {
      "date": "2026-11-29",
+     "n": 1
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
    "topics": [
     "부상",
+    "경기력",
     "이적"
    ],
    "keywords": [
     "결장",
     "어깨 수술",
     "수술 불필요",
-    "어깨 부상",
-    "골문 공백"
+    "부상 복귀",
+    "선발 출전"
    ],
    "headlines": [
+    {
+     "title": "이브닝 스탠더드: 데클란 라이스 맨체스터 시티전 결장, 다비드 라야 부상 복귀 후 선발 출전",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQRFNtOFo4cFFZM2U3NTg5QzBET0hPZHlPNFZBcF9YVGx3eVZ5bl9ZNmlOWkFobEJLZWgzSGltN1dhQm9RdVZGYkNyV0xyTlJ1cWxXT2cwYU5iajFkczRz?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    },
     {
      "title": "홀란 막아야 하는데 라야가 없다?… 맨시티전 앞둔 아스널 골문 비상, 백업 GK 케파에게는 “같은 수준 아냐” 혹평",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwZkZ6M0dMTjNfTVh6enFta3QwYXRsWkwweVdzWEhjbUFHbWd1OU1ydGdhd1RaMjk5M3dlODNWNHhKVkR1MURTT29BQ2stNWZ4YXFYNmJza2VoSTI3dTRJdDFQenhEdjQxamotMW1R?oc=5",
@@ -7044,28 +6982,18 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iZDM5bkh1cUFxWExvd2xJbU5RUElYNWxCTzNqNWdid1J3SDh0dkxGNm9YZ2xFYXhacjRRY3g2NzU5a1JhMWhLWVpNenVQbWFqTUZkdFF3X3B3UFFvMVVV?oc=5",
      "date": "2026-11-26",
      "sentiment": "neu"
-    },
-    {
-     "title": "‘재계약 앞두고 안도’ 아스널 수호신 라야, 어깨 수술 피했다! 도르트문트전 일단 결장",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJSExDRTY0bml0V1l5amRCV214Q0loQ3YyQ1ZXSkpMVzlWd0Q0WTlEb1pOQWFOX3VTU1ZVNkRhZjJKbkRfcmdhNHFXMDJTak51Mi1KUVRzX3dmUFljZDdwb1loeHdzcTd6RjZnZmV0eUlLdw?oc=5",
-     "date": "2026-11-24",
-     "sentiment": "neu"
     }
    ]
   },
   "97": {
-   "n": 1,
+   "n": 2,
    "h24": 0,
    "sentiment": {
     "pos": 0,
-    "neu": 1,
+    "neu": 2,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 1
@@ -7084,22 +7012,35 @@
     },
     {
      "date": "2026-11-28",
-     "n": 0
+     "n": 1
     },
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
+    "기타",
     "경기력"
    ],
    "keywords": [
+    "선수 프로필",
+    "공격수",
     "챔피언스리그",
     "맞대결",
     "경기 일정"
    ],
    "headlines": [
+    {
+     "title": "에베레치 에제프로필 — 공격수 | Goal.com 한국어",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcWxYUFhYOGJqZDVoRTgyM2VEODNpTWl6eWh1R1BoOHhfMjc1LWpTZjVZTEZwTEJGeVJtZW5nMmxlT0ZtUnp5THI2RzJhVkc4NnFKX0dPT3Y5bHJXSW16RlpUaGtpSVhReHFObW9vQzBSYXBqQ3Q4LWdxSDdHMkZoanktMklGUXNlT1VDeDVUS2F2R1R4Y2k1X2F3WTE2Q1lrVHJrTUE0bUdUck93c1BSVmhrbW1aT2t5ZmN5SUtQZk42b0pHakxUNF96dUMwcVFJTjIzbEZ1LTdFRXZGU1YyMnd4VFZGbG1IZmo5RXB4MHdVZVkwNmVST2JndGQ1cTl2ZEpIUHFXZnF6UQ?oc=5",
+     "date": "2026-11-28",
+     "sentiment": "neu"
+    },
     {
      "title": "아스널·도르트문트 25일 격돌…에제 2골·기라시 4골 맞대결 : 챔피언스리그",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLVFlsc3c3bEE4ZUZBOW1PWHJadmNiVTV2c2xwVHRaRTJtXzhUMHB4R3Vkb0hIMTcyREM0OXJXTzJVanhFVjRIQ0g3dw?oc=5",
@@ -7118,10 +7059,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -7143,6 +7080,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -7163,67 +7104,6 @@
     }
    ]
   },
-  "105": {
-   "n": 2,
-   "h24": 0,
-   "sentiment": {
-    "pos": 2,
-    "neu": 0,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 2
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "경기력"
-   ],
-   "keywords": [
-    "승리",
-    "결승골",
-    "득점"
-   ],
-   "headlines": [
-    {
-     "title": "14년 만에 끝난 ‘안필드 악몽’…아스날, 하베르츠 결승골로 리버풀 제압",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SLUdoSGxFM2wxTnF1Wi1fUzBlaXV1MmdReU9URWMtU21SMDM1MEY2Ym5pTWZOQjFUSGpwSzZkbnp4WVFfZng4QUUtWHdoLU9Qc0ZVQ01uSnVCcF8xUElvZzlHcw?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    },
-    {
-     "title": "골 세마타 웨앙 카이 하베르츠, 버니 런을 이기는 아스날",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVhyRXB3RmtQVnc1dFFEWEdXc0VjdFI4MHZkRHFYV2liNE15bDlGakNQRlZNckVXNVIzdVhLQXZ3c1AxNEFOa3ZGUElUVFpwOGdIQ0dHTV96XzFmZ2c2YnYwSlh6TklBVy01RVJfcjhrZDhrcTRTaTkxWVRocW9tb0Z3TW5faldDVVVjNWNaWWQtNTZkZjBoNjBn?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    }
-   ]
-  },
   "106": {
    "n": 2,
    "h24": 0,
@@ -7234,10 +7114,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -7259,6 +7135,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -7289,60 +7169,6 @@
     }
    ]
   },
-  "113": {
-   "n": 1,
-   "h24": 0,
-   "sentiment": {
-    "pos": 0,
-    "neu": 0,
-    "neg": 1
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "경기력"
-   ],
-   "keywords": [
-    "평가",
-    "승리 영웅"
-   ],
-   "headlines": [
-    {
-     "title": "그래서 스페인의 벨기에 승리의 영웅, 미켈 메리노는 낮다.",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbnZRR0paX2xiRkNSOXVVSGR0Z2Z6ZzhTN0J2Y2JPNEFwOGE2djg5bGl4YzZoNEZ6ZnRDX1JaRTNvVVVMZDh4bnhjaVJfV2hoTWtHWkt6RF93NFN0NDlZMmpNcTdUcEY5QjhDWFNtNlpDbHR1YzdqYlpiZlV4MXA2MzdIVDQ1RGppaUNERWxGNnItanIwekl6dm9RYnprZGV5MXc?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neg"
-    }
-   ]
-  },
   "120": {
    "n": 7,
    "h24": 0,
@@ -7353,10 +7179,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -7378,6 +7200,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -7424,10 +7250,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -7449,6 +7271,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -7489,10 +7315,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 2
     },
@@ -7514,6 +7336,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -7549,10 +7375,10 @@
     }
    ],
    "comm": {
-    "n": 21,
+    "n": 15,
     "sentiment": {
-     "pos": 20,
-     "neu": 1,
+     "pos": 15,
+     "neu": 0,
      "neg": 0
     },
     "top": [
@@ -7584,9 +7410,60 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-24",
      "n": 0
     },
+    {
+     "date": "2026-11-25",
+     "n": 0
+    },
+    {
+     "date": "2026-11-26",
+     "n": 0
+    },
+    {
+     "date": "2026-11-27",
+     "n": 0
+    },
+    {
+     "date": "2026-11-28",
+     "n": 1
+    },
+    {
+     "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
+    }
+   ],
+   "topics": [
+    "이적"
+   ],
+   "keywords": [
+    "영입",
+    "골키퍼",
+    "이적 후보"
+   ],
+   "headlines": [
+    {
+     "title": "레키프: 파리 생제르맹 FC, 수준급 골키퍼를 영입해야 루카 슈발리에 이적 허용… 바르트 페르브뤼헌, 로뱅 리세르 등이 후보",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1UkR5MHowV1RGMFU5cTdlTGxySWtDeElGQWFrenlFQjZiWGhqdzVEeWExdEhCWU0yaUpyY2FVeTRNbUpKa0hIY2p5Skk4UTJFSGJ0bUdxbV9hZ3RBNHFNZFVFYw?oc=5",
+     "date": "2026-11-28",
+     "sentiment": "neu"
+    }
+   ]
+  },
+  "182": {
+   "n": 1,
+   "h24": 0,
+   "sentiment": {
+    "pos": 0,
+    "neu": 1,
+    "neg": 0
+   },
+   "daily": [
     {
      "date": "2026-11-24",
      "n": 0
@@ -7610,20 +7487,23 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
-    "이적"
+    "기타"
    ],
    "keywords": [
-    "영입",
-    "골키퍼",
-    "이적 후보"
+    "선수 프로필",
+    "공격수"
    ],
    "headlines": [
     {
-     "title": "레키프: 파리 생제르맹 FC, 수준급 골키퍼를 영입해야 루카 슈발리에 이적 허용… 바르트 페르브뤼헌, 로뱅 리세르 등이 후보",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1UkR5MHowV1RGMFU5cTdlTGxySWtDeElGQWFrenlFQjZiWGhqdzVEeWExdEhCWU0yaUpyY2FVeTRNbUpKa0hIY2p5Skk4UTJFSGJ0bUdxbV9hZ3RBNHFNZFVFYw?oc=5",
+     "title": "에반 퍼거슨프로필 — 공격수 | Goal.com 한국어",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOVN2TEd4SEozVERJNGJqMEZ4SFlIZ1h6Rk9jdkJOcFRtQ0tTN3QwTFhhYWoxQkgweGNBYjdYTTVaTkhyVXBYVlU0UGZ3MEVudXcxRnJYOHRObjNCLWhpdXdCdTZmSG1KSDZJSE1zSkFqYllBb3Rsby10dWZBUEtZZnoxUEhGSU02V2hWaXlkRXFZVkVnaXRwUE1obHNwamo1d1lWWmFTQkpKamRtLTM1NlZhNmxLWUpoMlVLdzM4UGVGNko0cVI1akFxeDVHazJUUDJBVFE4ODc4OGh4c0pxZlR1VW1NQ3JFeTU2ZWtVekJBS0Q5cGpuUWEyOS01eHpwNkVfNVVEeUo1Zw?oc=5",
      "date": "2026-11-28",
      "sentiment": "neu"
     }
@@ -7638,10 +7518,6 @@
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -7664,6 +7540,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -7703,10 +7583,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -7728,6 +7604,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -7767,10 +7647,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -7792,6 +7668,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -7823,10 +7703,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -7849,6 +7725,10 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -7877,10 +7757,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -7902,6 +7778,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -7948,10 +7828,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -7973,6 +7849,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -7994,6 +7874,61 @@
     }
    ]
   },
+  "299": {
+   "n": 1,
+   "h24": 1,
+   "sentiment": {
+    "pos": 1,
+    "neu": 0,
+    "neg": 0
+   },
+   "daily": [
+    {
+     "date": "2026-11-24",
+     "n": 0
+    },
+    {
+     "date": "2026-11-25",
+     "n": 0
+    },
+    {
+     "date": "2026-11-26",
+     "n": 0
+    },
+    {
+     "date": "2026-11-27",
+     "n": 0
+    },
+    {
+     "date": "2026-11-28",
+     "n": 0
+    },
+    {
+     "date": "2026-11-29",
+     "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
+    }
+   ],
+   "topics": [
+    "이적",
+    "대표팀"
+   ],
+   "keywords": [
+    "영입 움직임",
+    "떠오르는 스타"
+   ],
+   "headlines": [
+    {
+     "title": "분석: 크리스탈 팰리스가 미국 축구 국가대표팀의 떠오르는 스타 자비에르 고조를 영입하기 위해 발 빠르게 움직인 것은 당연한 일이다",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnFtblUxWFdoOFVEb0RzMC1KVVcwNHRyY2ktWTZpSjhYMlpJdzB3QVhXOXRwNVd3MUIwOEJWajN0MlNoc2I3Wk1JRzR1TV9tSDVCNE9rS1VZY01UWXJKU1NyR0FzYkg3QXVuMzY5V1lkVWZQUGVZRlVrbFVmOXRVRHJUWkZVTG5xdUl1cFAwS2N4SVVfNlIzSVBCc043ekZZZ0E?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "pos"
+    }
+   ]
+  },
   "313": {
    "n": 1,
    "h24": 0,
@@ -8003,10 +7938,6 @@
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -8029,6 +7960,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -8059,10 +7994,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -8084,6 +8015,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -8118,11 +8053,11 @@
    "keywords": [],
    "headlines": [],
    "comm": {
-    "n": 10,
+    "n": 2,
     "sentiment": {
-     "pos": 3,
-     "neu": 4,
-     "neg": 3
+     "pos": 1,
+     "neu": 1,
+     "neg": 0
     },
     "top": [
      {
@@ -8134,11 +8069,6 @@
       "text": "내가 국민학교때 처음 영화관에서 본 영화가 나홀로집에 였다. 그때 감동은 35년이 지났지만 아직도 생생한데\n나에게는 의미가 깊은 영화라 이번 신작이 평점이 어떻든 꼭 본다 진짜",
       "url": "https://www.youtube.com/watch?v=b6SyInJcyD8&lc=Ugw1qwdI-_itAuv7pEh4AaABAg",
       "sentiment": "pos"
-     },
-     {
-      "text": "반갑지만 걱정되는게 지금 시대가 1~2편처럼 강도 높은 슬랩스틱 코미디를 용인하지 않음ㅠㅠ\n\n 인두나 다리미로 지지기, 못밟기, 감전, 낙상, 벽돌던지기, 토치로 지지기등등....\n 솔직히 말초적인 웃음코드가 관람포인트.\n\n 대상을 아빠로 바꿔서 순화된 슬램스틱 코미디에 대한 당위성은 확보할 수 있으나 그걸 보고 사람들이 재미를 느낄지는 또 다른 문제. \n",
-      "url": "https://www.youtube.com/watch?v=b6SyInJcyD8&lc=Ugw3PawT6TRkGNOjpQZ4AaABAg",
-      "sentiment": "neu"
      }
     ]
    }
@@ -8152,10 +8082,6 @@
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -8179,6 +8105,10 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -8199,17 +8129,13 @@
   },
   "421": {
    "n": 5,
-   "h24": 1,
+   "h24": 0,
    "sentiment": {
     "pos": 5,
     "neu": 0,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -8233,6 +8159,10 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -8269,18 +8199,14 @@
    ]
   },
   "448": {
-   "n": 2,
+   "n": 1,
    "h24": 0,
    "sentiment": {
-    "pos": 1,
+    "pos": 0,
     "neu": 1,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -8304,18 +8230,18 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
-    "경기력",
-    "기록"
+    "경기력"
    ],
    "keywords": [
     "질주",
-    "경기 장면",
-    "도움",
-    "연속 도움",
-    "리그 기록"
+    "경기 장면"
    ],
    "headlines": [
     {
@@ -8323,12 +8249,6 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fbVdUUGZIQXRqdEd1dzdMMWpPUjRiNHVUNjhlY3Q2YlJTSEdfbWtFR1JxN19mT0daaWpBSVRDc2UxRXBNWXRnTlkzaHRTMlBMOWozaDh3bC1jSkp4TzZVU3VOd214ZFR3Y0x6OERR?oc=5",
      "date": "2026-11-26",
      "sentiment": "neu"
-    },
-    {
-     "title": "브래들리 바르콜라, 프리미어리그 2경기 연속 도움... 최근 리그 5경기 4도움",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16VXotUHRWWnZISzdmLUFWNktudUhCRGF6a1QteWhJekpJX0N5MDZvRTYtOVJQU2JDdEJnamQwbm5WYVpMX0o4VmFOMU1jRGgzWGxUWDlyS3diSWxrdzdTbVdxU3U1TzA?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
     }
    ]
   },
@@ -8342,10 +8262,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -8367,6 +8283,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -8396,10 +8316,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -8421,6 +8337,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -8455,114 +8375,6 @@
     }
    ]
   },
-  "485": {
-   "n": 1,
-   "h24": 0,
-   "sentiment": {
-    "pos": 0,
-    "neu": 1,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "기타"
-   ],
-   "keywords": [
-    "재회",
-    "기대감"
-   ],
-   "headlines": [
-    {
-     "title": "도쿠, 더 브라위너와의 재회에 기대감",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM1VZTXpUVzlqNjh5STQyOWN2N1hpUW8yVlV0N0daY29BdF9pSlgtd2FmQVR0MzU2aURGVkZsVGtnMnQ2U2tVUnpUbGVLdm1ZVXlsWlZBLVRDMHVuXzdkSFBaanZscTFCS2dEQk9fM3NjWVcxUWJ2TWFyVW5TTWlIc1Njdk44ZHZ4UElqdkp2VFViMFJOeDBoZHVGZjlOajhR?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neu"
-    }
-   ]
-  },
-  "490": {
-   "n": 1,
-   "h24": 0,
-   "sentiment": {
-    "pos": 0,
-    "neu": 1,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "부상"
-   ],
-   "keywords": [
-    "출전 준비",
-    "나폴리전"
-   ],
-   "headlines": [
-    {
-     "title": "마레스카, \"누네스, 나폴리전 출전 준비 완료\"",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Za1l5eXpMT01XcDZYeTRTMklYdHBQN1ktRHNyQWpFX0l1SmxiclVIOHNFQllXZ3RSYzlOblhYRmY5WTZtc1FSbXlZYzVCR2V0eGhuSFl6ajJUSFU1OURtNm4xMmtCMFJuaDBCcFZGRDlKUi1QaUdUeQ?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neu"
-    }
-   ]
-  },
   "495": {
    "n": 12,
    "h24": 1,
@@ -8572,10 +8384,6 @@
     "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 1
@@ -8599,6 +8407,10 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -8635,18 +8447,14 @@
    ]
   },
   "505": {
-   "n": 3,
+   "n": 4,
    "h24": 0,
    "sentiment": {
     "pos": 0,
-    "neu": 1,
+    "neu": 2,
     "neg": 2
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -8669,6 +8477,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 1
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -8677,13 +8489,19 @@
     "이적"
    ],
    "keywords": [
+    "아웃",
+    "이적료",
+    "복귀",
     "이적 후 출전",
-    "부상 병동",
-    "장기 결장",
-    "햄스트링 부상",
-    "아웃"
+    "부상 병동"
    ],
    "headlines": [
+    {
+     "title": "[공식 발표] 경악! 맨체스터 유나이티드, 초대형 호재·악재 동시에 터졌다! 이적료만 1139억 발레바는 2026년 아웃, 래시포드는 복귀 임박",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwUDd1WVNrOW9PcXBCenFieU9ETlhFelpTUlp6V0ZGZEMzeE9VaWRIaXVCcUY4WVpieDBMc181S1pJXzFrbnZ6djAxakxUbHlnMkFRMVhxU2g0UXlkTzhR?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    },
     {
      "title": "‘1,109억’에 사 왔는데 올해 남은 경기 못 뛴다… 맨유 MF 발레바, 이적 후 단 7경기만 소화한 채 부상 병동행",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtcHlsSXc0aGFHcDdlQXgzeWxRcUJ3eUhld0pUWk5oc3c4UUNzcEhla2FzSVhJRWl1dnAtNjFPYUlJTnNuZVBJbm85QmN5YWdwVy1ic1oyRE5tWlBLTDdKRGVQelFwRDM1LWR1Qm5R?oc=5",
@@ -8695,28 +8513,18 @@
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqeWYzSjFCZWFNYVZMY2FvQXVSajloVjRZbUI2UjRVd0xsWmNhLUt1Y0pHZ25EVjFwelpCMFVYeDVsaWtmRXJQb2s4VWYzdlM3QS0yNFBhZGFrOXdHNU5LUVBKWlZhZlo2MnVzWWFOUUZpUQ?oc=5",
      "date": "2026-11-28",
      "sentiment": "neg"
-    },
-    {
-     "title": "포체티노: 브루노 페르난데스, 바이러스 감염으로 출전 불투명... 발레바는 10~12주 결장 전망",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3NmIweWItQkllMkdXN0VWZlFKLXhpYzk3Y21kdnRhY3JPQUVHTUVCWGIwRHZwX0N5Mk1jeFBDSGE5VlljRzE1eHdXaVFiYzZyY2JkT2J6NHhJdnk1S3RobF9kQmdLcFE?oc=5",
-     "date": "2026-11-27",
-     "sentiment": "neu"
     }
    ]
   },
   "510": {
-   "n": 1,
+   "n": 2,
    "h24": 0,
    "sentiment": {
     "pos": 0,
-    "neu": 1,
+    "neu": 2,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -8731,7 +8539,7 @@
     },
     {
      "date": "2026-11-27",
-     "n": 1
+     "n": 2
     },
     {
      "date": "2026-11-28",
@@ -8740,16 +8548,29 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
+    "경기력",
     "부상"
    ],
    "keywords": [
+    "출전 전망",
+    "훈련 불참",
     "부상",
     "최종 점검"
    ],
    "headlines": [
+    {
+     "title": "이브닝 스탠더드: 브루노 페르난데스, 컨디션 난조로 훈련 불참; 해리 매과이어는 브렌트포드전 출전 전망",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KWkkwU1BLcHdJUm5HMDhRT2cyeVI2UXRFbEZxUHRFb3IxZ1A3Q0hqLXdQUUFXVGlSemkyVGh3ZVZlNjVtaEh6WDlpbkRGemR0MjdLM3NLZlB6RXZWUmVR?oc=5",
+     "date": "2026-11-27",
+     "sentiment": "neu"
+    },
     {
      "title": "ESPN: 맨체스터 유나이티드, 브루노 페르난데스 컨디션 난조·해리 매과이어 부상으로 경기 전 최종 점검 예정",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BcTZDSEdyVGJlRWZld3o2VnJLeDBrVFY4UG5YeURMQlJiNE5GMUMxQy1TdEd5VGlLSDVOOEY5SXQ2Xy0zVHQ0QTBmQkdXalRLSHphb2IyTHpSTlpYQlVDMTgyd0tHZw?oc=5",
@@ -8768,10 +8589,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -8793,6 +8610,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -8830,18 +8651,14 @@
    ]
   },
   "516": {
-   "n": 47,
+   "n": 38,
    "h24": 0,
    "sentiment": {
     "pos": 9,
-    "neu": 20,
-    "neg": 18
+    "neu": 19,
+    "neg": 10
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 9
-    },
     {
      "date": "2026-11-24",
      "n": 7
@@ -8865,6 +8682,10 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -8873,9 +8694,9 @@
     "기타"
    ],
    "keywords": [
-    "퇴장",
     "징계 철회",
     "퇴장 번복",
+    "퇴장",
     "징계 취소",
     "출전 가능"
    ],
@@ -8900,11 +8721,11 @@
     }
    ],
    "comm": {
-    "n": 18,
+    "n": 15,
     "sentiment": {
      "pos": 1,
      "neu": 6,
-     "neg": 11
+     "neg": 8
     },
     "top": [
      {
@@ -8935,10 +8756,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -8960,6 +8777,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -9005,10 +8826,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -9030,6 +8847,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -9075,10 +8896,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -9100,6 +8917,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -9130,10 +8951,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -9155,6 +8972,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -9186,10 +9007,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -9211,6 +9028,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -9239,19 +9060,15 @@
     }
    ]
   },
-  "568": {
+  "570": {
    "n": 1,
-   "h24": 0,
+   "h24": 1,
    "sentiment": {
     "pos": 0,
     "neu": 1,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -9274,21 +9091,25 @@
     },
     {
      "date": "2026-11-29",
+     "n": 1
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
    "topics": [
-    "경기력"
+    "기타"
    ],
    "keywords": [
-    "경기 장면",
-    "기쁨 표현"
+    "경합 장면",
+    "경기 사진"
    ],
    "headlines": [
     {
-     "title": "[첼시 노팅엄] 기뻐하는 제수스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFVUJIdUk2Y2VlazZiOTMxVEctS0ljZTlWaWc1M29ra0x1Vzh5eWt1QkluSzZZcDJYWlpoSjBOVmJEN1lqX0V5Z3U4TVF3MFJEbldWVC1td2Z1RkJqOFFCdDg1Qy1UeHJkdGhIY3FB?oc=5",
-     "date": "2026-11-23",
+     "title": "[첼시 노팅엄] 경합하는 맥아티-라비아",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UWkdiY0pycTdiU0RTN2FDcmhydzNoSEVlSmVSQzFTbk0yLTE1SjVhZzZvNloxdk5RSDZlMm9oTGpqNFBiRk44YnBFdkhNR3FkeHpNSXh5blM4aDJiUklyRndOcnhGalZkVlh3bXh3?oc=5",
+     "date": "2026-11-29",
      "sentiment": "neu"
     }
    ]
@@ -9303,10 +9124,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -9328,6 +9145,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -9357,10 +9178,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -9382,6 +9199,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -9401,6 +9222,75 @@
     }
    ]
   },
+  "629": {
+   "n": 4,
+   "h24": 4,
+   "sentiment": {
+    "pos": 4,
+    "neu": 0,
+    "neg": 0
+   },
+   "daily": [
+    {
+     "date": "2026-11-24",
+     "n": 0
+    },
+    {
+     "date": "2026-11-25",
+     "n": 0
+    },
+    {
+     "date": "2026-11-26",
+     "n": 0
+    },
+    {
+     "date": "2026-11-27",
+     "n": 0
+    },
+    {
+     "date": "2026-11-28",
+     "n": 0
+    },
+    {
+     "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 4
+    }
+   ],
+   "topics": [
+    "경기력"
+   ],
+   "keywords": [
+    "멀티골",
+    "코너킥 원더골",
+    "코너킥 득점",
+    "원맨쇼",
+    "코너킥 골"
+   ],
+   "headlines": [
+    {
+     "title": "'이 골을 흥민이 형에게 바칩니다' 매디슨 환상 코너킥 득점 작렬! 홀로 두 골 몰아치는 원맨쇼→토트넘, 선덜랜드 2-0 완파·리그 8위 도약",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5meVVuczQ3U053a0V3TXFDTXJPZlhlSjBkM2dXNFE4ZXR3RDBNdWltVm8yVGNEZmNLMzluZ0hZd3UxTFRWZ0FDVW00WUNCQmlmMVIycTBqV3pBdTdWWk9ucHRXbw?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "pos"
+    },
+    {
+     "title": "\"손흥민이 가르쳐줬구나!\" 매디슨, 코너킥 원더골로 멀티골 작렬...토트넘, '10분 퇴장' 선덜랜드 2-0 꺾고 8위 도약 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80R0QwcnQ0VE01WENNVzc2TWRwbXprVC1PSDVVaDFmNjdnZ3FmUnkwQnlFZ2k4Z09lckFNMDdGQURqdTVwcDNRbkthbzlFS1VKYk9JMld4YUZDLWFBN3oxV3dwNFcxN0toYnfSAW9BVV95cUxQNU1EMFdHUVFibTVvVHdpd3lBODdoZW5YV2FkbDZXY2d2Y0N5SFhmNlA5VzRFRlUzak1fMjBGX2s1eUdqZllMOHpKMnlFdE1pbFN5M2FCa043d2ctYlVEbk5hcGlxWVo4eTZ6cHkxSlU?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "pos"
+    },
+    {
+     "title": "[PL REVIEW] ‘손흥민 빙의’ 매디슨, 환상적인 코너킥 골 포함 멀티골 폭발…토트넘, ‘10명’ 선덜랜드에 2-0 완승",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82NjlBZzRhQS1aV24tOGVLMGJuX1FCeGU0RU1CVFZSRHF0aWREZzFnRklXZDJudEhxT0V3M0Zwcld1eG9QX0lZRDB4OGpiVGYxSGg5MG53SVhxdURXNlVWNktrWmVBSEZBNEQzcV9JTUtORGcy?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "pos"
+    }
+   ]
+  },
   "636": {
    "n": 1,
    "h24": 0,
@@ -9410,10 +9300,6 @@
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -9436,6 +9322,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -9458,18 +9348,14 @@
    ]
   },
   "643": {
-   "n": 6,
+   "n": 5,
    "h24": 0,
    "sentiment": {
     "pos": 0,
     "neu": 2,
-    "neg": 4
+    "neg": 3
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 1
@@ -9492,6 +9378,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -9537,10 +9427,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -9562,6 +9448,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -9608,10 +9498,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -9634,6 +9520,10 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -9653,18 +9543,14 @@
    ]
   },
   "710": {
-   "n": 7,
+   "n": 6,
    "h24": 0,
    "sentiment": {
-    "pos": 7,
+    "pos": 6,
     "neu": 0,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 1
@@ -9688,6 +9574,10 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -9699,8 +9589,8 @@
     "완승",
     "POTM 선정",
     "수비 활약",
-    "득점",
-    "맹활약"
+    "맹활약",
+    "팀 공헌"
    ],
    "headlines": [
     {
@@ -9733,10 +9623,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -9758,6 +9644,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -9789,18 +9679,14 @@
    ]
   },
   "717": {
-   "n": 3,
-   "h24": 1,
+   "n": 2,
+   "h24": 0,
    "sentiment": {
     "pos": 0,
-    "neu": 3,
+    "neu": 2,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -9824,19 +9710,21 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
-    "경기력",
     "기타",
-    "인터뷰"
+    "경기력"
    ],
    "keywords": [
     "선발 예상",
     "포지션 변경",
     "포지션 경쟁",
-    "감독 발언",
-    "공격진 득점력"
+    "감독 발언"
    ],
    "headlines": [
     {
@@ -9850,90 +9738,19 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4czlSVW14bGhUdjVKTGJ3X01xbFFlQVdLOXQ5WHp4OFdOQ3N0M1VVcWxzM0pwMm1RQjJIRFgtejFLVzcwQjlpZExTS0dsVS1mYUo3RkVWdS1qemp2cW9sTQ?oc=5",
      "date": "2026-11-26",
      "sentiment": "neu"
-    },
-    {
-     "title": "`공격진 득점력 혹평` 아틀레티코 시메오네 감독, 이강인 대신 미드필더 전진 배치 구상",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tbUc1M1kwVU1BbU1kRHM5V01CQktISmpBenFlZ2swVDEzZHVJaHVRLThGVE9ZWTlKeVU1bXNqX3E5MFd5b2N4LXBubjJUOHpDaVFfUkI5VU9iWDdrT0R0Tg?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neu"
-    }
-   ]
-  },
-  "720": {
-   "n": 2,
-   "h24": 0,
-   "sentiment": {
-    "pos": 2,
-    "neu": 0,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 2
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "경기력"
-   ],
-   "keywords": [
-    "득점",
-    "2선",
-    "화력"
-   ],
-   "headlines": [
-    {
-     "title": "'이강인 빠졌는데 화력 폭발' ATM, 2선 바에나·카르도소 나란히 골! 헤타페에 2-0 리드 (전반 종료)",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQRUJHX3hPS0U2LXN4WGQ0ZFVZd0RydXJYaFNnN1JpV1N0anZXdVV3azNqZWJORDE1eWFIZmlOeFJabGdOLXpRX2hDeGNSWUtubm9zajJrUl9obnl0ZUtfdlV4V3Y0UlhmN2Rjbnh0MlhLb291R3c?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    },
-    {
-     "title": "'이강인 빠졌는데 화력 폭발' ATM, 2선 바에나·카르도소 나란히 골! 헤타페에 2-0 리드 (전반 종료) - 머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QUGpqYUFERnAwVDVta2xwSGw4elRwaWhsMTRjMWVzVnNETTdYZkFtTkF5VURvMlQ2M2M2N1Z4dFZKcWZBM1RQenJIM0p0NTFHY1RFVU1tM1UyU05hRThJU2pEWEJRY3diV194NzJGY9IBb0FVX3lxTE1QUGpqYUFERnAwVDVta2xwSGw4elRwaWhsMTRjMWVzVnNETTdYZkFtTkF5VURvMlQ2M2M2N1Z4dFZKcWZBM1RQenJIM0p0NTFHY1RFVU1tM1UyU05hRThJU2pEWEJRY3diV194NzJGYw?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
     }
    ]
   },
   "725": {
-   "n": 11,
+   "n": 13,
    "h24": 3,
    "sentiment": {
-    "pos": 9,
+    "pos": 11,
     "neu": 1,
     "neg": 1
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -9943,7 +9760,7 @@
     },
     {
      "date": "2026-11-26",
-     "n": 6
+     "n": 7
     },
     {
      "date": "2026-11-27",
@@ -9955,7 +9772,11 @@
     },
     {
      "date": "2026-11-29",
-     "n": 3
+     "n": 5
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -9966,26 +9787,26 @@
    "keywords": [
     "득점",
     "챔피언스리그",
+    "감독 칭찬",
     "결승골",
-    "감독 찬사",
-    "진땀승"
+    "공격포인트"
    ],
    "headlines": [
     {
+     "title": "이강인 ‘독박 축구’ 안 해도 된다…‘이적설 잡음’ 알바레스 부활, 최근 4경기 5개 공격포인트 폭발→시메오네 “오늘도 훌륭한 경기 펼쳤고 환상적인 골 터뜨렸다”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BQkZsaHJ2MWxLNmpOUk9kWTE5RVRVRy1PMjBVR1ZHTUdJNUx2ZTdybXNRaWZBYUx5ZW9wZ2FqNnZGOTU2RXF4NnVRcFFvSFdpYl9mX1NadGdXTmUxbGxoUGJpYjNDTHFocU9Bd2V6cmtDaWxm?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "pos"
+    },
+    {
+     "title": "이강인도 멋진 골 넣었는데...시메오네, 알바레스만 작심 칭찬 \"정말 뛰어난 활약, 환상적인 골 넣었다\"",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBncnhKVy1oalFGTll2cV82c1dlcUo4MVNVMEZlRS1pZ0w4QkU4TGtQeVBIX0k2RnRfeVo3Z09hbU4ybHdNMzNTUG9xSzBSa1djSXBRa00wem9OeGR4cm05ZXNtVHp1QzNTRmR1WVMtYkFCSWVFcklzSWI0TzJnQQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "pos"
+    },
+    {
      "title": "‘결승골’ 알바레스에 찬사 보낸 시메오네 “또 한 번 훌륭한 경기 펼쳤다”",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xZWRBR0V0UjJxbGozaEUzMS1icTNNQXBVdEZrTGl3QXd3d1NvcHdRMTFHYVdHOU1DZ1R6VVZDdTdRU1ZRUkZQa1F0S1A2NE54TUtvRFZwdmhUeTZscXpuZ2xkTdIBY0FVX3lxTE9xZWRBR0V0UjJxbGozaEUzMS1icTNNQXBVdEZrTGl3QXd3d1NvcHdRMTFHYVdHOU1DZ1R6VVZDdTdRU1ZRUkZQa1F0S1A2NE54TUtvRFZwdmhUeTZscXpuZ2xkTQ?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "pos"
-    },
-    {
-     "title": "'이강인 시즌 3호골' 아틀레티코, 강등권 엘체에 3-2 진땀승 '훌리안 결승골' [리뷰]",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oMUFVc01aNkw2b2p3SHVCMHV4VkhtNUtjcTczNGR3WW9tbmNmRHQ3TVJJZkRyT09CQngtTzd2TVp0M2UyXzFpSkVzU1pfSzM1YmZMVkloOHRSVlNWaWJ5VHhlWjRKVHQwODNaN1JWNkMzdw?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "pos"
-    },
-    {
-     "title": "'이강인 리그 3호골 대폭발' ATM, 엘체 상대 전반전 3-1 리드 마무리...그리말도+알바레스도 '골맛'",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOC1FY01yQTVHM1BfYXY5Q01pMVhJVENYaWxsTGUtUWNlTV9RdnR4S1lPVk9QUzFLcl8wTzlFSEFCaHRrbnlDR3ItSmJCUEJiVEhRNmJPYTJEYmtaWFRsQWlWT01fYVFGQVJ0NEp1WkpVX0JDb29OaHVzNVVjV0Z3WERTOG82SXhwSXdv?oc=5",
      "date": "2026-11-29",
      "sentiment": "pos"
     }
@@ -10001,10 +9822,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -10026,6 +9843,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10048,17 +9869,13 @@
   },
   "727": {
    "n": 1,
-   "h24": 1,
+   "h24": 0,
    "sentiment": {
     "pos": 0,
     "neu": 0,
     "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -10082,6 +9899,10 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -10102,18 +9923,14 @@
    ]
   },
   "737": {
-   "n": 10,
-   "h24": 0,
+   "n": 4,
+   "h24": 1,
    "sentiment": {
-    "pos": 10,
-    "neu": 0,
+    "pos": 3,
+    "neu": 1,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 7
-    },
     {
      "date": "2026-11-24",
      "n": 1
@@ -10137,19 +9954,29 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 1
     }
    ],
    "topics": [
     "경기력"
    ],
    "keywords": [
-    "득점",
-    "전반 리드",
-    "그리즈만 역할",
     "그리즈만 후계자",
-    "역할 계승"
+    "평점",
+    "시메오네 발언",
+    "역할 계승",
+    "평가"
    ],
    "headlines": [
+    {
+     "title": "\"그리즈만 후계자는 바에나\" 시메오네 발언 이후 반격 성공! 西 매체, '73일 만의 득점' 이강인에게 바에나보다 높은 평점 부여→\"기술과 결정력 갖춰\"",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tZms0WnQ4ZUUwNzlYQjkzN1VyRXpXOGpRT1FCMmt2cHFvdXNkNlEyczctc05FcG53ZEEySTJieUNORTZpUkh5Y2pveHo5MENhdm5UcUJCS3czdnUzbm5FRzkyaw?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "neu"
+    },
     {
      "title": "'이럴 수가' 이강인 향한 '충격 평가' 또 나왔다...그리즈만 후계자는 따로 있었나, 시메오네 감독 이어 西 매체까지 쐐기 \"바에나가 그 역할 이어받았다\"",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1OVd0dER1YjdZdV82aXA0UDE1TGpoNkg0cWFJVkNNd3kyanZOa25lMU9rZDRWcUliSnREYzhQR2VDRVY1a044MG5VVzd0WEJLbGRQcHYzTVpNZ21zNGxiYnBjYw?oc=5",
@@ -10160,12 +9987,6 @@
      "title": "‘이럴 수가’ 시메오네 감독 ‘오피셜’ 공식입장, 이강인 구단 레전드 대체자 아니었다…“바에나, 그리즈만이 맡았던 역할 잘 수행하고 있어”",
      "url": "https://news.google.com/rss/articles/CBMi8AxBVV95cUxQU0tJRjM0NXowRjZBblRWN1JMVWRZbFplSWcyOWZnZUpUSjBVdXMwWEZ3MzdVdnpTNk11M1pIbmo0cWZ1M1dMWnVfN2llZ25aMWRIWGtDM2lzTTdaZGFMZXBzSFcwcmlpUjN6d1NCZkhLZ0tSNDkteW5ZZjJMbmptdlRyc21RYzRzQndaWDZ4bE9vYnZJR1VienJxc3dOYmxwNjRnbjFLZkNrNmZNMFg3QWtBT0JlZmh1ZVg1UzJiVzItbFpIc2dlb3lJWHlvMURmWVRldmR0ZlFJeTd1ZEl3VUpnRDlERzNNYUtXd3hrdGwxTTA3Tk83TzIyVGZTNE1rMnZEN0U5eHdHVnhPXzYxT1VnNFJpV2xrU3JjcnBMSDVQSVZxeTREdXZjTjhZWEYwWGhOdGNOQVRjMWlKQjV6c1NLeTE0X05pbHNBTmpJYTZ5cUFCUDNOLVd6TWtGZ2hDcVhzWElHM3JHcDA4ZGZpcEtGTVBFRUljVmVyQno0bTZFeDFCcWh5SkRzT1JZYUs2S3lKQmhoZnNYWlZaR0hrQThsVk0xMHhXWFRZMnNNaHozYmFuSDdTcnJQTUVJT1VkT040MVItZVhOOVpDQ0UzbDZYMmd6aVZwWFlrS1hYbVpCTHRMTGtBOTB1VHptcktOZXpQVk5LR1hOZkgtXy1UYkdHaVpMREVCTHRmU3U5UHNZTFFVRGd4bFYzbkJSWHlXUnA4UDdDWmFFVUtSUDJDbW1keTVjNkdGclpWTlFuN0I3bjJHTFFrOGNTbmxJdldEdXpxSGltNG9LRWRMcTF0eEFtR2s5M3NHbGxqQ2JmMC1BaEZKOXdPNzh4WFRHbjFnVndDWVBsTk82ZjV4ZU82TjBPMFI1dWhfY1k5QWhjU2VlSTZadzUzS2VkUXZ1NUw2RjJDSi1FQ194WW14ZmdtTTh1ZmJzRm5RZVFzOFNVRElhc1JLZEhLa2FVcXhPVFF4dEhxdzRXRGszRTRpRW9hSTlQU3dqVlpVcS1OUzJpcXY3WWQ1VS10dnk3TGhRZHNTMzluamJDX2ZQNmxnM2taRlR5LU8wTE9fTzZsRlZ5YW1fOUZRX1UzZjQxMm93TzNWYzktZFI5V0RPbDBvTl9LdVN0bTFaak5OLU9MRjB2b1BndGdoWHQwTVBuSV9QbDlMeWtqRTlCTTlKcEdpTGdQMDZYWFV1Z3lpRGRyRnhDMjJ6QmZ5NHI3dUpvVWpJUmUySmd4aFR4c3hoVS03amlBcURQaldmTkhTSWJ1Y1p1M25hbkdLcGIzME15Tmk4VGZSdnNuc0kxdHFPNktVOEVpVGFjenk3Yk1rV2Voanh1RW4xVEJwVjE0UGp2cFJYaGoyMkpSOE55TndoVlczRVRhSXVMcVgyVWxnaVVIWE5kYUl6a0NIVEc3OERkNHlpSExtazlJT1hJaVh5eE9GN25VUmdFN25XZVVZVUZ4RFplNFhtM3RIOUN3UFZRZjBuSXhSS1RfM1hoT0M2SVRWX2dWQzJMWGphYjBWMmpHMWZLTGpTQjdCbmpIR2x6enZTN3lKLWdMWFJONHVYaEd3STZLU1VRNXFZNXhzamZaelhOT3RyaEpVWXlRaXVES3c4c0Z0MjNCeXh3VjJac0xhZFMtZ00zLWFJNGNueTVjMUhDMUNXRUZtWHZpQ0RWNDlfNjJ6SUpJOHQ5LVVVcnA1LWpEVEtRM3pHSEFiY3lSQ0ExSW0wb1JCc1F1OFZ3ZmFFUzUxUHpuR0dvUDNIbHdqeFpyeUVWWjlYN0Rac3ZvZlV3QnVkeVVlV1NOTHJoQVpyV2d4Z1FaeGN6RkVremlWTVI0TFZXanZUVnIwOTlPOHF6Tkt3UktoMWkyeDNaejltYWljc2pBYlpFUER3akEybFFUV0lULVViaWpBbWVrekphU013RmJ5dnJCN2M5Xzk1TXA3czl2ckJ6a1lEMEJ3VzZWWi1JSEh2QTlKVGJmQmtSQ2xudGFqYVBhNVd1Um5IdEJWc2xBSXBJWmxRVWtpRTRrVl82M2xPMXR2dDZiMjJyamNmc0xxOXBRTzNWU1BYZDRoU1Bia3pKbmE3N3NSWWhJX1ZjX29lM184UU1DU2p2RDVKWlVsb3otLXFGSDJua2ZxUWR2TF9TMFlxZHdPaDdhRll0bTB0ZjdjSDl2UjljdE5HVXg3dUtCdjAxM19EV0x5?oc=5",
      "date": "2026-11-25",
-     "sentiment": "pos"
-    },
-    {
-     "title": "시메오네 '오피셜' 충격 발언, 이강인은 그리즈만 후계자가 아니었다...등번호 7번 물려받고도 냉혹한 현실 \"바에나가 팀의 핵심\"",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwLXJOc1luSndTbXBEZ2ttU29LcnBFMTFhYmV1XzdwejI4cmF6bGdqSHVfZllqSG9MQ0JsSjdxNlFvZGZfeU81cXp4aHJCSEdwV3lIeVlWbVh4NkFheEZDYzZUTQ?oc=5",
-     "date": "2026-11-24",
      "sentiment": "pos"
     }
    ]
@@ -10179,10 +10000,6 @@
     "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 1
@@ -10205,6 +10022,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10244,10 +10065,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -10269,6 +10086,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10315,10 +10136,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -10340,6 +10157,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10360,17 +10181,13 @@
   },
   "753": {
    "n": 1,
-   "h24": 1,
+   "h24": 0,
    "sentiment": {
     "pos": 0,
     "neu": 0,
     "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -10393,6 +10210,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10422,10 +10243,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -10447,6 +10264,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10476,10 +10297,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -10501,6 +10318,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10521,61 +10342,6 @@
     }
    ]
   },
-  "781": {
-   "n": 1,
-   "h24": 0,
-   "sentiment": {
-    "pos": 1,
-    "neu": 0,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "기타"
-   ],
-   "keywords": [
-    "은퇴",
-    "팬 박수",
-    "감동"
-   ],
-   "headlines": [
-    {
-     "title": "‘박주영 경쟁자’ 펄펄 날던 ‘라리가 레전드’ 아스파스, 은퇴 앞두고 레알 팬들 박수에 감동...“베르나베우가 나 같은 소년에게 박수를 보내다니!”",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Od2pDbGo5a1VmQ2ZQR21nSmQzVjlOYkRNdXlrZFYxbmZZclZSU19aemt5ajJSOUZrdWxFUWJxU0VxaGpVZjljOHg0WWhlNWpxbzlqRFo2SFJGQjNVcnIwdG1XUFBJTmhwOUNuUmktcG80QQ?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    }
-   ]
-  },
   "788": {
    "n": 2,
    "h24": 0,
@@ -10585,10 +10351,6 @@
     "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 2
@@ -10611,6 +10373,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10650,10 +10416,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -10675,6 +10437,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10696,18 +10462,14 @@
    ]
   },
   "902": {
-   "n": 2,
+   "n": 1,
    "h24": 0,
    "sentiment": {
     "pos": 0,
     "neu": 1,
-    "neg": 1
+    "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -10731,19 +10493,19 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
-    "부상",
-    "인터뷰",
-    "경기력"
+    "부상"
    ],
    "keywords": [
     "근육 통증",
     "결장",
-    "무리 금지",
-    "후반전 붕괴",
-    "경기 평가"
+    "무리 금지"
    ],
    "headlines": [
     {
@@ -10751,12 +10513,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAySnJQRFFoVWcweEF1WnVqeXJHNkxCNlBNeDJsOU5HcHhjcUJBM01iTDlER3hjcDVEeFdqQzBNU09NRFBINXZwQVlqa3dOVXQ3ckZQUUg1bnBuVG8?oc=5",
      "date": "2026-11-27",
      "sentiment": "neu"
-    },
-    {
-     "title": "브루노 제네시오 \"후반전에 팀이 완전히 무너졌다, 무승부가 더 공정한 결과였을 것\"",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ETzJkN25CTUlibTVVT0t4MWNGc1ExUVdlenVlYlZDb0xORURPOElsRlR2TFE2WFY0elZiQTRoZmpDQjktSUlUMFRGbzhueXZjTXdJb3V3SlgyVFBVX19B?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neg"
     }
    ]
   },
@@ -10770,10 +10526,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -10795,6 +10547,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10824,10 +10580,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -10849,6 +10601,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10879,10 +10635,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -10904,6 +10656,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10924,7 +10680,7 @@
     }
    ]
   },
-  "1126": {
+  "1114": {
    "n": 1,
    "h24": 0,
    "sentiment": {
@@ -10934,9 +10690,59 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-24",
      "n": 0
     },
+    {
+     "date": "2026-11-25",
+     "n": 0
+    },
+    {
+     "date": "2026-11-26",
+     "n": 0
+    },
+    {
+     "date": "2026-11-27",
+     "n": 0
+    },
+    {
+     "date": "2026-11-28",
+     "n": 1
+    },
+    {
+     "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
+    }
+   ],
+   "topics": [
+    "기타"
+   ],
+   "keywords": [
+    "선수 프로필",
+    "공격수"
+   ],
+   "headlines": [
+    {
+     "title": "트로이 패럿프로필 — 공격수 | Goal.com 한국어",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObmtzaVJaeFlqbjI0cEIzc19EamxhV1dvb2FOMy1Wd0lLS3ljLUdGUXVjUFZTY3l2TnpFWmF6d0Jjd0dGbS15ZHFmTXM3SDYxd1FLRWNlamd4ZDNLcGNOLXY3VE0wdXQ5SjA2c2YtcVFSUVpETEI3WnZpTEM0SGxUaHYwak9CSU1aRHlTSkJoTGlLQTRmbk1velNfcXAwVzRwYjFkdFJVVFZkR2QwaC1ZUWlwUjVaTU9La2xhTXB1T0NicEN5UHF4UTVWNFo5andqbHM1U1E5LVVOMEJBclhtbmhlVjVoNmp4WE9GTHl6VzlURHVVV3lzLXNSV0RYZw?oc=5",
+     "date": "2026-11-28",
+     "sentiment": "neu"
+    }
+   ]
+  },
+  "1126": {
+   "n": 1,
+   "h24": 0,
+   "sentiment": {
+    "pos": 0,
+    "neu": 1,
+    "neg": 0
+   },
+   "daily": [
     {
      "date": "2026-11-24",
      "n": 0
@@ -10959,6 +10765,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -10988,10 +10798,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -11014,6 +10820,10 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -11049,6 +10859,69 @@
     }
    ]
   },
+  "1130": {
+   "n": 2,
+   "h24": 2,
+   "sentiment": {
+    "pos": 0,
+    "neu": 0,
+    "neg": 2
+   },
+   "daily": [
+    {
+     "date": "2026-11-24",
+     "n": 0
+    },
+    {
+     "date": "2026-11-25",
+     "n": 0
+    },
+    {
+     "date": "2026-11-26",
+     "n": 0
+    },
+    {
+     "date": "2026-11-27",
+     "n": 0
+    },
+    {
+     "date": "2026-11-28",
+     "n": 0
+    },
+    {
+     "date": "2026-11-29",
+     "n": 2
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
+    }
+   ],
+   "topics": [
+    "경기력"
+   ],
+   "keywords": [
+    "호러쇼",
+    "알라베스전 패배",
+    "레알 3위 추락",
+    "백패스 실책",
+    "알라베스 패배"
+   ],
+   "headlines": [
+    {
+     "title": "‘왜 이러나’ 레알 3위 추락! 하위선 호러쇼, 벨링엄 다이빙 퇴장! 알라베스전 충격패",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBobkJSZVhaMkJiVUxXRFRBVnBrMjBDWkZTN0xvbXVGNF9IRExuN3EyUUd2NnFIY2RBV1MtVzRoVnJuLU85M0VuRXdpQXZJMWltd2JYQ2JYTF8zTzFfYlNRTlVzdG1LNjFvbF9ZWjV4UVBNQQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
+    {
+     "title": "하위선 치명적 백패스 실책→벨링엄 다이빙 경고 누적 퇴장…레알, 알라베스에 1-2 충격패",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kZ0pqaDBLOTJEZ1ZkdlJhaS1YUlRMY2ZoRFZtTW1qQ1U4d0tURmRPU01CaG1kTlh3cWNKMF9rSVRlRVcyQWhneVVrcDVqWlB2bjVWNE41eFZsbUk?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    }
+   ]
+  },
   "1132": {
    "n": 1,
    "h24": 0,
@@ -11058,10 +10931,6 @@
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 1
@@ -11085,6 +10954,10 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -11104,19 +10977,15 @@
     }
    ]
   },
-  "1290": {
-   "n": 15,
-   "h24": 15,
+  "1172": {
+   "n": 1,
+   "h24": 1,
    "sentiment": {
-    "pos": 0,
-    "neu": 8,
-    "neg": 7
+    "pos": 1,
+    "neu": 0,
+    "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -11139,7 +11008,65 @@
     },
     {
      "date": "2026-11-29",
-     "n": 15
+     "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
+    }
+   ],
+   "topics": [
+    "경기력"
+   ],
+   "keywords": [
+    "선제골",
+    "월드컵 결승"
+   ],
+   "headlines": [
+    {
+     "title": "‘무적함대’ 스페인, 프랑스 꺾고 16년 만에 결승…오야르사발 선제골·포로 쐐기골 [북중미 월드컵]",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFU1NvT01mcTloSVVLXzB4MEprdW15YU1lek45Zm5vWmFORWtvblBydllKTi1VcVByeDZDVzJGTkNYQmd3U2RoRmFPUmlEb1RUR0o5VHdLbzE3MWJYU2NkQkpyQQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "pos"
+    }
+   ]
+  },
+  "1290": {
+   "n": 16,
+   "h24": 13,
+   "sentiment": {
+    "pos": 0,
+    "neu": 9,
+    "neg": 7
+   },
+   "daily": [
+    {
+     "date": "2026-11-24",
+     "n": 0
+    },
+    {
+     "date": "2026-11-25",
+     "n": 0
+    },
+    {
+     "date": "2026-11-26",
+     "n": 0
+    },
+    {
+     "date": "2026-11-27",
+     "n": 0
+    },
+    {
+     "date": "2026-11-28",
+     "n": 0
+    },
+    {
+     "date": "2026-11-29",
+     "n": 16
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -11156,6 +11083,12 @@
    ],
    "headlines": [
     {
+     "title": "'1승 4무 6패·17위' 정우영 뛰는우니온 베를린, 5개월 만에 사령탑 교체",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xY2ZrdTNpMkd3a0pXMXRud1N3NmpWZmhzNEcwaE91bENQTHRHbzEyYUs0d2h4LXFfRzU4SW9waWV3RE5aSkF6eFVpOHFld1RrR2pmU2pSTTNhcXBQc3NzdkttanpjSWY5QWg1X3ZodmtzcDZfcGpDV3lnYw?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neu"
+    },
+    {
      "title": "[공식발표]韓 축구 날벼락! 국가대표 정우영 어떻게 하나…마우로 루스트리넬리 감독, 성적 부진으로 5개월 만에 결별",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHBzVHBfeFRVZnVybkxkMWVLVzBvTnVCcTZnZkFIb2VnVDNLZXFRWW5GLUt5RUs1T3J1M3NoWTNfSFh1eS1Jd0pzVm5tT0lxZVZPY2sxREFVQmF6OWdETmgzemItcG0wQ3VYRjNZSXJMVnRzZ1k4WHlpdi05T0NRRU14V1NUc1JaVWlR?oc=5",
      "date": "2026-11-29",
@@ -11166,12 +11099,6 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kVkFmVzR6TVFyME9PVnEyTlY3WFNVMk1DbXByd1dZdmJGS2RUN2QybG5qSk1FYVBteElQanhKSHlyckdVNjNoWXFuaGVFaWJ2OFh5ODU2SUtWRkRXbFgtM1ptTUFHdkQ1a2FZ?oc=5",
      "date": "2026-11-29",
      "sentiment": "neu"
-    },
-    {
-     "title": "[오피셜]깜짝 '공식발표', '국가대표 윙어' 정우영 날벼락 어떡하나...주전 입지 대형 변수, 감독 경질 확정→단장까지 '시한부', 팀은 강등권 추락",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IWmh6T2drVllBam95TVdWZjZCalR2ZFJ0Snh5cGRwWmxkTVVRQnlqeVkxVUZSTURLRXlGWWJNS0oyU2l5WUl3Q3BJSjNnOUk5aElEZFVDTk5KUndHX0l5dWpYcEhTLVpZY2lTRjlSYXh6cy1oczZhVnRaUzdwUQ?oc=5",
-     "date": "2026-11-29",
-     "sentiment": "neg"
     }
    ],
    "comm": {
@@ -11200,60 +11127,6 @@
     ]
    }
   },
-  "1320": {
-   "n": 1,
-   "h24": 0,
-   "sentiment": {
-    "pos": 0,
-    "neu": 1,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "이적"
-   ],
-   "keywords": [
-    "영입 관심",
-    "유망주"
-   ],
-   "headlines": [
-    {
-     "title": "문도 데포르티보: 파리 생제르맹, 마자·브루너 등 여러 유망주 주시",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GTWctcWR3ck04cnk2c3p3RVgzU2FzR2pkUU1uVjhhM3l2czlreXU3NnVQMmRJdmYyMTdjU3NwRU10d1dlVV8wU1g1eUV3NmdGclY2dnJfNk9iNlNwM09B?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neu"
-    }
-   ]
-  },
   "1336": {
    "n": 1,
    "h24": 0,
@@ -11264,10 +11137,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -11289,6 +11158,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -11319,10 +11192,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -11344,6 +11213,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -11390,10 +11263,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -11415,6 +11284,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -11436,18 +11309,14 @@
    ]
   },
   "1353": {
-   "n": 2,
-   "h24": 0,
+   "n": 4,
+   "h24": 2,
    "sentiment": {
     "pos": 0,
     "neu": 2,
-    "neg": 0
+    "neg": 2
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 1
@@ -11470,49 +11339,55 @@
     },
     {
      "date": "2026-11-29",
-     "n": 0
+     "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 1
     }
    ],
    "topics": [
+    "부상",
     "경기력",
-    "인터뷰",
-    "기타"
+    "인터뷰"
    ],
    "keywords": [
-    "최전방 기용",
-    "소감",
-    "리더십",
-    "주장 후보",
-    "독일 매체"
+    "부상",
+    "결장",
+    "수비",
+    "수술",
+    "최전방 기용"
    ],
    "headlines": [
+    {
+     "title": "[오피셜] 충격 '공식발표', 올해 더 이상 뛰지 못한다...김민재에게 최악의 소식! 바이에른 뮌헨 '수비 핵심' 라이머마저 쓰러졌다→최소 3개월 결장 전망",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xbmdldVM2NjhFalV2VTVmWHR5NWdKMXZDSkQ2d2x0S1JhSXNHeEJRVjZPRWt4N1l0X29qT3Z2Q0lmV2tFajUyZE1fWTFhVktCVTJiN08tR0EzZVNnc1ZyeTlTNA?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "neg"
+    },
+    {
+     "title": "[공식발표] \"충격 소식!\" 김민재, 또또또 동료 잃었다...\"의무실 터져나갈 지경\" 만능 자원 라이머마저 수술→'3개월 OUT' 유력 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DZ3g5V0VkUmtodGVFS2ljaWlrc1lWbEVKZVVOR0VsdXFnMWNvTE9kdGdjSXlvSzIwT2kxU25hem5kX2h0Y3FwWUUteDFFQlFsZUNiUllma2lJTXJZMktKWUdYLVRHSjMzVFdaYlhRWdIBb0FVX3lxTE1DZ3g5V0VkUmtodGVFS2ljaWlrc1lWbEVKZVVOR0VsdXFnMWNvTE9kdGdjSXlvSzIwT2kxU25hem5kX2h0Y3FwWUUteDFFQlFsZUNiUllma2lJTXJZMktKWUdYLVRHSjMzVFdaYlhRWQ?oc=5",
+     "date": "2026-11-29",
+     "sentiment": "neg"
+    },
     {
      "title": "[UEL POINT] '발목 박살' 케인 빠진 뮌헨 최전방에 라이머 충격 기용...\"낯설고 어려웠다, 어렵지만 힘든 팀에 도움 줄 수 있어야\"",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kYnMyVjZpblFtTnlDYU5fV2VzT2tBRnk4Mzk0UkRhVy1rWU9xNlpISzJZd19LRVR2SE83SnNRSHNab3ZKVlVKVndicml4X3oxaDlkU1FWTHYwUXlsLUdwUUhYSDJxVEZHSTJRQVU3WFlveWZF?oc=5",
      "date": "2026-11-27",
      "sentiment": "neu"
-    },
-    {
-     "title": "'韓 국가대표 주장단' 김민재는 거들떠보지도 않는다...독일 매체 \"뮌헨에 새로운 리더 필요해, 우파메카노와 타, 라이머 등이 후보\"",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKdTljaU1mS3dnNEFtalVXaE5Hc2ZLbFJUMFFGNzcyZW9DUl92Z3Q1SjRVQ1FVT3NBckRERlFNRTgzS29INFlUME5uYnI2c2VrR0ktNmQ4NVhuQkZ0RFI1MWZIY1VESmZVVW9GcDVTQldfY2s5?oc=5",
-     "date": "2026-11-24",
-     "sentiment": "neu"
     }
    ]
   },
   "1356": {
-   "n": 15,
+   "n": 20,
    "h24": 1,
    "sentiment": {
     "pos": 0,
-    "neu": 4,
-    "neg": 11
+    "neu": 5,
+    "neg": 15
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 2
@@ -11523,11 +11398,11 @@
     },
     {
      "date": "2026-11-26",
-     "n": 1
+     "n": 4
     },
     {
      "date": "2026-11-27",
-     "n": 8
+     "n": 9
     },
     {
      "date": "2026-11-28",
@@ -11536,21 +11411,31 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 1
     }
    ],
    "topics": [
     "논란",
     "부상",
-    "경기력"
+    "이적"
    ],
    "keywords": [
     "사생활",
-    "외도 의혹",
     "불륜 의혹",
+    "외도 의혹",
     "옹호",
     "이혼"
    ],
    "headlines": [
+    {
+     "title": "'임신한 아내 두고 불륜 급추락' 노이어 은퇴 선언…\"올여름 이후 선수 안 한다\" 레전드 GK, 황당하게 떠나네",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsU2ptYWg4MFU4clRtQ3JSSGtLNUpfbWVrRlJ3a0l6ZFJKQ2FhZ19MUzBEYzViS1hrZTBoVGJiZmN6bjRkeGxsbGc5bHhISzlxY044MA?oc=5",
+     "date": "2026-11-30",
+     "sentiment": "neg"
+    },
     {
      "title": "하만 \"바이에른, 노이어를 다시 선발로 기용할 필요 없이 우르비히를 계속 주전으로 내세워야\"",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iNENhak03dWYwX0xNVVdmTFV4cWJscnlRRkhHWU15SnI0X3BpeDdNZjlHOXZZd2hta3F0RmdhRlBMcE43Tm5pamtLejZmUkpSU3JoaU1td1NJS1NSeGZr?oc=5",
@@ -11560,12 +11445,6 @@
     {
      "title": "아내 '오피셜' 작심 비판! '김민재 동료' 노이어, 임신한 아내 두고 외도했나...별거 후 SNS로 \"임신한 여성 배신은 차원이 다른 악질\" 글 공유",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92MkJWWkF0YXllMEQtam01eElacnBBLXNiQ0dYbm9nNEFiWHZxSTFnZkVERmtkTHFGLWdyMEMxbFd5c0psRXVIX2NWOUg4R3BrZjZVTEVNQWpNNDF3dVJQNkswNXB0YmtNa2VCbFBBVU9OM3Z2NHJZRTUwUXBDZw?oc=5",
-     "date": "2026-11-28",
-     "sentiment": "neg"
-    },
-    {
-     "title": "임신한 아내 두고 물리치료사와 외도…獨 레전드 GK 노이어 사생활 논란",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JR0lTazlHQVdkNG9mUHpGQndBWFFnVXhkT2NpbWgtXzBaUHI0allVMmtmbU0zMFVmSE8ycEpyUzE0RFBybF9nNGdnZGQ3cXZnWFE?oc=5",
      "date": "2026-11-28",
      "sentiment": "neg"
     }
@@ -11581,10 +11460,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -11606,6 +11481,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -11635,10 +11514,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -11660,6 +11535,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -11691,10 +11570,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -11716,6 +11591,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -11736,18 +11615,14 @@
    ]
   },
   "1371": {
-   "n": 2,
+   "n": 1,
    "h24": 1,
    "sentiment": {
     "pos": 0,
     "neu": 1,
-    "neg": 1
+    "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -11771,17 +11646,18 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
-    "경기력",
-    "논란"
+    "경기력"
    ],
    "keywords": [
     "경기 맞대결",
-    "주요 득점원",
-    "세레머니",
-    "팬 반발"
+    "주요 득점원"
    ],
    "headlines": [
     {
@@ -11789,12 +11665,6 @@
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91TnNFRXRReWRtOVFnUVY5dFloRU5zMEJObHlGR3hXdWYyaGZzSGZ4amNLNG9lRlh0LWJ6bUhDcUJEekNETWJFTVlVVQ?oc=5",
      "date": "2026-11-29",
      "sentiment": "neu"
-    },
-    {
-     "title": "기독교 연상 세레머니했다고... 도르트문트 은메차, 팬들 반발 샀다",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WRDR2TVptazF6X2xyY0lUaEkzTEY2TkV6VHRBWnhDV3Z5UFRIQV83SlBvMXZIVVhPWkhRdlVQeGFaYW5aRmdyQVBUanZ3QWV2Nk1fSlFVVEVwcHZQUUMxY0xULW54NUJIcEE?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neg"
     }
    ]
   },
@@ -11808,10 +11678,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -11833,6 +11699,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -11863,10 +11733,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -11888,6 +11754,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -11918,10 +11788,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -11944,6 +11810,10 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -11965,18 +11835,14 @@
    ]
   },
   "1477": {
-   "n": 7,
+   "n": 4,
    "h24": 1,
    "sentiment": {
-    "pos": 1,
+    "pos": 0,
     "neu": 1,
-    "neg": 5
+    "neg": 3
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 3
-    },
     {
      "date": "2026-11-24",
      "n": 3
@@ -12000,6 +11866,10 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -12035,10 +11905,10 @@
     }
    ],
    "comm": {
-    "n": 4,
+    "n": 3,
     "sentiment": {
      "pos": 1,
-     "neu": 1,
+     "neu": 0,
      "neg": 2
     },
     "top": [
@@ -12070,10 +11940,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -12095,6 +11961,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -12124,10 +11994,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -12149,6 +12015,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -12194,10 +12064,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -12219,6 +12085,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -12249,10 +12119,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -12275,6 +12141,10 @@
     {
      "date": "2026-11-29",
      "n": 1
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -12304,63 +12174,6 @@
     }
    ]
   },
-  "1704": {
-   "n": 1,
-   "h24": 0,
-   "sentiment": {
-    "pos": 1,
-    "neu": 0,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "경기력",
-    "이적",
-    "인터뷰"
-   ],
-   "keywords": [
-    "부활",
-    "뮌헨행",
-    "즐거움"
-   ],
-   "headlines": [
-    {
-     "title": "리버풀 시절 '대형 실책' 엊그제 같은데…부활 신호탄 쏘고 뮌헨행 가능성 제기된 카리우스 \"샬케서 뛰는 게 즐겁다\"",
-     "url": "https://news.google.com/rss/articles/CBMiowtBVV95cUxOMGlqNlZRQVpfOG80THkzSHRZcDQwOFl6SGZHSzhLblVZeFo0SXN2RWJFNWJZWElncWY2R3JOMnVUUlRxZ0UzRi0yZFZ4R1lfdVd0UXNPa2NhenR0TjlJQzVXS3FXNzM0TlJ5aXViY3FRUjdyaFhXMFo5cV9tVkNLeVVsU0xfeHRFSmo4RnNfcDNUQ0RpRTM4NGlab3ZVTzZtSTFtZzRXRDhoS0xhNE84VXVvRGZWOFhZSmVvRjVLNE4xdERLNG1BcXFvNXhreVZ3ajVYOER4RXNtdGlnZElKcHg1dnl2NlVVOXp1d3k3SHNmR2tjeng2UlF5U1lJTUQ0dW5xYlFIdlVTU2JBVERFNTBaZUlUX1AwNnFTNnRXM3hIRm5vYmY2MHB1MU8zRFFlcW5yUjcyR1l0V3lLbUg3TmZURlJaRllSZWQtNXJpeXV5NzQwWE1JVWppQ1c1QktnVDJPNXNLQ3k2QzE3b3ZSYWFYZmlad2lGcXNrcGVPZzF3b25Ld25ocnZkVkFWd2VoRVd3b2JBTjdJZDdyMHVwOWJOYWZsc2htZzAyYmg4VVJWVUJIVkRTVk1wcHQycDRIVTR0M2JTa2dacW4wb0FhRWlZa01tRXNoOUlQRUdKZkI0V0R3eW0wZjdvUkp4R1cyX0ZiMHlQeVZ4aHd3X3pURDVUOVJkQ1U2M0VyZ1gwUG0wVkxXMG9PZklNYk1qdEE1bUFXTXNCX3gzeUR0LWliNVRrWWxvSXZOX2taOXd5alcwRFV3WUNKeTVteVFqTWUzUEVKazRRdUo1c1FTUHJiRW5sb0F0dTI4eGtQWFlRR1JSTGo2Vm5SZjA1R1JQLTZ4TGRmVUg4X0pjbHFBc1ZrUVNKV0FLcDJ5ZmR2WmptNnVZellyWGVrb0hfdkw5WGtfelJ0RGkyaXRmS2p4eXI0Q082YkFHRUdzUzBxSnVwenFJaGJQZ2g2Wmp4VG0yS0laRGY4Sm5lRnBwTnJLNl9GWWR6LVV6Q2ZmUVBLNy1CY3BYTUZuU2xURk85Y2F6NFozaVJkMktkSi1UZXJ3ODd3RzZfemI3aEYyZE5tOHd0Tm9yZTNHaWFTeVF5UjhrbnBUb1JMVXYwMk5GM1JjV3Z1TEllWG1nbHJ2VGVrZXp5Ni00OE5sdER1TEZUdzNOUW44ZUhfVE9ucGZ4UVh0b3BBY2pNZ0VOUWhNaHFRUVFNZVBoQms2bi1HU3ZrM3d1UDZaX3VzNWRwcXVtLXdXa1F3UE5PTDFIUzFRclZ1LV9MNGt5aGxxQno5SEhRNU0zaUhzc0FqSHhmNHp3RXBOWlJEN2QxRUg4VHFwVmw1X3kycU1oSVRqdExNbldScVc2OXJST2p4Q3oxaXhrVWZEZTJEb3B6Skg3cWI0QVFYSmc0bFloSmp6SGRKRUliTEMtQ2JZOTh3aTl4SVNad3puRFphTTR1NUpZcUpWNTNIVjNteWJXMmRWRTI4RXJMSTZHMDhQM0Z3b1c4MVJ5VjlFbGU0dUxwZjhfTnVjOXNSNjVvcjFaQlkwRl9UY1pCS2lFVDVqRXNKZ04wa3VINEtxT3MyZWQxcXhVX05CUUViNzN6Z0Q5Wl9MSzl6Rkc4X0MyYlZkc2ppQVc4dktFc0ozOEQ0QWxWc3g0Y1M2Z2lOOEJBRVZVVzY1TUpzdWxJZXRWb0lXaEp0dTlRWjg2M2p5aHRicHZSbExkalktZklGZXl6OXlieVBGaUVMTmlySVpwX2xiVHBvaE5nMnBGVWFaWExTMXNOYWU0WWlxeGpPQnZ5blBvcjJpR2ppdGpIVHhIMXJ0SzgyMG9MOWgtTTVCTDd4MDhkcnpsTHg3LVc5ZnJtQ1JGZzYtZGcta2huMV9RWXl2U2hQc2prbEFHUUtWMmpaYXZoRk94d1d3QnhHT0cyVzJQOWs?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    }
-   ]
-  },
   "1722": {
    "n": 1,
    "h24": 0,
@@ -12371,10 +12184,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -12396,6 +12205,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -12425,10 +12238,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -12450,6 +12259,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -12479,10 +12292,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -12504,6 +12313,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -12523,61 +12336,6 @@
     }
    ]
   },
-  "1825": {
-   "n": 1,
-   "h24": 0,
-   "sentiment": {
-    "pos": 1,
-    "neu": 0,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "경기력",
-    "기록"
-   ],
-   "keywords": [
-    "공격포인트",
-    "2경기 연속"
-   ],
-   "headlines": [
-    {
-     "title": "활약 이어갈까? 곤살루 하무스, 올 시즌 세리에 A 첫 2경기 연속 공격포인트",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mc2dpczJNTm9tTDhDNHhDT2JCR3hxcjlYQTkwd0FoRm0yUWJQS1QtTlZZOG1tN2FxNTlqaWtnVHd2LWh6U1Jlb3Q0ckdzWjlrdEtFYmEzWGdEVnV3LVE?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    }
-   ]
-  },
   "1834": {
    "n": 1,
    "h24": 0,
@@ -12588,10 +12346,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -12613,6 +12367,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -12632,73 +12390,15 @@
     }
    ]
   },
-  "2125": {
-   "n": 1,
+  "2863": {
+   "n": 4,
    "h24": 0,
    "sentiment": {
     "pos": 0,
     "neu": 1,
-    "neg": 0
+    "neg": 3
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "기타"
-   ],
-   "keywords": [
-    "선발 명단",
-    "원정 경기"
-   ],
-   "headlines": [
-    {
-     "title": "인테르나치오날레, 아탈란타 원정 선발 명단 발표: 튀랑-에스포지토 투톱, 라우타로 벤치, 파바르 선발 출전",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fU0FIQjhyZ1lBSjRNYjM5eW04bXVSdnBzbkViOFh2MGg2UXJlLU1BdVRWZ0licXdZVndUeUxFYVkzVDdOT2EyN0M3bDk0b2xXM3hGMV9zWWxaLW1SZ2tr?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neu"
-    }
-   ]
-  },
-  "2863": {
-   "n": 23,
-   "h24": 0,
-   "sentiment": {
-    "pos": 1,
-    "neu": 1,
-    "neg": 21
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 19
-    },
     {
      "date": "2026-11-24",
      "n": 3
@@ -12722,19 +12422,23 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
     "부상",
-    "논란",
-    "대표팀"
+    "대표팀",
+    "논란"
    ],
    "keywords": [
-    "수술",
-    "전방십자인대 파열",
+    "십자인대",
+    "영입",
+    "감독 발언",
     "십자인대 파열",
-    "시즌 아웃",
-    "들것 이탈"
+    "수술"
    ],
    "headlines": [
     {
@@ -12757,11 +12461,11 @@
     }
    ],
    "comm": {
-    "n": 17,
+    "n": 10,
     "sentiment": {
-     "pos": 4,
-     "neu": 5,
-     "neg": 8
+     "pos": 3,
+     "neu": 2,
+     "neg": 5
     },
     "top": [
      {
@@ -12792,10 +12496,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -12817,6 +12517,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -12838,298 +12542,24 @@
     }
    ]
   },
-  "2865": {
-   "n": 2,
-   "h24": 0,
-   "sentiment": {
-    "pos": 2,
-    "neu": 0,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 2
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "경기력"
-   ],
-   "keywords": [
-    "2골",
-    "레느전",
-    "득점",
-    "니스전",
-    "기쁨"
-   ],
-   "headlines": [
-    {
-     "title": "PSG, 레느를 꺾고 페란 토레스, 2골 폭발",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSlIxQ0E1bTFnRFJZZGdkUmhKZWgxVngwZnJHSTQ4Qk9sTVhUNjJQTU5aTEx4TXBSLUdSTkdvTmtRRWpiRUl0V0tlQzJYSFphbUw4T2phbWIwWEJyek03bHZ5c2NjOXVRdE1yaWs3bEJfenNPdjhidkdtUGpBVzNxbEhCS05zOEtlTXFReQ?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    },
-    {
-     "title": "[PSG 니스] 기뻐하는 토레스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PY3lhbjlNTFBwUXhPZnJuUHpYUDJEUnlDbUxwbGMzaWh3QUo3b2xQc0VrUU80Z0FCcmJFWk13bjNNS2VISnVsWTh0X2tRd0d0dWg1Y3VSbUdhRzhabEE4eFVQVk5hZHdCUlVTNUVn?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    }
-   ]
-  },
-  "2866": {
-   "n": 1,
-   "h24": 0,
-   "sentiment": {
-    "pos": 0,
-    "neu": 1,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "경기력"
-   ],
-   "keywords": [
-    "공 경합",
-    "PSG 니스"
-   ],
-   "headlines": [
-    {
-     "title": "[PSG 니스] 공 다투는 자바르니-아무라",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HVVFDUVdQbmpGMnFIT2hVUzJPU19UclVLSWlieFpINXdvQUFFQlJVdUNPVWJQT0tOQWRKQ281N1N4ZlBPbzUxMXhmalFHeDVYNGtoVVNkS0hsMlhCRkVKU25rbjA2YjZjWHNBOHBB?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neu"
-    }
-   ]
-  },
-  "2871": {
-   "n": 1,
-   "h24": 0,
-   "sentiment": {
-    "pos": 0,
-    "neu": 1,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "기타"
-   ],
-   "keywords": [
-    "경기 사진",
-    "감독 대화"
-   ],
-   "headlines": [
-    {
-     "title": "[PSG 니스] 엔리케 감독과 이야기하는 에르난데스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhWGpwbkc0WEs2aTZ6S0k4NzN5OHVidkZVMm5YZG9pZjZtNVAxX0RZLVRqX2lncmRxNEF6SVJ5Ums2YnJZWkkzMjFlS25NU2JtWTVzNS1YeThPeTdCSXgzbjdKdHhZYUlrMzc2ODB3?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neu"
-    }
-   ]
-  },
-  "2877": {
-   "n": 2,
-   "h24": 0,
-   "sentiment": {
-    "pos": 1,
-    "neu": 1,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 2
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "경기력"
-   ],
-   "keywords": [
-    "경합",
-    "경기 장면",
-    "페널티킥",
-    "동점골"
-   ],
-   "headlines": [
-    {
-     "title": "[PSG 니스] 공 다투는 마율루-세이두",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVVTJYUWNsMXJZNExrYW9CWW1HMjdLdmRPSHEtWnc5MENFS3lJdHhadGN2WG5GMW9GV1BIenI0TEZCbzl5Y1dNNW5BRUF5WDJfVmk1OExFVW42WnZrVk9pMGpGMVh5U2NyVTMzQ3BB?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neu"
-    },
-    {
-     "title": "[PSG 니스] 마율루, PK 동점골",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FNFVLTjF2b2lBR3JoRmFOZHE1elRzcUlaemhncGE5UGVabEd5dmlDUE9GLVJTSGRoS2RtTTJacnh0YVZnSDJpM1Fkd2twTUNMQ2pCeE1MRkZuams0eUduUGdmT1M4MGZPaTJIOTRn?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    }
-   ]
-  },
   "3716": {
-   "n": 1,
+   "n": 0,
    "h24": 0,
    "sentiment": {
-    "pos": 1,
+    "pos": 0,
     "neu": 0,
     "neg": 0
    },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "기타"
-   ],
-   "keywords": [
-    "임신 발표",
-    "출산"
-   ],
-   "headlines": [
-    {
-     "title": "5 곽민선, 송민규와 결혼 1년 만에 임신 발표…내년 4월 출산",
-     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZFFDZGZmVndkbXdrVDZzRWkwTm1UMVZvcGJtdUU1R2tOdWVhLXpzSzhJcTQyZ0g3U1d1Y09UaFAyWHc0LVhmZFR6NlNNUGt6Z0dTajBERWVST3BjU2cwTEdHZGh4bnlGZ1dLZnQzaUNMMWlCSTlGcnd2MEFGdXRlV0ZYZE9ESU5VUlRfTDFmMDhpTEs1cGhOTFZNUUtLNHN3Rkgyay11akFKa2VKdmMzNVpqa2g1Yl9hNFRVaFdiTnFXSWpWbUh1Ti1vYzU4SXZfS2lZNzktVDBlbkMybW1XeWVIRmFMeFpuNGdhclFJbFN6TjZ5MGdYSXdVand2TTlLbHBiaW9Dc3Q2UW1zSnluZElMTVJCVmxJUE10WnZOek5zYmV2dkpVQUt4Q28?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    }
-   ],
+   "daily": [],
+   "topics": [],
+   "keywords": [],
+   "headlines": [],
    "comm": {
-    "n": 50,
+    "n": 42,
     "sentiment": {
-     "pos": 47,
+     "pos": 40,
      "neu": 2,
-     "neg": 1
+     "neg": 0
     },
     "top": [
      {
@@ -13184,79 +12614,21 @@
    }
   },
   "4659": {
-   "n": 4,
+   "n": 0,
    "h24": 0,
    "sentiment": {
-    "pos": 4,
+    "pos": 0,
     "neu": 0,
     "neg": 0
    },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 4
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "경기력",
-    "대표팀",
-    "기록"
-   ],
-   "keywords": [
-    "결승골",
-    "아시안게임",
-    "우승",
-    "공격포인트",
-    "어시스트"
-   ],
-   "headlines": [
-    {
-     "title": "‘엄지성 결승골’ 한국 축구, 日 안방서 AG 사상 첫 4연패 [아시안게임]",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11RE0yQTdZZFZnSERKMnlodHJzSlFyQnQ1VzFCX0xCUkF2anhzSjZNYzlrTTJtbVk4ODhVaTlqYk9QbjFvQXdrV3hPcDl2a1dpOGNYY3FkY1djU29iLTdnQmtPcw?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    },
-    {
-     "title": "엄지성 센스가 미쳤어요! ‘유럽 최다 공격포인트 경신’ 환상 볼어치 어시스트 성공",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmbFRMRXNjSXFFT0trMk5DT1o2M094UVg3RmhMM3FnTHhnWGJmQ1dBaEVLeTdrVVMwRGJsM2hzbGxKZVF3TnBZVXVkNkVHMkF4X2FsazhpNmc1X0pTZVhheDRwY2cxLU5aZldiUEYtUE5VZw?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    },
-    {
-     "title": "한국 축구 차세대 주자 펄펄… 엄지성·김민수, 나란히 도움 폭발",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pUHpzWS1wdGxmQWZTYkZBLUZaMWIySlFyUjhhNXRSSlUtY1ZhWDdSTTdlVzdnQUc4YmFLZy1VdV9xeFNQMUdqcUpnVmJNLWpCdTJOaHF1NkdnWjVsWXVWTnp3?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    }
-   ],
+   "daily": [],
+   "topics": [],
+   "keywords": [],
+   "headlines": [],
    "comm": {
-    "n": 19,
+    "n": 3,
     "sentiment": {
-     "pos": 19,
+     "pos": 3,
      "neu": 0,
      "neg": 0
     },
@@ -13289,10 +12661,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -13315,6 +12683,10 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
@@ -13333,11 +12705,11 @@
     }
    ],
    "comm": {
-    "n": 9,
+    "n": 4,
     "sentiment": {
      "pos": 0,
-     "neu": 4,
-     "neg": 5
+     "neu": 2,
+     "neg": 2
     },
     "top": [
      {
@@ -13359,18 +12731,14 @@
    }
   },
   "5444": {
-   "n": 4,
+   "n": 3,
    "h24": 0,
    "sentiment": {
-    "pos": 4,
+    "pos": 3,
     "neu": 0,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 3
@@ -13394,19 +12762,23 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
-    "대표팀",
     "인터뷰",
+    "대표팀",
     "경기력"
    ],
    "keywords": [
     "병역 혜택",
     "아시안게임 금메달",
-    "선발 복귀",
     "소신 발언",
-    "소감"
+    "소감",
+    "선발 복귀"
    ],
    "headlines": [
     {
@@ -13429,10 +12801,10 @@
     }
    ],
    "comm": {
-    "n": 15,
+    "n": 11,
     "sentiment": {
-     "pos": 8,
-     "neu": 3,
+     "pos": 6,
+     "neu": 1,
      "neg": 4
     },
     "top": [
@@ -13493,18 +12865,14 @@
    }
   },
   "5818": {
-   "n": 2,
+   "n": 1,
    "h24": 0,
    "sentiment": {
     "pos": 0,
-    "neu": 1,
+    "neu": 0,
     "neg": 1
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 0
@@ -13528,18 +12896,19 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
-    "이적",
-    "대표팀"
+    "이적"
    ],
    "keywords": [
     "러시아행",
     "이적료",
-    "이적 무산",
-    "선발 출전",
-    "감독 데뷔전"
+    "이적 무산"
    ],
    "headlines": [
     {
@@ -13547,12 +12916,6 @@
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzVUJ2THJzcFBSb0RlaVYwOXhobjVncHB1a1VzUHVweWhRZ3pWME96bng0eTRqdHVFM2oxeG9NRzlCdWZSd1g5RTN6aW5GNmVmSlEwTU1KUm5jU252UmxhdVc0MA?oc=5",
      "date": "2026-11-25",
      "sentiment": "neg"
-    },
-    {
-     "title": "‘모레노호 첫선’ 손흥민·오현규 선봉…이강인은 명단 제외 [쿠키 현장]",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1MXBjLU1GeThNOWo0TDRZeFpObFhzZUpNTGs2cktHQ1F3Wno3MnVXOWtvNnZTdHVaalM2QjJ1V3pTY2RyQ04xTnhCNDI0WXRDZlhQSTdfR3RsWnd3em9mNVktaw?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neu"
     }
    ],
    "comm": {
@@ -13610,18 +12973,14 @@
    }
   },
   "7876": {
-   "n": 3,
+   "n": 1,
    "h24": 0,
    "sentiment": {
-    "pos": 3,
+    "pos": 1,
     "neu": 0,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 2
-    },
     {
      "date": "2026-11-24",
      "n": 1
@@ -13645,19 +13004,19 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
     "기록",
-    "경기력",
-    "인터뷰"
+    "경기력"
    ],
    "keywords": [
     "10경기 연속 무실점",
-    "J1 최초",
-    "J리그 최초",
-    "937분 무실점",
-    "우승"
+    "J1 최초"
    ],
    "headlines": [
     {
@@ -13665,26 +13024,14 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnQWUxY3V2RGlDLVllM3dNY1FFSGdETlQtcU5GUlJYMm03QTZEcVZOTWpFdEtlSThmUWpzT3V6US11UG5mWU9VbTV5cTFEN29MVlFfUmtPTE1YdGw4d0NULTNkQ3VnSE1CRDdSWDZpN0dtc0F6?oc=5",
      "date": "2026-11-24",
      "sentiment": "pos"
-    },
-    {
-     "title": "골키퍼 김승규, J리그 사상 최초 10경기 연속 무실점",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xTXhQbUhOcHhwelpvV21NNWtwU2tVeF9GS2FydEsxUDlheTdaUDhnTEgwM0ZheG0tZ1BveEZoME1rNkhaUUpFUVNkWTllWC0tLUxxaFo3U2FSVlljQkJtcVRDaEhBRUJHQkhqR3c3NXJZYmVGOFHSAXZBVV95cUxQNHVSVDJBSzJOU01NUTRoMW52cnNGQnFUdFoxdndNRk9nNHl3aTVPYUdxenVGUDF6bnNwNnEzTnJwOHQtbm02QlliQ2pfSlB0dFI3bUEwRXJ1aG90M1ZzVlZkanR6QzRPN1ZicnRyRGh4UVo3SjFB?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    },
-    {
-     "title": "[오피셜] ‘韓 국가대표’ 김승규, 日 축구 역사 새로 썼다…J1리그 최초 10경기 연속 무실점+937분 신기록 달성→“기록은 언젠가 끊기겠지만 우승은 오래 기억될 것”",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1udXh1NHR6ZVpvbHhfOFF4Mk8wei1KcUFLTy1wZk9kNVByZTFFeHVidEd4OVJ2eUh5ZV9xMU9valEyV0FpSWNWRzVfRlJ4LW1QSUsyaGVhNFEyUlRTS2ZlWF9XRk95Tzd1U2ptcEpCQ0VwWnJH?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
     }
    ],
    "comm": {
-    "n": 12,
+    "n": 10,
     "sentiment": {
      "pos": 2,
      "neu": 1,
-     "neg": 9
+     "neg": 7
     },
     "top": [
      {
@@ -13756,10 +13103,10 @@
    "keywords": [],
    "headlines": [],
    "comm": {
-    "n": 24,
+    "n": 23,
     "sentiment": {
      "pos": 18,
-     "neu": 4,
+     "neu": 3,
      "neg": 2
     },
     "top": [
@@ -13781,61 +13128,6 @@
     ]
    }
   },
-  "10649": {
-   "n": 1,
-   "h24": 0,
-   "sentiment": {
-    "pos": 0,
-    "neu": 0,
-    "neg": 1
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "논란",
-    "대표팀"
-   ],
-   "keywords": [
-    "병역 발언",
-    "태극마크 책임감"
-   ],
-   "headlines": [
-    {
-     "title": "‘병역 발언 논란’ 이기혁에 정경호 감독 “태극마크 책임감 되새겨야” [쿠키 현장]",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Vd2VyWkp0TVpnVld1R0NQOWVPSHFuNGxaaldPQTlUREFmcDFuRVFrazN4d3dyUzNGbXI3NXhjYWZiM1gwdGRHWHdJeFZTdjdQTzhSTEl0bDQ0c3RESXZoa2ljbw?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neg"
-    }
-   ]
-  },
   "10694": {
    "n": 2,
    "h24": 0,
@@ -13845,10 +13137,6 @@
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 2
@@ -13871,6 +13159,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -13897,18 +13189,14 @@
    ]
   },
   "10695": {
-   "n": 5,
+   "n": 3,
    "h24": 0,
    "sentiment": {
-    "pos": 4,
-    "neu": 1,
+    "pos": 3,
+    "neu": 0,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 2
-    },
     {
      "date": "2026-11-24",
      "n": 3
@@ -13932,18 +13220,22 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
     "경기력",
-    "인터뷰",
-    "부상"
+    "부상",
+    "기타"
    ],
    "keywords": [
     "베스트11",
-    "복귀",
     "라운드 최우수",
     "군 전역",
+    "복귀",
     "라운드 선정"
    ],
    "headlines": [
@@ -13968,18 +13260,14 @@
    ]
   },
   "10770": {
-   "n": 10,
+   "n": 9,
    "h24": 0,
    "sentiment": {
-    "pos": 6,
+    "pos": 5,
     "neu": 4,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
     {
      "date": "2026-11-24",
      "n": 9
@@ -14002,6 +13290,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -14039,18 +13331,14 @@
    ]
   },
   "10771": {
-   "n": 4,
+   "n": 2,
    "h24": 0,
    "sentiment": {
-    "pos": 1,
-    "neu": 3,
+    "pos": 0,
+    "neu": 2,
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 2
-    },
     {
      "date": "2026-11-24",
      "n": 2
@@ -14074,19 +13362,21 @@
     {
      "date": "2026-11-29",
      "n": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 0
     }
    ],
    "topics": [
     "기타",
-    "부상",
-    "인터뷰"
+    "대표팀",
+    "경기력"
    ],
    "keywords": [
     "복귀",
     "선발 명단",
-    "경기 프리뷰",
-    "부상 복귀",
-    "아쉬움"
+    "경기 프리뷰"
    ],
    "headlines": [
     {
@@ -14099,12 +13389,6 @@
      "title": "[ACLE 프리뷰] 마사-밥신 돌아온 대전, 무조건 이겨야 한다'....김민재 뛰었던 베이징과 대결! 연패 끊고 16강 바라본다",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83d2ZzV0tLUVl0UC1tbWF4VFZIMFlWWDY5dGdHWS1iZGRNdkJMNHlkck1XTVRXeTJpQ09IazR6ampPam5OeGxoTXh2YmJ3by1rdHE0WUxVWnBNRkYxeDY0clpRM1RPQnljSk9DSVlqWmU4RnJS?oc=5",
      "date": "2026-11-24",
-     "sentiment": "neu"
-    },
-    {
-     "title": "[ACLE 인터뷰] 돌아온 밥신 \"부상으로 빠져 3경기 못 뛰어 아쉽, 16강에 오르기 위해 베이징전 이겨야\"",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SNExESnZhOFo0VUN5QXZCYjduTy1zenhPaEMydGFTSEpRdk4xTThheTQ5ZDVoSXkyUmJGcWdLalEwSnlvTXAxMVp4RWpzNEdaa2FsS2d3?oc=5",
-     "date": "2026-11-23",
      "sentiment": "neu"
     }
    ]
@@ -14119,10 +13403,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -14144,6 +13424,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -14183,10 +13467,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 5
     },
@@ -14208,6 +13488,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -14253,10 +13537,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -14278,6 +13558,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -14308,10 +13592,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 25
     },
@@ -14333,6 +13613,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -14393,10 +13677,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -14418,6 +13698,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -14437,115 +13721,6 @@
     }
    ]
   },
-  "10903": {
-   "n": 1,
-   "h24": 0,
-   "sentiment": {
-    "pos": 1,
-    "neu": 0,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "경기력",
-    "기록"
-   ],
-   "keywords": [
-    "극장골",
-    "승점"
-   ],
-   "headlines": [
-    {
-     "title": "FC 안양의 마테우스, 극적인 극장(13호)골로 '값진 승점'",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQQVV5V0ljQnhWLXcyMTZyTGs2TE10X2ZnZWRqZS1hdXQzRlVGMl9kMGlsbEQwYV9NMVYtTnRmWFI2eTBnU1JOQWR2eFBMeklYME5DM3d5SkxCWnJ4RXRuWHRsSHlqV21lZXBubQ?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "pos"
-    }
-   ]
-  },
-  "10918": {
-   "n": 1,
-   "h24": 0,
-   "sentiment": {
-    "pos": 0,
-    "neu": 1,
-    "neg": 0
-   },
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 1
-    },
-    {
-     "date": "2026-11-24",
-     "n": 0
-    },
-    {
-     "date": "2026-11-25",
-     "n": 0
-    },
-    {
-     "date": "2026-11-26",
-     "n": 0
-    },
-    {
-     "date": "2026-11-27",
-     "n": 0
-    },
-    {
-     "date": "2026-11-28",
-     "n": 0
-    },
-    {
-     "date": "2026-11-29",
-     "n": 0
-    }
-   ],
-   "topics": [
-    "기타"
-   ],
-   "keywords": [
-    "유소년 육성",
-    "축구교실 투자"
-   ],
-   "headlines": [
-    {
-     "title": "박진섭·김보경, 유소년 축구 육성에 힘 보탠다…축구교실 공동 투자",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yX0tlYlVHUnVBRDJFb3lFMDc5RVpqUXFWa0Z4bThNeFJvMEp0cGdRSlVMUENWM3c3dFM3S2Q5aS1IUmJRQ2RDZzRYNEFCWDBzaFNoSUhFWGhjdDQ?oc=5",
-     "date": "2026-11-23",
-     "sentiment": "neu"
-    }
-   ]
-  },
   "10938": {
    "n": 3,
    "h24": 0,
@@ -14555,10 +13730,6 @@
     "neg": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "n": 0
-    },
     {
      "date": "2026-11-24",
      "n": 3
@@ -14581,6 +13752,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -14625,10 +13800,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -14650,6 +13821,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -14679,10 +13854,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 3
     },
@@ -14704,6 +13875,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -14749,10 +13924,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -14774,6 +13945,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -14803,10 +13978,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -14828,6 +13999,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -14857,10 +14032,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 0
     },
@@ -14882,6 +14053,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
@@ -14918,10 +14093,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-23",
-     "n": 0
-    },
-    {
      "date": "2026-11-24",
      "n": 1
     },
@@ -14943,6 +14114,10 @@
     },
     {
      "date": "2026-11-29",
+     "n": 0
+    },
+    {
+     "date": "2026-11-30",
      "n": 0
     }
    ],
