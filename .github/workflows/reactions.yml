@@ -1,13 +1,15 @@
 name: 선수 반응 수집
 
 on:
-  schedule:
-    - cron: "0 */3 * * *"  # 3시간마다 (실시간 화제용)
-  workflow_dispatch: {}    # Actions 탭에서 수동 실행
+  # 2026-11-30 일시 정지: Claude 토큰 사용을 멈추려고 자동 실행(3시간마다·수집기 수정 시)을 껐음.
+  # 다시 켜려면 아래 두 줄의 # 를 지우고, push 블록도 되살리면 됨.
+  # schedule:
+  #   - cron: "0 */3 * * *"  # 3시간마다 (실시간 화제용)
+  workflow_dispatch: {}    # Actions 탭에서 수동 실행만 가능
   # 화면 배포는 pages.yml이 따로 함 (수집을 기다리지 않게)
-  push:
-    branches: [main]
-    paths: ["reactions/collect.py", "data/korean_games.py", ".github/workflows/reactions.yml"]   # 수집기를 고치면 바로 한 번 실행해서 확인
+  # push:
+  #   branches: [main]
+  #   paths: ["reactions/collect.py", "data/korean_games.py", ".github/workflows/reactions.yml"]   # 수집기를 고치면 바로 한 번 실행해서 확인
 
 permissions:
   contents: write
