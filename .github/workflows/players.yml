@@ -1,12 +1,14 @@
 name: 전체 선수 명단 갱신
 
 on:
-  schedule:
-    - cron: "0 20 * * 0"   # 매주 월요일 05:00 KST
-  workflow_dispatch: {}
-  push:
-    branches: [main]
-    paths: ["data/build_players.py", "data/photos.py", "data/kleague.py", "data/curated.json", "data/names.json"]
+  # 2026-11-30 일시 정지: Claude 토큰 사용을 멈추려고 자동 실행(매주 월요일·수집기 수정 시)을 껐음.
+  # 다시 켜려면 아래 schedule 두 줄과 push 블록의 # 를 지우면 됨.
+  # schedule:
+  #   - cron: "0 20 * * 0"   # 매주 월요일 05:00 KST
+  workflow_dispatch: {}    # Actions 탭에서 수동 실행만 가능
+  # push:
+  #   branches: [main]
+  #   paths: ["data/build_players.py", "data/photos.py", "data/kleague.py", "data/curated.json", "data/names.json"]
 
 permissions:
   contents: write
